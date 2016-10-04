@@ -20,6 +20,7 @@ The process below describes the process of downloading and formatting the all-st
 Use select by attributes to select the “types” you are interested in keeping. For 2014, I used  the following query: 
 
 ` type = 'trunk' OR type = 'trunk_link' OR type = 'motorway' OR type = 'motorway_link' OR type = 'primary' OR type = 'primary_link' OR type = 'residential' OR type = 'road' OR type = 'secondary' OR type = 'service' OR type = 'tertiary' OR type = 'tertiary_link' OR type = 'secondary_link' OR type = 'cycleway' OR type = 'footway' OR type = 'pedestrian' OR type = 'living_street' OR type = 'unclassified' OR type = 'steps' `
+
 OSM data does not come as a routeable network. To create one you must follow these steps:
 - Split the shapefile into three separate layers – one that has the attribute bridge = 1, one that has tunnel = 1 and one that includes everything else (tunnel and bridge = 0). This is so that when you planarize the lines later, roads will only split where there’s an at-grade intersection.
 - Planarize (advanced editing toolbar->Planarize lines) all of the links in each separate shapefile, and then merge each layer back into one layer.
