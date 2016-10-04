@@ -65,10 +65,10 @@ OSM data does not come as a routeable network. To create one you must follow the
 - Id column is the parcel_id and node_id is the node_id. Create this using the parcel to node correspondence produced in an earlier step.
 
 **Node_index_2014.txt:**
-- This file is created by the script Soundcast/create_node_node_index.py
+- This file is created by the script Soundcast/scripts/utils/create_node_node_index.py
 
 **Node_to_node_distance_2014.txt**
-- This file is created by the script Soundcast/create_node_node_index.py
+- This file is created by the script Soundcast/scripts/utils/create_node_node_index.py
 
 ## 7. Update PugetSoundNetwork.h5 used by accessibility.py:
 - Using Python, Pandas and Pandana, create a Pandana network object using your edges and nodes files (read into memory as a pandas dataframe): http://udst.github.io/pandana/network.html
