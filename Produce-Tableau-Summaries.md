@@ -10,8 +10,9 @@
 
 ## Refresh Tableau extract and publish data
 
-- log into Tableau server (psrc3743) and open the Tableau workbook:
-    - J:\Projects\Soundcast\Soundcast-Daysim-Only.twb 
+- log into Tableau server (psrc3896) using the shared account (username:biud, password is on Stefan/Kris's whiteboard) and open the Tableau workbook:
+    - J:\Projects\Soundcast\Soundcast.twb 
 - in worksheet view, select Data -> Refresh All Extracts
 - sometimes color palates need to be adjusted or other minor fixes are required before publishing
-- publish to Tableau Public by selecting Server -> Tableau Public -> Save to Tableau Public As
+- view locally or publish to Tableau Public by selecting Server -> Tableau Public -> Save to Tableau Public As
+    - use the shared Tableau account information (username: biud@psrc.org, same password as above). 
