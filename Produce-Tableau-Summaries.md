@@ -1,6 +1,6 @@
 ## Create "Grouped" Summaries
 - group.py (scripts\summarize\standard) produces csv files for various outputs along multiple dimensions (e.g., total trips by person type, mode, and purpose). 
-- controlled from input_configuration "run_grouped_summary" - should be True by default
+- controlled from input_configuration "run_grouped_summary" - should be True by default, so results should be available post-run
 - resulting csv files stored in outputs\grouped
 
 ## Copy outputs to Tableau working directory
