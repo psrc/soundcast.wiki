@@ -1,15 +1,13 @@
-## Generate daysim summary text files
- 
-- all files with h5 extension will be aggregated and included in a set of summary text files, to be stored in output_dir
-- the script accepts any number of identically formatted h5 files (either daysim_outputs or survey files)
-- results for each output source will be tagged in a column "source" based on the file name (e.g., 'daysim' or 'survey')
-    - change the name of the h5 to something descriptive, especially if there multiple files with the same name. 
-- to reduce copying, assign output_dir as an existing Tableau repo location. 
-    - currently, Tableau worksheets look here "J:\Projects\Soundcast\soundcast_dashboard\model_output"
-- starting from the soundcast code root, run python scripts/summarize/calibration/daysim_summary.py [input_dir]  [output_dir]
+## Create "Grouped" Summaries
+- group.py (scripts\summarize\standard) produces csv files for various outputs along multiple dimensions (e.g., total trips by person type, mode, and purpose). 
+- controlled from input_configuration "run_grouped_summary" - should be True by default
+- resulting csv files stored in outputs\grouped
+
+## Copy outputs to Tableau working directory
+- copy all csv files to J:\Projects\Soundcast\soundcast_dashboard\model_output
+- Tableau looks at this directory for the dashboard, but needs to be refreshed and saved before it's available online
 
 ## Refresh Tableau extract and publish data
-
 - log into Tableau server (psrc3896) using the shared account (username:biud, password is on Stefan/Kris's whiteboard) and open the Tableau workbook:
     - J:\Projects\Soundcast\Soundcast.twb 
 - in worksheet view, select Data -> Refresh All Extracts
