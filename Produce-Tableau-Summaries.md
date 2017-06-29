@@ -20,6 +20,6 @@
 
 
 ### Alternatively...
-_- These instructions currently do not work. We hope to make them work later, so we're leaving them here as a to-do.
+_-_These instructions currently do not work. We hope to make them work later, so we're leaving them here as a to-do._
 - Use Tableau Public (the free software version) to download and open the "[Soundcast Latest]"(https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults) dashboard. 
 - in worksheet view, select Data -> Refresh All Extracts
