@@ -1,8 +1,9 @@
 ## Create "Grouped" Summaries
+- By default, the current run is compared to survey results as available. To add more runs for comparison, edit the dictionary variable "comparison_runs" in scripts\summarize\standard\standard_summary_configuration.py. Follow the commented example above to enter a comparison run name and main directory. Any number of runs can be compared by adding a run name and location as ey/value pairs in the dictionary. More than 2 comparison runs is not recommended for legibility and formatting in Tableau. 
 - group.py (scripts\summarize\standard) produces csv files for various outputs along multiple dimensions (e.g., total trips by person type, mode, and purpose). 
 - controlled from input_configuration "run_grouped_summary" - should be True by default, so results should be available post-run
 - resulting csv files stored in outputs\grouped
-- By default, the current run is compared to survey results as available. To add more runs for comparison, edit the dictionary variable "comparison_runs" in scripts\summarize\standard\standard_summary_configuration.py. Follow the commented example above to enter a comparison run name and main directory. Any number of runs can be compared by adding a run name and location as ey/value pairs in the dictionary. More than 2 comparison runs is not recommended for legibility and formatting in Tableau. 
+
 
 ## Copy outputs to Tableau working directory
 - copy all csv files from outputs\grouped to J:\Projects\Soundcast\soundcast_dashboard\model_output
