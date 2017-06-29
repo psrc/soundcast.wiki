@@ -10,7 +10,8 @@
 - Tableau looks at this directory for the dashboard, but needs to be refreshed and saved before it's available online
 
 ## Refresh Tableau extract and publish data
-- Use Tableau Public (the free software version) to download and open the "[Soundcast Latest]"(https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults) dashboard. Follow directions above to refresh all extracts and save to Tableau Public. 
+- Use Tableau Public (the free software version) to download and open the "[Soundcast Latest]"(https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults) dashboard. 
+- in worksheet view, select Data -> Refresh All Extracts
 
 
 ### Alternatively...
