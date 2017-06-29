@@ -10,14 +10,16 @@
 - Tableau looks at this directory for the dashboard, but needs to be refreshed and saved before it's available online
 
 ## Refresh Tableau extract and publish data
-- Use Tableau Public (the free software version) to download and open the "[Soundcast Latest]"(https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults) dashboard. 
-- in worksheet view, select Data -> Refresh All Extracts
-
-
-### Alternatively...
 - log into Tableau server (psrc3896) using the shared account (username:biud, password is on Stefan/Kris's whiteboard) and open the Tableau workbook:
     - J:\Projects\Soundcast\Soundcast.twb 
 - in worksheet view, select Data -> Refresh All Extracts
 - sometimes color palates need to be adjusted or other minor fixes are required before publishing
 - view locally or publish to Tableau Public by selecting Server -> Tableau Public -> Save to Tableau Public As
     - use the shared Tableau account information (username: biud@psrc.org, same password as above). 
+
+
+
+### Alternatively...
+_- These instructions currently do not work. We hope to make them work later, so we're leaving them here as a to-do.
+- Use Tableau Public (the free software version) to download and open the "[Soundcast Latest]"(https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults) dashboard. 
+- in worksheet view, select Data -> Refresh All Extracts
