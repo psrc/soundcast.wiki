@@ -3,8 +3,11 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 
 * Download and install the **[Python 2.7 Anaconda](https://www.continuum.io/downloads)** package. 
     * Make sure to download Python 2.7 and *not* Python 3.6. 
-    * When prompted, install as system default Python and add to the system path
-    * The default install path is long. You may want to change it a simpler path like C:/Anaconda
+    * When prompted: 
+         * Install for "Just Me" to avoid admin issues 
+         * The default install path is long. You may prefer to change it a simpler path like C:/Anaconda
+         * Add Anaconda to the PATH and register Anaconda as default Python 2.7
+    
 
 * After installed, open an Anaconda prompt and navigate to the Soundcast repository. 
 * Run the following command to build a virtual environment for Soundcast:
