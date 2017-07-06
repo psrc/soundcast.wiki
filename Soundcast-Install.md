@@ -12,7 +12,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     > activate soundcast
     * Every time a new prompt is opened, the virtual environment must be activated as above. This ensures that Python is using the correct set of libraries to run Soundcast. 
-* Finally, one manual change must be made update the virtual environment and prevent a clash with Emme:
+* Finally, one manual change must be made to update the virtual environment and prevent a clash with Emme:
     > pip uninstall gdal
 
 ## Emme Setup
