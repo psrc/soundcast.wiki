@@ -7,7 +7,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
     * The default install path is long. You may want to change it a simpler path like C:/Anaconda
 
 * After installed, open an Anaconda prompt and navigate to the Soundcast repository. 
-* Run the following command the build a virtual environment for soundcast:
+* Run the following command to build a virtual environment for Soundcast:
     > conda env create -f inputs\soundcast.yml
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     > activate soundcast
