@@ -12,6 +12,8 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     > activate soundcast
     * Every time a new prompt is opened, the virtual environment must be activated as above. This ensures that Python is using the correct set of libraries to run Soundcast. 
+* Finally, one manual change must be made update the virtual environment and prevent a clash with Emme:
+    > pip uninstall gdal
 
 ## Emme Setup
 After installing Anaconda, you must change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. Under the Modeller tab, replace the "Python path" field with the path to your Anaconda install. Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
