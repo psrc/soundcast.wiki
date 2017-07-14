@@ -4,11 +4,11 @@ The primary control configuration for typical runs is the **input_configuration.
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
 
-    scenario_name = **'2014'**
-    model_year = **'2014'**
-    daysim_code = **'R:/SoundCast/daysim_2016'**
+    scenario_name = '2014'
+    model_year = '2014'
+    daysim_code = 'R:/SoundCast/daysim_2016'
     master_project = 'LoadTripTables'
-    main_inputs_folder =  **'R:/SoundCast/Inputs'**
+    main_inputs_folder =  'R:/SoundCast/Inputs'
 
 ### Model Component Control
 The default setting for Soundcast is to run all model components, including 
