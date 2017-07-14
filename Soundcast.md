@@ -1,5 +1,4 @@
-# Soundcast
-PSRC's travel model
+Installation and User Guide
 
 - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
 - [Run Configuration and Setup]
