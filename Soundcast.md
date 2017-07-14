@@ -1,7 +1,7 @@
 ## Installation and User Guide
 
 - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
-- [Run Configuration and Setup]
+- [Configuration and Setup](https://github.com/psrc/soundcast/wiki/Setup)
 - [Run Soundcast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 
 ### Other Pages:
