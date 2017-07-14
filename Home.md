@@ -1,8 +1,9 @@
 # Soundcast
 PSRC's travel model
 
-## Install
-- [How to Install and Run Soundcast!](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
+- [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
+- [Run Configuration and Setup]
+- [Run Soundcast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 
 ## Others:
 - [Produce Tableau Summaries](https://github.com/psrc/soundcast/wiki/Produce-Tableau-Summaries)
