@@ -34,6 +34,7 @@ Here's an example for reference:
 
 ## Run the benefit-cost scripts
 4. To run the benefit-cost scripts on your baseline and scenario runs, navigate to the main folder of your baseline run in an anaconda promptand type:
-**python scripts\summarize\benefit_cost\benefit_controller.py**
+
+* **python scripts\summarize\benefit_cost\benefit_controller.py**
 
 
