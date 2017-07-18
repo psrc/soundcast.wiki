@@ -52,3 +52,4 @@ The results can be seen in a more legible manner by looking at them in excel and
 2. Open the file containing zonal skim outputs, the first column is zone id -1 and the second column is Auto Operating Cost. Copy the contents of this file into A1 of the benefit_cost_template sheet **raw zonal**.
 3. Next open the air-quality and crash outputs from the baseline. Copy the contents into B3 of the sheet **links ben raw**.
 4. Then pen the air-quality and crash outputs from the alternative. Copy the contents into O3 of the sheet **links ben raw**.
+5. You can see the total benefits in the sheet called "Totals".
