@@ -56,6 +56,7 @@ The results can be seen in a more legible manner by looking at them in excel and
 
 ## Put results into Tableau.
 To visualize the outputs, you can put them in Tableau using the file called benefit_cost_template.xlsx.
-1. Open the file on Tableau public at 
+1. Open the file on Tableau public at [Benefit Cost template](https://public.tableau.com/views/Benefit_Cost_Template/Story1?:embed=y&:display_count=yes&publish=yes)
 2. On the page called "Benefit Map", click on the formatted zonal Data container picture and "Refresh Data Source".
 3. On the page called "Benefit Map, click on the Totals Data container picture and "Refresh Data Source."
+4. Save your file.
