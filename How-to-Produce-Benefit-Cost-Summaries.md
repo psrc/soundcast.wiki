@@ -33,8 +33,14 @@ Here's an example for reference:
       }
 
 ## Run the benefit-cost scripts
-4. To run the benefit-cost scripts on your baseline and scenario runs, navigate to the main folder of your baseline run in an anaconda promptand type:
+4. To run the benefit-cost scripts on your baseline and scenario runs, navigate to the main folder of your baseline run in an anaconda prompt and type:
 
-* **python scripts\summarize\benefit_cost\benefit_controller.py**
+**python scripts\summarize\benefit_cost\benefit_controller.py**
+
+This will scripts will do the following:
+1. Write out the necessary skims and trips from the baseline and alternative run to each filepath.
+2. Run the consumer surplus calculations on these skims and trips and write them to the file called outputpath.
+3. Run the air quality and crash calculations on the two networks and write the files to each aqoutputpath.
+
 
 
