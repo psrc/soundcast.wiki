@@ -1,8 +1,8 @@
 ## Run the model twice
-1. Run a **baseline and alternative scenario**. Save all outputs on the same same server.They should be on the same server so that you can run access the EMME projects for network calculations locally and the paths are not messed up.
+* Run a **baseline and alternative scenario**. Save all outputs on the same same server.They should be on the same server so that you can run access the EMME projects for network calculations locally and the paths are not messed up.
 ## Setup the server and configuration file
-2. Clear out about **60 GB of space** on the server where you will run the benefit-cost calculations. Currently the code writes out the necessary matrix outputs as an intermediary step (unfortunately).
-3. Edit the top 20 lines of configuration file in your baseline run folder (the json file is found in every run) located at **\scripts\summarize\benefit_cost\benefit_configuration.json** to point to your baseline and configuration runs.
+* Clear out about **60 GB of space** on the server where you will run the benefit-cost calculations. Currently the code writes out the necessary matrix outputs as an intermediary step (unfortunately).
+* Edit the top 20 lines of configuration file in your baseline run folder (the json file is found in every run) located at **\scripts\summarize\benefit_cost\benefit_configuration.json** to point to your baseline and configuration runs.
 
 * **outputpath** is the location where you want to write the consumer surplus zonal skim based outputs (like travel time and cost) of the benefit-cost script
 * baseline and alternative **filepath** is where you will write the skims as an intermediary step. 
@@ -33,7 +33,7 @@ Here's an example for reference:
       }
 
 ## Run the benefit-cost scripts
-4. To run the benefit-cost scripts on your baseline and scenario runs, navigate to the main folder of your baseline run in an anaconda prompt and type:
+* To run the benefit-cost scripts on your baseline and scenario runs, navigate to the main folder of your baseline run in an anaconda prompt and type:
 
 **python scripts\summarize\benefit_cost\benefit_controller.py**
 
@@ -53,3 +53,9 @@ The results can be seen in a more legible manner by looking at them in excel and
 3. Next open the air-quality and crash outputs from the baseline. Copy the contents into B3 of the sheet **links ben raw**.
 4. Then pen the air-quality and crash outputs from the alternative. Copy the contents into O3 of the sheet **links ben raw**.
 5. You can see the total benefits in the sheet called "Totals".
+
+## Put results into Tableau.
+To visualize the outputs, you can put them in Tableau using the file called benefit_cost_template.xlsx.
+1. Open the file on Tableau public at 
+2. On the page called "Benefit Map", click on the formatted zonal Data container picture and "Refresh Data Source".
+3. On the page called "Benefit Map, click on the Totals Data container picture and "Refresh Data Source."
