@@ -45,3 +45,10 @@ This will scripts will do the following:
 
 ## Process the outputs.
 Three output files will be created by the process: an air-quality/crash output from the baseline and alternative, and the consumer surplus zonal skim outputs.
+
+The results can be seen in a more legible manner by looking at them in excel and Tableau.
+
+1. In the baseline model run directory, output_templates, you will enter data into the file **benefit_cost_template.xlsx.**
+2. Open the file containing zonal skim outputs, the first column is zone id -1 and the second column is Auto Operating Cost. Copy the contents of this file into A1 of the benefit_cost_template sheet **raw zonal**.
+3. Next open the air-quality and crash outputs from the baseline. Copy the contents into B3 of the sheet **links ben raw**.
+4. Then pen the air-quality and crash outputs from the alternative. Copy the contents into O3 of the sheet **links ben raw**.
