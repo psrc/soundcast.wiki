@@ -43,4 +43,5 @@ This will scripts will do the following:
 3. Run the air quality and crash calculations on the two networks and write the files to each aqoutputpath.
 
 
-
+## Process the outputs.
+Three output files will be created by the process: an air-quality/crash output from the baseline and alternative, and the consumer surplus zonal skim outputs.
