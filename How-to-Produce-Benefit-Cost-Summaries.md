@@ -6,8 +6,8 @@
 
 * **outputpath** is the location where you want to write the consumer surplus zonal skim based outputs (like travel time and cost) of the benefit-cost script
 * baseline and alternative **filepath**: is where you will write the skims as an intermediary step. 
-* baseline and alternative inputpath is the main directory of your baseline and alternative model runs.
-* **aqoutputpath* is the location where you will write the air quality and crash outputs
+* baseline and alternative **inputpath** is the main directory of your baseline and alternative model runs.
+* **aqoutputpath** is the location where you will write the air quality and crash outputs
 These lines look like this:
 {
   "description": "example soundcast use",
