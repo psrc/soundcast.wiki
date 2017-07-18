@@ -3,6 +3,11 @@
 ## Setup the server and configuration file
 2. Clear out about **60 GB of space** on the server where you will run the benefit-cost calculations. Currently the code writes out the necessary matrix outputs as an intermediary step (unfortunately).
 3. Edit the top 20 lines of configuration file in your baseline run folder located at **\scripts\summarize\benefit_cost\benefit_configuration.json** to point to your baseline and configuration runs.
+
+* **outputpath** is the location where you want to write the consumer surplus zonal skim based outputs (like travel time and cost) of the benefit-cost script
+* baseline and alternative **filepath**: is where you will write the skims as an intermediary step. 
+* baseline and alternative inputpath is the main directory of your baseline and alternative model runs.
+* **aqoutputpath* is the location where you will write the air quality and crash outputs
 These lines look like this:
 {
   "description": "example soundcast use",
@@ -25,6 +30,5 @@ These lines look like this:
     "aqoutputpath": "d:/bca_outputs/aq_crash_alt.xlsx"
   },
 
-**outputpath** is the location where you want to write the outputs of the benefit-cost script.
-baseline and alternative **filepath**: is where you will write the skims as an intermediary step. 
+
 
