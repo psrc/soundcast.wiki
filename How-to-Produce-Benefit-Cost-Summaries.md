@@ -2,6 +2,29 @@
 1. Run a **baseline and alternative scenario**. Save all outputs on the same same server.They should be on the same server so that you can run access the EMME projects for network calculations locally and the paths are not messed up.
 ## Setup the server and configuration file
 2. Clear out about **60 GB of space** on the server where you will run the benefit-cost calculations. Currently the code writes out the necessary matrix outputs as an intermediary step (unfortunately).
-3. Edit the configuration file in your baseline run folder located at **\scripts\summarize\benefit_cost\benefit_configuration.json**
+3. Edit the top 20 lines of configuration file in your baseline run folder located at **\scripts\summarize\benefit_cost\benefit_configuration.json** to point to your baseline and configuration runs.
+These lines look like this:
+{
+  "description": "example soundcast use",
+  "year": 2040,
+  "outputpath": "d:/bca_outputs/soundcast_bc_test.csv",
+  "constantdollars": 2014,
+  "max_zone_id": 3700,
 
+  "baseline": {
+    "description": "2040_no_build",
+    "filepath": "d:/bca_outputs/2040_no_build.h5",
+    "inputpath": "d:/soundcast_no_build_no_tolls/new",
+    "aqoutputpath": "d:/bca_outputs/aq_crash_base.xlsx"
+  },
+
+  "alternative": {
+    "description": "2025_20_5",
+    "filepath": "d:/bca_outputs/2025_20_5.h5",
+    "inputpath": "d:/brice/sc_2025_20_5",
+    "aqoutputpath": "d:/bca_outputs/aq_crash_alt.xlsx"
+  },
+
+**outputpath** is the location where you want to write the outputs of the benefit-cost script.
+baseline and alternative **filepath**: is where you will write the skims as an intermediary step. 
 
