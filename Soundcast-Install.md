@@ -14,6 +14,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * After installed, open an Anaconda prompt and navigate to the Soundcast repository. 
 * Run the following command to build a virtual environment for Soundcast:
     > conda env create -f inputs\soundcast.yml
+* This could take several minutes, be patient. If you need to uninstall the soundcast environment you can use the command conda env remove -n soundcast
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     > activate soundcast
     * Every time a new prompt is opened, the virtual environment must be activated as above. This ensures that Python is using the correct set of libraries to run Soundcast. 
