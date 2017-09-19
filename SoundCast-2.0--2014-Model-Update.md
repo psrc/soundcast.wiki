@@ -8,5 +8,4 @@ The 2014 household survey was used to re-estimate all the models in [DaySim](htt
 
 Several important improvements were made to the [truck model](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks).
 
-The truck model was updated to only allow heavy truck productions in areas with industrial land use. See more [about truck model updates](https://www.psrc.org/sites/default/files/sctwg-201608-pres.pdf).
-
+The truck model was updated to only allow heavy truck productions in areas with industrial land use. 
