@@ -38,3 +38,18 @@ This is a hard category to validate:
 No counts.
 No observed Data (flows).
 
+ Four Scenarios:
+No Build (2014 network, 2040 land use)
+No Toll (2040 network & land use
+Toll 10/5 (2040 network, 2040 land use, 10 cents per mile during peak, 5 cents off peak)
+Toll 20/2 (2040 network, 2040 land use, 20 cents per mile during peak, 2 cents off peak)
+Show Dashboard
+https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-2040-Sensitivity-Tests/SoundcastResults
+
+2014 Base
+2014 Base Land Use and Highway + 2040 Transit
+
+Tableau Notebook:
+https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-2040-Transit-2014-Pop/SoundcastResults
+
+
