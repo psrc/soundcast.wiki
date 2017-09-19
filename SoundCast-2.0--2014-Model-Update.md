@@ -1,4 +1,4 @@
-SoundCast 2.0 includes several model improvements, including truck model improvements, the use of a 2014 household survey for estimation and calibration to 2014 observed network conditions.
+SoundCast 2.0 includes several model improvements, including truck model improvements, the use of a 2014 household survey for estimation, calibration to 2014 observed network conditions, and sensitivity tests.
 
 ## Truck Model Updates
 Several important improvements were made to the [truck model](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks).
