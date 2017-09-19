@@ -1,4 +1,4 @@
-In 2014, PSRC conducted a [household travel survey](https://www.psrc.org/travel-surveys-spring-2014-household-survey). SoundCast 2.0 was estimated using the 2014 survey.
+SoundCast 2.0 was estimated using the [2014 household travel survey](https://www.psrc.org/travel-surveys-spring-2014-household-survey).
 
 The coefficients from this round of estimation can be found by:
 1. Downloading the file [here](https://github.com/psrc/soundcast/blob/master/docs/Daysim1.8%20Users%20Guide.xlsx) that shows all the variables in the models.
