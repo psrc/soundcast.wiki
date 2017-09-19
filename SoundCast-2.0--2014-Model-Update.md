@@ -1,4 +1,4 @@
-SoundCast 2.0 includes several model improvements, including the following:
+SoundCast 2.0 includes the following model improvements:
 * [truck model improvements](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks).
 * [the use of a 2014 household survey for estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation)
 * [calibration to 2014 observed network conditions](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Calibration)
