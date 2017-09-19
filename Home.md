@@ -6,4 +6,4 @@
 
 ### Other Soundcast Pages:
 - [Produce Tableau Summaries](https://github.com/psrc/soundcast/wiki/Produce-Tableau-Summaries)
-
+- [SoundCast 2.0 - 2014 Update](https://github.com/psrc/soundcast/wiki/SoundCast-2.0--2014-Model-Update)
