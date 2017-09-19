@@ -8,3 +8,4 @@
 - [Produce Tableau Summaries](https://github.com/psrc/soundcast/wiki/Produce-Tableau-Summaries)
 - [SoundCast 2.0 - 2014 Update](https://github.com/psrc/soundcast/wiki/SoundCast-2.0--2014-Model-Update)
 - [How does SoundCast work?](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
+- [More documentation on the PSRC website] (https://www.psrc.org/activity-based-travel-model-soundcast)
