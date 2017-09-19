@@ -1,8 +1,8 @@
 SoundCast 2.0 includes several model improvements, including the following:
 * [truck model improvements](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks).
 * [the use of a 2014 household survey for estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation)
-* the refresh of input variables to a [2014 base year](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Calibration).
 * [calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Calibration) to 2014 observed network conditions
-* sensitivity tests.
+* sensitivity tests
+* the refresh of input variables to a 2014 base year
 
 The 2014 data that was updated includes: parcel-based land use, the synthetic population, external demand, networks, fares, airport demand, tolls, parking costs, and park and ride capacities.
