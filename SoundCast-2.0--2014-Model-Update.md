@@ -10,10 +10,3 @@ Several important improvements were made to the [truck model](https://github.com
 
 The truck model was updated to only allow heavy truck productions in areas with industrial land use. See more [about truck model updates](https://www.psrc.org/sites/default/files/sctwg-201608-pres.pdf).
 
-got more 
-Truck counts -smaller adjustment factors updated the generation
-updated port activity, externals
-updated the truck network based on places not allowed
-removed light trucks (medium and heavy trucks) 
-
-ATRI data analysis
