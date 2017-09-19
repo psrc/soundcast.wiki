@@ -7,3 +7,11 @@ The 2014 data that was updated includes: parcel-based land use, the synthetic po
 The 2014 household survey was used to re-estimate all the models in [DaySim](https://github.com/RSGInc/DaySim/wiki) model suite.
 
 The truck model was updated to only allow heavy truck productions in areas with industrial land use. See more [about truck model updates](https://www.psrc.org/sites/default/files/sctwg-201608-pres.pdf).
+
+got more 
+Truck counts -smaller adjustment factors updated the generation
+updated port activity, externals
+updated the truck network based on places not allowed
+removed light trucks (medium and heavy trucks) 
+
+ATRI data analysis
