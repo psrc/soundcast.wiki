@@ -1,3 +1,9 @@
 SoundCast was originally built using a 2006 household travel survey and calibrated to 2010 network conditions.
 
 SoundCast 2.0 includes several model improvements, including the use of a 2014 household survey for estimation and 2014 observed network conditions.
+
+The 2014 data that was updated includes: parcel-based land use, the synthetic population, external demand, networks, fares, airport demand, tolls, parking costs, and park and ride capacities.
+
+The 2014 household survey was used to re-estimate all the models in DaySim (hyperlink) model suite.
+
+The truck model was updated to only allow heavy truck productions in areas with industrial land use. See more [here](https://www.psrc.org/sites/default/files/sctwg-201608-pres.pdf)
