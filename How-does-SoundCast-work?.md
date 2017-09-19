@@ -1,1 +1,0 @@
-Check out this [SoundCast Design presentation](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf).
