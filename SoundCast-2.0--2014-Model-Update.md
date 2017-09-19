@@ -8,8 +8,9 @@ The 2014 data that was updated includes: parcel-based land use, the synthetic po
 
 
 ## Model estimation
-The 2014 household survey was used to re-estimate all the models in [DaySim](https://github.com/RSGInc/DaySim/wiki) model suite. Learn more about the [re-estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation)
+The 2014 household survey was used to re-estimate all the models in [DaySim](https://github.com/RSGInc/DaySim/wiki) model suite. Learn more about the [re-estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation).
 
 ## Model calibration
+SoundCast was calibrated to 2014 traffic counts and transit boardings.
 
 ## Model sensitivity tests
