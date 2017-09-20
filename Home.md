@@ -10,5 +10,5 @@
 - [SoundCast 2.0](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 - [More documentation on the PSRC website](https://www.psrc.org/activity-based-travel-model-soundcast)
 
-### Other Soundcast Pages:
+### Other How To:
 - [Produce Tableau Summaries](https://github.com/psrc/soundcast/wiki/Produce-Tableau-Summaries)
