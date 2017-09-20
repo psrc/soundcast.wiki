@@ -1,5 +1,5 @@
 # Design Features
-* [Overview Presentation: How does SoundCast work?](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
+* [Overview Presentation](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
 * [Daysim Person Trip Demand](https://github.com/RSGInc/DaySim/wiki)
 * [Overall Design with Feedback and Assignment](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
 * [Trucks](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks)
