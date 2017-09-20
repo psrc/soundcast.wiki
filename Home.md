@@ -7,7 +7,6 @@
 
 
 ## SoundCast Theory and Calibration
-- [How does SoundCast work?](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
 - [SoundCast 2.0](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 - [More documentation on the PSRC website](https://www.psrc.org/activity-based-travel-model-soundcast)
 
