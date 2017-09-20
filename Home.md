@@ -1,5 +1,6 @@
-## Soundcast Installation and User Guide
+# Soundcast Installation and User Guide
 
+## Install and Run
 - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
 - [Configuration and Setup](https://github.com/psrc/soundcast/wiki/Setup)
 - [Run Soundcast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
@@ -12,3 +13,4 @@
 
 ### Other How To:
 - [Produce Tableau Summaries](https://github.com/psrc/soundcast/wiki/Produce-Tableau-Summaries)
+-- [Produce Benefit-Cost Summaries](https://github.com/psrc/soundcast/wiki/How-to-Produce-Benefit-Cost-Summaries)
