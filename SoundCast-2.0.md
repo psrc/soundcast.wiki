@@ -16,4 +16,4 @@
 # Sensitivity Tests
 * [Sensitivity Tests](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Sensitivity-Tests)
 _________________________________________________________________________________________________________________________
-### - [More detailed documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
+### [More detailed documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
