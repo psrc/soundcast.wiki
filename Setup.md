@@ -19,3 +19,14 @@ The default setting for Soundcast is to run all model components, including
 - summaries
 
 These components may be run or skipped individually, as defined by parameters in input_configuration.py. The default settings should not be changed to run a standard full model run. If a run is interrupted or only assignment or summary scripts need to be run, True/False statements can be used to control whether model components are executed. 
+
+## Running Soundcast
+To start a Soundcast run, set configuration parameters, then open a command prompt. Clone this repository or download as a ZIP file. Use the command prompt to navigate to the Soundcast directory ('cd D:/user/models/soundcast').
+
+Start the virtual environment:
+`activate soundcast`
+
+Next to the cursor, you should see "(soundcast)" indicating your virtual environment is active. To start a new run:
+`python run_soundcast.py`
+
+Sit back and relax. Run times are about 15 hours on PSRC servers. 
