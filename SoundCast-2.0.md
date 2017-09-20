@@ -4,7 +4,7 @@
 
 # Design Features
 * [Daysim Person Trip Demand](https://github.com/RSGInc/DaySim/wiki)
-* [Overall Design](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
+* [Overall Design with Feedback and Assignment](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
 * [Trucks](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks)
 * [Externals](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Externals)
 * [Airport](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Airport)
