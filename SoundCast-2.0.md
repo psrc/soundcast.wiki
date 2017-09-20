@@ -18,4 +18,4 @@ ________________________________________________________________________________
 
 
 ### [Example Model Outputs](https://github.com/psrc/soundcast/wiki/Example-Model-Outputs) ###
-### [More detailed documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
+### [More Detailed Documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
