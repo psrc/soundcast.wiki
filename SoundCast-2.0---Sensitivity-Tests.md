@@ -1,4 +1,4 @@
-Several sensitivity tests were run to prepare SoundCast for use in the plan.  Many were related to pricing and a few were related to land use. 
+Several sensitivity tests were run to prepare SoundCast for use in the plan, testing sensitivity to pricing, networks, and land use.
 
 [This Tableau dashboard](https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-2040-Sensitivity-Tests/SoundcastResults) shows some model results from sensitivity tests with road user charges. These are four scenarios that were tested:
 * No Build (2014 network, 2040 land use)
