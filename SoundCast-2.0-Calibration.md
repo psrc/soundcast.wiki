@@ -1,5 +1,5 @@
 SoundCast 2.0 was calibrated to the following data sources:
-* 2014 Household Survey
+* [the 2014 Household Travel Survey](https://www.psrc.org/travel-surveys-spring-2014-household-survey)
 * 2014 Highway Counts and Truck Counts
 * 2014 Transit Boardings
 
