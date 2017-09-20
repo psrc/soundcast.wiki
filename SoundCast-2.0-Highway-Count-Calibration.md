@@ -45,3 +45,4 @@ Primary Screenline     | Screenline | Modeled Volume | Observed Volume | Differe
 | Woodinville          | 71         | 147,800        | 87,900          | 59,800     | 68%          |
 |                      | Total      | 1,526,600      | 1,561,400       | -34,800    | -2%          |
 
+[Freeway Volumes by Time of Day](https://github.com/psrc/soundcast/blob/master/docs/Freeway%20Counts%20Time%20of%20Day.jpg)
