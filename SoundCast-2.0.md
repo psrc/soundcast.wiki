@@ -6,7 +6,7 @@
 * [Daysim Person Trip Demand](https://github.com/RSGInc/DaySim/wiki)
 * [Overall Design](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
 * [Trucks](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks)
-* Externals
+* [Externals](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Externals)
 * [Airport](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Airport)
 * [Bike Assignment and Mode Choice](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-bike-assignment-and-mode-choice)
 
