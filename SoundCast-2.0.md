@@ -10,7 +10,7 @@
 * [Bike Assignment and Mode Choice](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-bike-assignment-and-mode-choice)
 
 # Calibration
-* [2014 Estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation)
+* [2014 Estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0--Estimation)
 * [2014 Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Calibration)
 
 # Sensitivity Tests
