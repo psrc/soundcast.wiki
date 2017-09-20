@@ -5,6 +5,7 @@
 - [Configuration and Setup](https://github.com/psrc/soundcast/wiki/Setup)
 - [Run Soundcast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
+__________________________________________________________
 
 ## [SoundCast 2.0 Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 
