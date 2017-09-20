@@ -1,1 +1,9 @@
-stuff
+Several sensitivity tests were run to prepare SoundCast for use in the plan.  Many were related to pricing and a few were related to land use. 
+
+(This Tableau dashboard](https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-2040-Sensitivity-Tests/SoundcastResults) shows some model results from road user charge tests. These are four scenarios that were tested:
+* No Build (2014 network, 2040 land use)
+* No Toll (2040 network & land use
+* Toll 10/5 (2040 network, 2040 land use, 10 cents per mile during peak, 5 cents off peak)
+* Toll 20/2 (2040 network, 2040 land use, 20 cents per mile during peak, 2 cents off peak)
+
+
