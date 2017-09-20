@@ -3,6 +3,7 @@
 # Install and Run
 - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
 - [Configuration, Setup, and Run](https://github.com/psrc/soundcast/wiki/Setup)
+- [Interpret Results]
 - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
 __________________________________________________________
 
