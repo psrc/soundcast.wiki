@@ -7,7 +7,7 @@
 * [Trucks](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Trucks)
 * Externals
 * [Airport](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Airport)
-* [bike assignment and mode choice](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-bike-assignment-and-mode-choice)
+* [Bike Assignment and Mode Choice](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-bike-assignment-and-mode-choice)
 
 # Calibration
 * [2014 Estimation](https://github.com/psrc/soundcast/wiki/SoundCast-2.0---Re-estimation)
