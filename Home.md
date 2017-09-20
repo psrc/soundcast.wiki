@@ -6,7 +6,7 @@
 - [Run Soundcast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
 
-## SoundCast Theory and Calibration
+## [SoundCast 2.0 Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 - [SoundCast 2.0](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 - [More documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
 
