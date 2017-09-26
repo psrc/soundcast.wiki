@@ -1,9 +1,13 @@
 The code uses the Emme Tool for creating matrices to create the 84 total demand and skim matrices needed for the model run. The code overwrites any existing matrices as DaySim will be feeding new demand each time it access Emme for skimming and the skims should change due to the new demand. There are 21 demand trip tables and 63 total skim tables being created for auto modes (time, cost and distance).
 
 The value of time classes as set as following:
+
 if vot[x] < 13.07: vot[x]=1
-            elif vot[x] < 26.14: vot[x]=2
-            else: vot[x]=3
+
+           
+  elif vot[x] < 26.14: vot[x]=2
+            
+  else: vot[x]=3
 
 Naming convention is: class (2 characters), toll/notoll(2 characters), income (1 number), type (1 character)
 * svtl1v - SOV Toll Income Level 1 Demand
