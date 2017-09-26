@@ -2,16 +2,9 @@ The code uses the Emme Tool for creating matrices to create the 84 total demand 
 
 The value of time classes as set as following:
 
-if vot[x] < 13.07: 
-
-  vot[x]=1
-      
-elif vot[x] < 26.14:
- 
-   vot[x]=2
-            
-else: 
-    vot[x]=3
+if vot[x] < 13.07: vot[x]=1
+elif vot[x] < 26.14:vot[x]=2
+else: vot[x]=3
 
 Naming convention is: class (2 characters), toll/notoll(2 characters), income (1 number), type (1 character)
 * svtl1v - SOV Toll Income Level 1 Demand
