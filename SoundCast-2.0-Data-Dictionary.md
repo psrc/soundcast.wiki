@@ -1,1 +1,1 @@
-[Matrix Names]
+[Matrix Names](https://github.com/psrc/soundcast/wiki/SoundCast-2.0-Matrix-Names)
