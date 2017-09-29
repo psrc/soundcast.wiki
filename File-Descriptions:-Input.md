@@ -1,0 +1,61 @@
+Input Directory:
+
+- /4k: initially empty
+- /IntraZonals
+    - destination_tt.in
+    - origin_tt.in
+    - taz_acres.in
+- /accessibility
+    - all_streets_links_2014.csv
+    - all_streets_nodes_2014.csv
+    - enlisted_personnel.csv
+- /coefficients
+    - Coefficient files
+- /skim_params
+    - bike_assignment.json
+    - bike_network_setup.json
+    - bike_skim_setup.json
+    - bike_walk_assignment.json
+    - bike_walk_matrix_dict.json
+    - demand_crosswalk_ab_4k_dictionary.json
+    - demand_matrix_dictionary.json
+    - emme_bank_dimensions.json
+    - extended_transit_assignment.json
+    - extended_transit_assignment_lr.json
+    - general_attribute_based_skim.json
+    - general_generalized_cost_skim.json
+    - general_path_based_assignment.json
+    - general_path_based_volume.json
+    - intrazonal_dictionary.json
+    - link_calculation.json
+    - matrix_balancing_spec.json
+    - matrix_calc_spec.json
+    - matrix_calculation.json
+    - node_calculation.json
+    - time_of_day.json
+    - time_of_day_crosswalk_ab_4k_dictionary.json
+    - tolls.json
+    - transit_fare_dictionary.json
+    - transit_line_calculation.json
+    - transit_line_definition.json
+    - transit_segment_calculation.json
+    - transit_skim_aggregate_matrix_names.json
+    - transit_skim_setup.json
+    - transit_skim_setup_lr.json
+    - truck_model.json
+    - user_classes.json
+- /supplemental
+- /trucks
+- /vdfs
+- ObservedTravelTimes.xlsx
+- lu_type.csv
+- observed_screeline_volumes.json
+- observed_travel_times.json
+- parking_gz.csv
+- psrc-roster.combinations.csv
+- psrc_node_node_index.dat
+- psrc_roster.csv
+- screenline_dict.json
+- soundcast.yml
+- taz2010.geojson
+- transit_agency_dict.json
