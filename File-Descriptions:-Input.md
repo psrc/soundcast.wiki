@@ -1,15 +1,15 @@
 Input Directory:
 
-- /4k: initially empty
-- /IntraZonals
-    - destination_tt.in
-    - origin_tt.in
-    - taz_acres.in
-- /accessibility
-    - all_streets_links_2014.csv
-    - all_streets_nodes_2014.csv
-    - enlisted_personnel.csv
-- /coefficients
+- **/4k**: initially empty
+- **/IntraZonals**
+    - **destination_tt.in**: terminal times (additional time penalty representing parking and arriving at final destination from a vehicle) at destination zones, in minutes
+    - *8origin_tt.in**: terminal times at origin in minutes
+    - **taz_acres.in**: TAZ area, used to calculate intrazonal travel distance, as the radius of a circle equal to TAZ area
+- **/accessibility**
+    - **all_streets_links_2014.csv**: detailed all-streets network links used for calculating link-based walking distance between parcels and built environment characteristics (e.g., number of intersections)
+    - **all_streets_nodes_2014.csv**: all-streets nodes
+    - **enlisted_personnel.csv**: parcel-based military personnel throughout the region, used for special trip generation in military facilities
+- **/coefficients**
     - Coefficient files
 - /skim_params
     - bike_assignment.json
