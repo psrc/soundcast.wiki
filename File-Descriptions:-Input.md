@@ -45,8 +45,25 @@ Input Directory:
     - truck_model.json
     - user_classes.json
 - /supplemental
+    - gravity_model.json
+    - inc_college_dict.json
+    - inc_k12_dict.json
+    - inc_size_workers_dict.json
+    - inc_veh_dict.json
+    - matrix_balancing_spec.json
+    - mode_dict.json
+    - parameters.json
+    - purp_tod_dict.json
+    - supplemental_matrices_dict.txt
+    - time_dict.json
 - /trucks
+    - origin_emp_dict.txt
+    - truck_emp_dict.txt
+    - truck_gen_calc_dict.txt
+    - truck_matrices_dict.txt
+    - truck_tod_factor_dict.txt
 - /vdfs
+    - vdfsXtoY.txt, for time period XtoY
 - ObservedTravelTimes.xlsx
 - lu_type.csv
 - observed_screeline_volumes.json
