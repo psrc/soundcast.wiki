@@ -8,38 +8,44 @@ This script also attaches bike facility information to each link, based on the B
 Intersecting raster elevation and network data is a relative simple but time consuming process. It does require some cleaning after the fact to account for undesired representation of elevation changes across water bodies. Raster elevations represent changes under water, so bridge links appear to travel up and down the lake bottom or sea floor. To account for this we simple zero-out upslope on all bridges and ferry links. This is done using an intersection of a water body shapefile and the network shapefile, where slope values are amended programmatically. 
 After this data is processed, a new file is created: emme_attr.in, which serves as the input the assignment and skimming process.
 
-##Assignment and Skimming
+## Assignment and Skimming
 The script bike_model.py performs all the assignment and skimming portions of the bike model, using ‘bike_configuration.py’ as a control file for input parameters. Part of the early processing  of the script occurs on the daily emmebank because AADT is required for calculations, but assignment and skimming are currently only executed on the 7to8 time period. 
 
-The slope and bike facility attributes are imported into a project from the emme_attr.in attribute, which should be unique for each network. (This attribute file is created separately as described above.) The attribute file adds link attributes for directional upslope and a numeric bike facility type. Once imported, these values are converted to factors which calculate perceived travel distance. The factors are contained in the bike_configuration.py file and are currently based off Portland results. For slope, 3 tiers are defined based on the upslope .
+The slope and bike facility attributes are imported into a project from the emme_attr.in attribute, which should be unique for each network. (This attribute file is created separately as described above.) The attribute file adds link attributes for directional upslope and a numeric bike facility type. Once imported, these values are converted to factors which calculate perceived travel distance. The factors are contained in the bike_configuration.py file and are currently based off Portland results. For slope, 3 tiers are defined based on the upslope.
 
 Table 1: Slope Perception Factors, from Broach et al. (2012)
-Link Elevation Gain	Factor
-2-4%	0.371
-4-6%	1.203
->6%	3.239
+
+| Link Elevation Gain | Factor |
+| ---- | ----- |
+| 2-4% | 0.371 |
+| 4-6% | 1.203 |
+| >6% | 3.239 |
 
 The script separates links into these three bins and assigns each a factor, which will be combined with other factors to produce the perceived travel distance. The other additional factor is the bicycle facility type, which is calculated similarly, using the following bin definitions.
 
 Table 2: Facility Type Perception Factors, based on Broach et al. (2012)
-Bike Facility Type	PSRC Bike Facility 	Perception Factor
-Premium	Off-street trail	-0.160
-Standard	Painted Bike Lane	-0.108
-None		0
+
+| Bike Facility Type| Perception Factor |
+| ----------------- | ----------------- |
+| Premium Off-street trail | -0.160 |
+| Standard Painted Bike Lane | -0.108 |
+| None | 0 |
 
 Note that we sorted PSRC facilities into designations of premium, standard, or none, since Portland and Seattle use different bike infrastructure designs and designations. The premium category represents optimal riding conditions for all ages and abilities, where riders are separated fully from vehicle and pedestrian traffic. Standard represents some basic facilities such as striped lanes. Notice that these factors are negative, suggesting that any mile traveled on a premium or standard facility would feel 16 and 10% shorter, respectively, than riding on a link with no bicycle provisions. The script adds a facility perception factor coefficient for each link, based on its type. 
 
 Finally, another coefficient is added for link AADT, to account for the influence of adjacent vehicle volume on the link. This is calculated using the following assumptions. These are only calculated for links with no bike facilities. It is assumed that links with bike facilities are unaffected by adjacent volume, though that may not be realistic. 
  
 Table 3. Auto Volume Perception Factors, based on Broach et al. (2012)
-AADT	Factor
-10,000 – 20,000	0.368
-20,000 – 30,000	1.40
->30,0000	7.157
+
+AADT | Factor |
+| ---- | ---- |
+| 10,000–20,000	| 0.368 |
+| 20,000–30,000	| 1.40|
+| >30,0000 | 7.157 |
 
 Each link has a slope, facility, and AADT factor after this process. A perceived biking distance is then calculated by summing all these factors.
 
-##Weighting Calculation
+## Weighting Calculation
 The perception factors used by Broach et al. represent the relative values for different link attributes, but these must be modified for use in Emme. By Broach’s definition, a relative attribute value for links with slope between 2 and 4% is 0.371. This means that a person will equate 1.37 mile traveled on flat ground to 1 mile at 2 to 4% grade. In other words, someone would be willing to bike an additional third of a mile to avoid biking a mile on a moderate slope. All the perception factors used here can be interpreted similarly. Assuming that there are no interaction factors between the different attributes, the weights can be summed linearly, so the total perception factor on a link is calculated as such:
 
 ` w_tot=w_facility+w_slope+w_volume 	(1)`
