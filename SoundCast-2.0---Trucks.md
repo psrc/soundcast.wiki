@@ -36,6 +36,7 @@ different truck types: light, medium, and heavy. These are presented in Table 29
 consumption rates are the equivalent of truck trip attraction rates, and are provided in Table 30
 by truck type and industry.
 
+
 ### Truck Trip Production Rates
 
 
@@ -69,6 +70,19 @@ by truck type and industry.
 | Households                        | 0.0071 |  0.0385 |
 
 
+## Truck Refactoring
+The trip rates for trucks are based on a variety of data sources including both local and national
+data. Due to the variability of data availability locally and the strong differences between truck
+travel by region, a set of regional adjustment factors were calculated for truck production and
+attraction rates. These adjustments were developed iteratively and are based on observed truck
+counts across the region.  
+
+### Truck Trip Adjustment Factors
+
+| Area        | Heavy | Medium |
+|-------------|:-----:|:------:|
+| Productions | 0.413 |  0.309 |
+| Attractions | 1.375 |   0.5  |
 
 ### truck improvements
 
