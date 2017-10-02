@@ -1,38 +1,38 @@
-The following is a list of files produced by the model in the `outputs` folder under the master model directory:
+The following is a list of files produced by the model in the `outputs` folder under the model directory root:
 
-|File Name|Description|
-|----|-----------|
+|File Name|File Type|Description|
+|---------|---------|-----------|
 |**DaySim**|
-|[_trip.tsv](https://github.com/psrc/soundcast/wiki/Outputs#trip-file-_triptsv)|Trips|
-|[_tour.tsv](https://github.com/psrc/soundcast/wiki/Outputs#tour-file-_tourtsv)|Tours|
-|[_person_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#person-day-file-_person_daytsv)|Person-day pattern|
-|[_household_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#household-day-file-_household_daytsv)|Household-day pattern|
-|[_person.tsv](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Persons|
-|[_household.tsv](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Households|
-|_full_half_tour.tsv|Full half tours (empty)|
-|_joint_tour.tsv|Joint tours (empty)|
-|_partial_half_tour.tsv|Partial half tours (empty)
-|daysim_outputs.h5|DaySim outputs in HDF5 format|
-|aggregate_logsums.*.dat|Aggregate logsum files|
-|archive_daysim_configuration.properties|DaySim configuration file|
-|archive_park_and_ride_shadow_prices.txt|Park-and-ride shadow prices|
-|[archive_shadow_prices.txt](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|Shadow prices|
-|[buffered_parcels.dat](https://github.com/psrc/soundcast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
+|[_trip.tsv](https://github.com/psrc/soundcast/wiki/Outputs#trip-file-_triptsv)|File|Trips|
+|[_tour.tsv](https://github.com/psrc/soundcast/wiki/Outputs#tour-file-_tourtsv)|File|Tours|
+|[_person_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#person-day-file-_person_daytsv)|File|Person-day pattern|
+|[_household_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#household-day-file-_household_daytsv)|File|Household-day pattern|
+|[_person.tsv](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Persons|
+|[_household.tsv](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Households|
+|_full_half_tour.tsv|File|Full half tours (empty)|
+|_joint_tour.tsv|File|Joint tours (empty)|
+|_partial_half_tour.tsv|File|Partial half tours (empty)
+|daysim_outputs.h5|File|DaySim outputs in HDF5 format|
+|aggregate_logsums.*.dat|File|Aggregate logsum files|
+|archive_daysim_configuration.properties|File|DaySim configuration file|
+|archive_park_and_ride_shadow_prices.txt|File|Park-and-ride shadow prices|
+|[archive_shadow_prices.txt](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|File|Shadow prices|
+|[buffered_parcels.dat](https://github.com/psrc/soundcast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
 |**Others**||
-|bike_volumes.csv|Assigned bike volumes|
-|bike_attr.csv|Bike attributes|
-|gq_prod_att.csv|Group quarter productions and attractions|
-|prod_att.csv|Productions and attractions in the region|
-|supplemental_summary.csv|Supplemental models summary; under `outputs/supplemental`|
+|bike_volumes.csv|File|Assigned bike volumes|
+|bike_attr.csv|File|Bike attributes|
+|gq_prod_att.csv|File|Group quarter productions and attractions|
+|prod_att.csv|File|Productions and attractions in the region|
+|supplemental_summary.csv|File|Supplemental models summary; under `outputs/supplemental`|
 |**Summaries**| |
-|WorkFAZReport.xslx|Summary of work locations by FAZ|
-|TimeChoiceReport.xlsx|DaySim time-of-day model summary|
-|LongTermReport.xlsx|Long-term choice models summary|
-|DaySimDestChoiceReport.xlsx|Destination choice model summary|
-|ModeChoiceReport.xlsx|Mode choice model summary|
-|DayPatternReport.xlsx|Day pattern model summary|
-|DaysimReport.xlsx|DaySim demand summary|
-|landuse_summary.xlsx|Land-use data (buffered parcel file) and synthetic population summary|
+|WorkFAZReport.xslx|File|Summary of work locations by FAZ|
+|TimeChoiceReport.xlsx|File|DaySim time-of-day model summary|
+|LongTermReport.xlsx|File|Long-term choice models summary|
+|DaySimDestChoiceReport.xlsx|File|Destination choice model summary|
+|ModeChoiceReport.xlsx|File|Mode choice model summary|
+|DayPatternReport.xlsx|File|Day pattern model summary|
+|DaysimReport.xlsx|File|DaySim demand summary|
+|landuse_summary.xlsx|File|Land-use data (buffered parcel file) and synthetic population summary|
 
 ## DaySim
 
