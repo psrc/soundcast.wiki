@@ -3,10 +3,12 @@ separates medium & heavy trucks for analysis purposes, which are defined to matc
 definitions rely primarily on weight, these categories also are loosely correlated to other
 defining characteristics of trucks for other purposes. The following general categories of trucks
 are used:
+
 * Medium trucks are defined as single unit, six or more tires, two to four axles and
 16,000 to 52,000 lbs. gross vehicle weight; and
 * Heavy trucks are defined as double or triple unit, combinations, five or more axles,
 and greater than 52,000 lbs. gross vehicle weight.
+
 In these definitions, the medium trucks are directly correlated to single-unit trucks collected in
 the WSDOT truck counts, and heavy trucks are directly correlated to double- and triple-unit
 trucks in the counts. Commercial vehicle trips (Light Trucks) are not included in the truck model because they are captured, at least in part, by Daysim (the Activity Based Model engine in Soundcast).   
