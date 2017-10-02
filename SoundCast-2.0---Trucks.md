@@ -20,15 +20,15 @@ categories. This process provides more accuracy for truck travel and allows for 
 relationship between the commodities being estimated in the external trip model and the
 allocation of these commodities to TAZs within the region. The employment categories used in
 the truck model are:
-• Agriculture/Forestry/Fishing
-• Mining
-• Construction
-• Manufacturing (Products and Equipment)
-• Transportation/Communication/Utilities
-• Wholesale
-• Retail
-• FIRES
-• Education and Government    
+* Agriculture/Forestry/Fishing
+* Mining
+* Construction
+* Manufacturing (Products and Equipment)
+* Transportation/Communication/Utilities
+* Wholesale
+* Retail
+* FIRES
+* Education and Government    
 
 truck improvements
 
