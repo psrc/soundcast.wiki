@@ -30,43 +30,11 @@ the truck model are:
 * FIRES
 * Education and Government    
 
-Truck Trip Rates
+## Truck Trip Rates
 Truck trip production rates for internal truck travel were developed separately for the three
 different truck types: light, medium, and heavy. These are presented in Table 29. Truck trip
 consumption rates are the equivalent of truck trip attraction rates, and are provided in Table 30
 by truck type and industry.
-Table 29. Truck Trip Production Rates
-Employment Category
-Truck Type
-Heavy Medium Light
-Agriculture/Forestry/Fishing 0.2366 0.0889 0.4102
-Mining 0.3405 0.0889 0.4102
-Construction 0.0856 0.0998 0.4102
-Manufacturing – Products 0.2661 0.0858 0.3466
-Manufacturing – Equipment 0.0953 0.0858 0.3466
-TCU 0.1075 0.2079 0.3466
-Wholesale 0.1337 0.2552 0.3466
-Retail Trade 0.0463 0.1637 0.3281
-FIRES 0.0044 0.0434 0.1615
-Education and Government 0.0068 0.0297 0. 1615
-Households 0.0031 0.0358 0.0928
-Table 30. Truck Trip Attraction Rates
-Employment Category
-Truck Type
-Heavy Medium Light
-Agriculture/Forestry/Fishing 0.0988 0.2831 1.3161
-Mining 5.0897 14.8073 47.9052
-Construction 0.0290 0.0876 0.2585
-Manufacturing – Products and
-Equipment
-0.0208
- 0.0538 0.2581
-TCU 0.0378 0.0998 0.5082
-Wholesale 0.0087 0.0352 0.1464
-Retail Trade 0.0032 0.0123 0.0501
-FIRES 0.0088 0.0375 0.1591
-Education and Government 0.0073 0.0160 0.0966
-Households 0.0071 0.0385 0.1732 
 
 
 truck improvements
