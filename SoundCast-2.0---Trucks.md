@@ -13,7 +13,7 @@ In these definitions, the medium trucks are directly correlated to single-unit t
 the WSDOT truck counts, and heavy trucks are directly correlated to double- and triple-unit
 trucks in the counts. Commercial vehicle trips (Light Trucks) are not included in the truck model because they are captured, at least in part, by Daysim (the Activity Based Model engine in Soundcast).
 
-# Employment Data used for Truck Generation
+## # Employment Data used for Truck Generation
 The socioeconomic data used in the truck model are consistent with those data used in the
 passenger model, except that the employment data are stratified into more employment
 categories. This process provides more accuracy for truck travel and allows for a direct
