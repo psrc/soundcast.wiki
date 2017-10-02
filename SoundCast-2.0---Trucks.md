@@ -11,7 +11,24 @@ and greater than 52,000 lbs. gross vehicle weight.
 
 In these definitions, the medium trucks are directly correlated to single-unit trucks collected in
 the WSDOT truck counts, and heavy trucks are directly correlated to double- and triple-unit
-trucks in the counts. Commercial vehicle trips (Light Trucks) are not included in the truck model because they are captured, at least in part, by Daysim (the Activity Based Model engine in Soundcast).   
+trucks in the counts. Commercial vehicle trips (Light Trucks) are not included in the truck model because they are captured, at least in part, by Daysim (the Activity Based Model engine in Soundcast).
+
+# Employment Data used for Truck Generation
+The socioeconomic data used in the truck model are consistent with those data used in the
+passenger model, except that the employment data are stratified into more employment
+categories. This process provides more accuracy for truck travel and allows for a direct
+relationship between the commodities being estimated in the external trip model and the
+allocation of these commodities to TAZs within the region. The employment categories used in
+the truck model are:
+• Agriculture/Forestry/Fishing
+• Mining
+• Construction
+• Manufacturing (Products and Equipment)
+• Transportation/Communication/Utilities
+• Wholesale
+• Retail
+• FIRES
+• Education and Government    
 
 truck improvements
 
