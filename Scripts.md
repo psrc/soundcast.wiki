@@ -1,19 +1,20 @@
-The BKRCast model uses Python scripts to access Emme software modules and perform data calculations. Most of the scripts reside in the `scripts` folder under the master model directory. Some main scripts reside in the master model directory. 
+Soundcast uses Python scripts to interact with Emme software modules and perform data calculations. Most of the scripts reside in the `scripts` folder under the master model directory. Some main scripts reside in the model root directory. 
 
 The following is a list of scripts used in the model system:
 
 |File|Description|
 |:----|:--------|
-|**Main**|
-|run_bkrcast.py|Primary BKRCast run file|
+|**Root**|
+|run_soundcast.py|Primary Soundcast run file|
 |[emme_configuration.py](emme_configuration)|Emme configuration settings file|
 |[input_configuration.py](input_configuration)|Model configuration settings file|
 |input_configuration_simple.py|Model configuration settings file (simple version)|
 |**Activity-Based Model (DaySim)**|
 |[daysim_configuration_template.properties](daysim_configuration)|DaySim configuration settings template file|
-|`scripts/` popsampler.py|DaySim population sampler
 |`scripts/network/` daysim_zone_input.py|Creates DaySim inputs: TAZ index file (`TAZIndex.txt`) and park-and-ride file (`p_r_nodes.csv`)
 |`scripts/accessibility/` accessibility.py|Runs accessibility calculations
+|`scripts/accessibility/` accessibility_configuration.py|Fine-tune settings for accessibility calculations
+|`scripts/accessibility/` accessibility_configuration.py|Fine-tune settings for accessibility calculations
 |`scripts/utils/` create_node_to_node_index.py|Creates node index file (`node_index_2014.txt`)
 |`scripts/utils/` shadow_pricing_check.py|Checks shadow pricing convergence
 |`scripts/utils/` update_parking.py|Updates parcel-level parking data
