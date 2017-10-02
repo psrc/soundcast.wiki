@@ -2,7 +2,9 @@ The following is a list of files produced by the model in the `outputs` folder u
 
 |File Name|File Type|Description|
 |---------|---------|-----------|
-|**DaySim**|
+|**Bike**|Folder||
+|bike_attr.csv|File|Link attributes for bike assignment|
+|**DaySim**|Folder||
 |[_trip.tsv](https://github.com/psrc/soundcast/wiki/Outputs#trip-file-_triptsv)|File|Trips|
 |[_tour.tsv](https://github.com/psrc/soundcast/wiki/Outputs#tour-file-_tourtsv)|File|Tours|
 |[_person_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#person-day-file-_person_daytsv)|File|Person-day pattern|
@@ -18,13 +20,7 @@ The following is a list of files produced by the model in the `outputs` folder u
 |archive_park_and_ride_shadow_prices.txt|File|Park-and-ride shadow prices|
 |[archive_shadow_prices.txt](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|File|Shadow prices|
 |[buffered_parcels.dat](https://github.com/psrc/soundcast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
-|**Others**||
-|bike_volumes.csv|File|Assigned bike volumes|
-|bike_attr.csv|File|Bike attributes|
-|gq_prod_att.csv|File|Group quarter productions and attractions|
-|prod_att.csv|File|Productions and attractions in the region|
-|supplemental_summary.csv|File|Supplemental models summary; under `outputs/supplemental`|
-|**Summaries**| |
+|run_*.log|File|Daysim log file
 |WorkFAZReport.xslx|File|Summary of work locations by FAZ|
 |TimeChoiceReport.xlsx|File|DaySim time-of-day model summary|
 |LongTermReport.xlsx|File|Long-term choice models summary|
@@ -32,7 +28,12 @@ The following is a list of files produced by the model in the `outputs` folder u
 |ModeChoiceReport.xlsx|File|Mode choice model summary|
 |DayPatternReport.xlsx|File|Day pattern model summary|
 |DaysimReport.xlsx|File|DaySim demand summary|
-|landuse_summary.xlsx|File|Land-use data (buffered parcel file) and synthetic population summary|
+|**Landuse**|Folder||
+|parcel_summary.xlsx|File|Avg, min, max, and std dev. for various land use metrics, for each regional growth center|
+|**Network**|Folder||
+|||
+|||
+|||
 
 ## DaySim
 
