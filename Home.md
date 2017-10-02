@@ -7,6 +7,11 @@
 - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
 - [SoundCast Run Log](https://github.com/psrc/soundcast/blob/dev/docs/SoundCast%20Run%20Log.xlsx)
 __________________________________________________________
+- Directory
+    - [Root](https://github.com/psrc/soundcast/wiki/Root-Directory)
+    - [Inputs](https://github.com/psrc/soundcast/wiki/Inputs)
+    - [Scipts](https://github.com/psrc/soundcast/wiki/Scripts)
+    - [Outputs](https://github.com/psrc/soundcast/wiki/Outputs)
 
 ## [SoundCast Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 
