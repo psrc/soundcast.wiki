@@ -10,7 +10,7 @@ __________________________________________________________
 - Directory
     - [Root](https://github.com/psrc/soundcast/wiki/Root-Directory)
     - [Inputs](https://github.com/psrc/soundcast/wiki/Inputs)
-    - [Scipts](https://github.com/psrc/soundcast/wiki/Scripts)
+    - [Scripts](https://github.com/psrc/soundcast/wiki/Scripts)
     - [Outputs](https://github.com/psrc/soundcast/wiki/Outputs)
 
 ## [SoundCast Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
