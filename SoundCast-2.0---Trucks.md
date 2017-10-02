@@ -36,7 +36,7 @@ different truck types: light, medium, and heavy. These are presented in Table 29
 consumption rates are the equivalent of truck trip attraction rates, and are provided in Table 30
 by truck type and industry.
 
-Table 29. Truck Trip Production Rates
+### Table 29. Truck Trip Production Rates
 
 
 | ﻿Employment Category          |  Heavy | Medium |
@@ -52,7 +52,8 @@ Table 29. Truck Trip Production Rates
 | FIRES                        | 0.0044 | 0.0434 |
 | Education & Government       | 0.0297 |    0   |
 | Households                   | 0.0031 | 0.0358 |
-truck improvements
+
+### truck improvements
 
 got more 
 Truck counts -smaller adjustment factors updated the generation
