@@ -1,4 +1,4 @@
-The master model directory should contain the following directories/files after a BKRCast model run:
+The master model directory should contain the following directories/files after a Soundcast model run:
 
 |Name|Type|Source|Description |
 |----|----|------------|----|
