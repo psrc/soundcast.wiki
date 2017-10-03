@@ -1,7 +1,7 @@
-# Soundcast Installation and User Guide
+# Soundcast User's Guide
+The wiki describes the basic theory and process to use Soundcast for travel modeling applications. 
 
 ## Sections
-----
 - Model Background
     - Overview
     - Model Design
