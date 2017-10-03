@@ -1,19 +1,26 @@
 # Soundcast Installation and User Guide
 
-# Install and Run
-- [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
-- [Configuration, Setup, and Run](https://github.com/psrc/soundcast/wiki/Setup)
-- [Interpret Results](https://github.com/psrc/soundcast/wiki/How-to-interpret-SoundCast-results)
-- [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
-- [SoundCast Run Log](https://github.com/psrc/soundcast/blob/dev/docs/SoundCast%20Run%20Log.xlsx)
-__________________________________________________________
-- Directory
+## Sections
+----
+- Model Background
+    - Overview
+    - Model Design
+
+- Model Use
+    - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
+    - [Configuration, Setup, and Run](https://github.com/psrc/soundcast/wiki/Setup)
+    - [Interpret Results](https://github.com/psrc/soundcast/wiki/How-to-interpret-SoundCast-results)
+    - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
+    - [SoundCast Run Log](https://github.com/psrc/soundcast/blob/dev/docs/SoundCast%20Run%20Log.xlsx)
+
+- Model Directory
     - [Root](https://github.com/psrc/soundcast/wiki/Root-Directory)
     - [Inputs](https://github.com/psrc/soundcast/wiki/Inputs)
     - [Scripts](https://github.com/psrc/soundcast/wiki/Scripts)
     - [Outputs](https://github.com/psrc/soundcast/wiki/Outputs)
 
-## [SoundCast Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
+- Calibration and Validation
+    - [SoundCast Theory and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 
 
 
