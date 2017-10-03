@@ -1,4 +1,4 @@
-[[https://github.com/psrc/soundcast/blob/master/docs/Modeled-vs-Observed%20Boardings.png]]
+[[images/Modeled-vs-Observed Boardings.png]]
 ## Model vs Observed Boardings by Operator: Peak
  Operator      | Peak Model | Peak Observed | Difference | % Difference |
 |---------------|------------|---------------|------------|--------------|
