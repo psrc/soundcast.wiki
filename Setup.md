@@ -1,3 +1,6 @@
+## Input Files
+You can download the [2014 inputs here](https://file.ac/dnQLe2b-SRU).  This zip file, in combination with the code in this repository has all the files you need to test a model.
+
 ## Input Configuration
 The primary control configuration for typical runs is the **input_configuration.py** file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
 
