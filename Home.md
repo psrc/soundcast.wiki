@@ -14,7 +14,8 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
 
 - Model Use
     - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
-    - [Configuration, Setup, and Run](https://github.com/psrc/soundcast/wiki/Setup)
+    - [Setup](https://github.com/psrc/soundcast/wiki/Setup)
+    - [Run](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
     - [Interpret Results](https://github.com/psrc/soundcast/wiki/How-to-interpret-SoundCast-results)
     - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
     - [SoundCast Run Log](https://github.com/psrc/soundcast/blob/dev/docs/SoundCast%20Run%20Log.xlsx)
