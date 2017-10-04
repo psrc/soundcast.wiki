@@ -22,7 +22,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
     `pip uninstall gdal`
 
 ## Emme Setup
-After installing Anaconda, you must change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
+After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
 Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the env\soundcast directory of the Anaconda install. For instance, if Anaconda is installed at C:\Anaconda, the virtual environment path is C:\Anaconda\env\soundcast. 
 
