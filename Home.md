@@ -4,7 +4,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
 ## Sections
 - Model Background
     - Overview
-    - Model Design
+    - Model Design(https://github.com/psrc/soundcast/wiki/Model-Design)
 
 - Model Use
     - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
