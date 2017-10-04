@@ -22,7 +22,10 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [Scripts](https://github.com/psrc/soundcast/wiki/Scripts)
     - [Outputs](https://github.com/psrc/soundcast/wiki/Outputs)
 
-- Design and Calibration
+- Calibration and Testing
+    - [2014 Estimation](https://github.com/psrc/soundcast/wiki/Estimation)
+    - [2014 Calibration](https://github.com/psrc/soundcast/wiki/Calibration)
+    - [Sensitivity Testing](https://github.com/psrc/soundcast/wiki/Sensitivity-Tests)
     - [Design and Calibration](https://github.com/psrc/soundcast/wiki/SoundCast-2.0)
 
 
