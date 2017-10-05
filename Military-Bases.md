@@ -1,0 +1,3 @@
+The Puget Sound region is home to a number of military bases that house and employee thousands of enlisted staff and civilian workers. Daysim does not account for trips to and from these locations so they are handled with a separate submodel. This processing occurs within `scripts/supplemental/military_parcel_loading.py`
+
+Enlisted personnel are placed on military parcels according to current distributions and do not grow into future, concurrent with military plans of steady staffing into the future. These military-specific parcels are appended to the original land-use file, providing a new set of households and workers for Daysim, thereby allowing travel to and from military zones. 
