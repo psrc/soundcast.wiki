@@ -11,7 +11,7 @@ Network assignment is performed separately for each mode (auto and transit) and 
 **Assignment Time Periods**
 
 |Period|Start Time| End Time|Label |
-|:-----|:----|:------|:------|:------|:-----------:|:-----------:|
+|:-----|:----|:------|:------|
 |AM|5:00 a.m.| 6:00 a.m.| 5to6|
 |AM|6:00 a.m.| 7:00 a.m.| 6to7|
 |AM|7:00 a.m.| 8:00 a.m.| 7to8|
