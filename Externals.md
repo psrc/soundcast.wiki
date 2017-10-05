@@ -1,4 +1,4 @@
-Daysim estimates travel behavior only for people within the 4-county PSRC region. However, there is a significant amount of travel between the region and adjacent counties. Trips from or to outside regions (or across the region without stopping, such as along I-5) are included as "supplemental" trips in Soundcast, using a separate modeling approach. 
+
 
 External trips use two input files
 
