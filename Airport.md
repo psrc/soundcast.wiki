@@ -1,0 +1,1 @@
+Trips to airports are generally outside the typical daily travel modeled with Daysim. In Soundcast, airport trips are estimated based on travel surveys conducted as Sea-Tac. 
