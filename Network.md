@@ -1,7 +1,7 @@
-This section describes two network models used in the BKRCast model system:
-* [Network Assignment](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-assignment)
-* [Network Skimming](https://github.com/RSGInc/BKRCast/wiki/Network-Models#network-skimming)
-* [Bike Model](https://github.com/RSGInc/BKRCast/wiki/Network-Models#bike-model)
+This section describes two network models used in Soundcast:
+* [Network Assignment](https://github.com/psrc/soundcast/wiki/Network#network-assignment)
+* [Network Skimming](https://github.com/psrc/soundcast/wiki/Network#network-skimming)
+* [Bike Model](https://github.com/psrc/soundcast/wiki/Network#bike-model)
 
 # Network Assignment
 A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates performance measures such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
