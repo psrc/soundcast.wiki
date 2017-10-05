@@ -6,16 +6,24 @@ This section describes two network models used in Soundcast:
 # Network Assignment
 A network assignment model estimates volume on each link in the transportation system for both highway and transit modes. In addition, the model generates performance measures such as congested speed or travel time on a highway link or the boardings and alightings on a transit route. 
 
-Network assignment is performed separately for each mode (auto and transit) and time period. The model system has four assignment periods, which are listed below:
+Network assignment is performed separately for each mode (auto and transit) and time period. The model system has 12 assignment periods, which are listed below:
 
 **Assignment Time Periods**
 
-|Period|Description|Start Time| End Time|Label in Emme|Highway Duration (hour)| Transit Duration (hour)
+|Period|Start Time| End Time|Label |
 |:-----|:----|:------|:------|:------|:-----------:|:-----------:|
-|AM| AM Peak |6:00 a.m.| 9:00 a.m.| 6to9|3|3
-|MD|Mid Day |9:00 a.m.| 3:30 p.m.| 9to1530|6.5|6.5
-|PM|PM Peak |3:30 p.m.| 6:30 p.m.| 1530to1830|3|3
-|NI|Night |6:30 p.m.| 6:00 a.m.| 1830to6|11.5|3.5
+|AM|5:00 a.m.| 6:00 a.m.| 5to6|
+|AM|6:00 a.m.| 7:00 a.m.| 6to7|
+|AM|7:00 a.m.| 8:00 a.m.| 7to8|
+|AM|8:00 a.m.| 9:00 a.m.| 8to9|
+|Mid-Day|9:00 a.m.| 10:00 a.m.| 9to10|
+|Mid-Day|10:00 a.m.| 2:00 p.m.| 10to14|
+|Mid-Day|2:00 p.m.| 3:00 p.m.| 14to15|
+|Mid-Day|3:00 p.m.| 4:00 p.m.| 15to16|
+|PM|4:00 p.m.| 5:00 p.m.| 16to17|
+|PM|5:00 p.m.| 6:00 p.m.| 17to18|
+|Evening|6:00 p.m.| 8:00 p.m.| 18to20|
+|Off-Peak|8:00 p.m.| 5:00 a.m.| 20to5|
 
 *The night period has only 3.5 hours of transit service (until 10:00 p.m.)
 
