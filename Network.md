@@ -34,29 +34,29 @@ The multiclass assignment is performed for 21 vehicle classes, which are develop
 
 **Highway Vehicle Classes**
 
-|Name|Description|Value-of-Time (unit?)|
-|:------|:--------|:------------|
-| svtl1	 |SOV Toll Income Level 1	|1200
-| svtl2	 |SOV Toll Income Level 2	|2400
-| svtl3	 |SOV Toll Income Level 3	|4000
-| svnt1	 |SOV No Toll Income Level 1	|1200
-| svnt2	 |SOV No Toll Income Level 2	|2400
-| svnt3	 |SOV No Toll Income Level 3	|4000
-| h2tl1	 |HOV 2 Toll Income Level 1	|2000
-| h2tl2	 |HOV 2 Toll Income Level 2	|3000
-| h2tl3	 |HOV 2 Toll Income Level 3	|5000
-| h2nt1	 |HOV 2 No Toll Income Level 1	|2000
-| h2nt2	 |HOV 2 No Toll Income Level 2	|3000
-| h2nt3	 |HOV 2 No Toll Income Level 3	|5000
-| h3tl1	 |HOV 3 Toll Income Level 1	|2400
-| h3tl2	 |HOV 3 Toll Income Level 2	|3500
-| h3tl3	 |HOV 3 Toll Income Level 3	|5500
-| h3nt1	 |HOV 3 No Toll Income Level 1	|2400
-| h3nt2	 |HOV 3 No Toll Income Level 2	|3500
-| h3nt3	 |HOV 3 No Toll Income Level 3	|5500
-| lttrk	 |Light Trucks	|4000
-| metrk	 |Medium Trucks	|4500
-| hvtrk	 |Heavy Trucks	|5000
+|Name|Description|
+|:------|:--------|
+| svtl1	 |SOV Toll Income Level 1	|
+| svtl2	 |SOV Toll Income Level 2	|
+| svtl3	 |SOV Toll Income Level 3	|
+| svnt1	 |SOV No Toll Income Level 1	|
+| svnt2	 |SOV No Toll Income Level 2	|
+| svnt3	 |SOV No Toll Income Level 3	|
+| h2tl1	 |HOV 2 Toll Income Level 1	|
+| h2tl2	 |HOV 2 Toll Income Level 2	|
+| h2tl3	 |HOV 2 Toll Income Level 3	|
+| h2nt1	 |HOV 2 No Toll Income Level 1	|
+| h2nt2	 |HOV 2 No Toll Income Level 2	|
+| h2nt3	 |HOV 2 No Toll Income Level 3	|
+| h3tl1	 |HOV 3 Toll Income Level 1	|
+| h3tl2	 |HOV 3 Toll Income Level 2	|
+| h3tl3	 |HOV 3 Toll Income Level 3	|
+| h3nt1	 |HOV 3 No Toll Income Level 1	|
+| h3nt2	 |HOV 3 No Toll Income Level 2	|
+| h3nt3	 |HOV 3 No Toll Income Level 3	|
+| lttrk	 |Light Trucks	|
+| metrk	 |Medium Trucks	|
+| hvtrk	 |Heavy Trucks	|
 
 The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
