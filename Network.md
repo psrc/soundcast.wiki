@@ -65,11 +65,6 @@ The highway assignment procedure is applied iteratively; travel times are update
 
 All volume-delay functions use a time period factor (TPF) to convert daily volume-to-capacity ratios to time-period-specific ratios. The time period factors used for all modes are as follows:
 
-**Time Period Factors for Highway Assignment**
-
-|AM | MD | PM | NI|
-|-------|----|-----|------|
-|0.350| 0.184| 0.350| 0.354| 0.255
 
 Turn penalties are included in the trip assignment model to either prohibit certain turn movements or to penalize certain turn movements. These are included in the model by identifying specific turn movements by their node numbers, and then coding the penalty function that will apply to these turn movements. The current model includes turn penalty functions to prohibit turns that cannot be made under “real world” conditions and to prohibit direct access from interchanges to HOV lanes where direct access ramps do not exist. Examples of different types of turn penalty functions are listed in the following table:
 
@@ -160,7 +155,7 @@ The model also produces travel time skims for bike and walk modes. The skims are
 |mfbkpt	|	
 
 # Bike Model
-BKRCast has a separate bike assignment model that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
+BKRCast has a separate [bike assignment model](https://github.com/psrc/soundcast/wiki/Bike-Model) that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
 1. Total vehicles on the roadway
 1. Bike facility - premium (Trail/Separated bike lane), standard (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or none
 1. Elevation gain (up slope) on the roadway
