@@ -1,7 +1,7 @@
 Soundcast in an activity-based model system that represents the travel behavior of each individual and household throughout King, Kitsap, Pierce, and Snohomish counties. The model depicts travel behaviors that depend on the built environment and demand from other users. Soundcast outputs transportation network measures such as highway volumes in one-hour periods in a future year, or number of boardings on a transit line. It also outputs measures related to people like average distance to work by home county or the number of transit trips different types of people will take.
 
 The three main components of SoundCast are:
-- person trip demand in the [Daysim activity-based model](https://github.com/psrc/soundcast/wiki/DaySim)
+- person trip demand in the [DaySim activity-based model](https://github.com/psrc/soundcast/wiki/DaySim)
 - [submodels](https://github.com/psrc/soundcast/wiki/Submodels) including external, truck, and special trips (to unique locations like airports and military bases)
 - [trip assignment onto road networks](https://github.com/psrc/soundcast/wiki/Network)
 - [output preparation for analysis](https://github.com/psrc/soundcast/wiki/Model-Results)
