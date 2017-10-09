@@ -4,7 +4,7 @@ At the end of a model run, a number of outputs are produced in Excel, HTML, and 
 - **topsheet.html**: aggregate results for VMT, VHT, and Delay, by time of day and facility type, mode share
 - **metrics.html**: average costs, etc.
 
-The standard outputs are stored in the /output directory, in the format below. See the detailed wiki page for [full list of outputs](https://github.com/psrc/soundcast/wiki/Outputs) produced from a model run.
+The standard outputs are stored in the output directory, in the format below. See the detailed wiki page for [full list of outputs](https://github.com/psrc/soundcast/wiki/Outputs) produced from a model run.
 - \outputs
     - \bike
         - **bike_attr.csv**: bicycle facility attributes for links 
