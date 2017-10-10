@@ -27,3 +27,6 @@ After installing Anaconda, change Emme's settings to use the Anaconda installati
 Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the env\soundcast directory of the Anaconda install. For instance, if Anaconda is installed at C:\Anaconda, the virtual environment path is C:\Anaconda\env\soundcast. 
 
 Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
+
+## .Net Framework
+Daysim is built within the .Net framework. The correct version of .Net needs to be installed on your machine for all the libraries to work.  Currently, if you install Visual Studio 2015, the correct framework will be available.  If you run into an error about one of the dll's(such as HDFDotNet) not working this probably what you need to fix.
