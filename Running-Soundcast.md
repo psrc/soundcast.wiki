@@ -8,3 +8,5 @@ Next to the cursor, you should see "(soundcast)" indicating your virtual environ
 `python run_soundcast.py`
 
 Sit back and relax. Run times are about 15 hours on PSRC servers. 
+
+[Running in the Amazon Cloud]
