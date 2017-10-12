@@ -10,4 +10,5 @@ The table below describes some of the findings.
 | $ 6,939                                        | $ 35            | $ 1.50         | 23.07             | c3.4xlarge                                  |
 | $ 10,080                                       | $ 50            | $ 3.60         | 14                | r4.8xlarge                                  |
 | $ 18,432                                       | $ 92            | 6.14           | 15                | m4.16xlarge                                 
-
+|
+| $ 18,432                                       | $ 92            | 6.14           | 15                | m4.16xlarge 
