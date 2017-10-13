@@ -1,11 +1,16 @@
-# [Soundcast](https://github.com/psrc/soundcast/wiki)
-# User's Guide
+# Soundcast User's Guide
+The wiki describes the basic theory and process to use Soundcast for travel modeling applications. 
+
+## Sections
 - Model Design
     - [Overview](https://github.com/psrc/soundcast/wiki/Overview)
     - [Daysim Person Trip Demand](https://github.com/psrc/soundcast/wiki/DaySim)
     - [Network Assignment](https://github.com/psrc/soundcast/wiki/Network)
     - [Submodels](https://github.com/psrc/soundcast/wiki/Submodels)
-    - [Other Documentation Sources](https://github.com/psrc/soundcast/wiki/Other-Documentation-Sources)
+    - Other Documentation Resources
+        - [Technical Documents](https://www.psrc.org/activity-based-travel-model-soundcast)
+        - [Overview Presentation](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
+        - [Design Presenation](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
 
 - Model Use
     - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
@@ -23,5 +28,13 @@
 
 - Calibration and Testing
     - [2014 Estimation](https://github.com/psrc/soundcast/wiki/Estimation)
-    - [2014 Calibration](https://github.com/psrc/soundcast/wiki/Calibration)
+    - [Highway Calibration](https://github.com/psrc/soundcast/wiki/Highway-Count-Calibration)
+    - [Transit Calibration](https://github.com/psrc/soundcast/wiki/Transit-Boarding-Calibration)
     - [Testing and Example Outputs](https://github.com/psrc/soundcast/wiki/Sensitivity-Tests)
+
+
+
+
+
+
+
