@@ -6,17 +6,19 @@ Enlisted personnel are placed on military parcels according to current distribut
 Joint Base Lewis McChord is one of the largest employers in the region. Travel in and out of the installation is constrained to 17 gates spread throughout the installation where more than 153,000 daily vehicle trips occur everyday. In SoundCast, trips to and from JBLM are matched to base year observations by gate. This is accomplished by treating each gate as a separate traffic analysis zone and scaling the total trips at each gate to the observed gate volumes. There are 11 distinct gates with major traffic volumes and those gates are:
 
 ### Total Daily Gate Volumes
-* Camp Murray	_4,000_
-* Lewis North	_34,000_
-* McChord Family Housing _3,000_
-* McChord Main Gate	_15,000_
-* McChord South Gate	_6,200_
-* Liberty Gate	_33,000_
-* Logistics Center	_5,000_
-* Madigan Gate	_23,000_
-* DuPont Gate	_13,000_
-* East Gate	_14,500_
-* Mounts Road	_2,000_
+|Gate|Daily Vehicle Volume|
+|-----|------|
+|Camp Murray|**4,000**|
+|Lewis North|**34,000**|
+|McChord Family Housing|**3,000**|
+|McChord Main Gate|**15,000**|
+|McChord South Gate|**6,200**|
+|Liberty Gate|**33,000**|
+|Logistics Center|**5,000**|
+|Madigan Gate|**23,000**|
+|DuPont Gate|**13,000**|
+|East Gate|**14,500**|
+|Mounts Road|**2,000**|
 
 Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distributed to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution. The total trips by purpose in the base year are:
 
@@ -26,18 +28,21 @@ Trips are broken down by work and non-work related trip purposes using existing 
 
 As noted above, work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate and are shown below.
 
-### Camp Murray (TAZ 3061) _(Inbound/Outbound)_
-* I-5 Thurston	_(57% / 57%)_
-* DuPont	_(11% / 11%)_
-* Steilacoom  /University Place	_(10% / 10%)_
-* Lakewood	_(5% / 5%)_
-* Tacoma	_(6% / 6%)_
-* King County	_(0% / 0%)_
-* Puyallup	_(6% / 6%)_
-* East Pierce County	_(3% / 3%)_
-* Kitsap Peninsula	_(2% / 2%)_
-* Lewis Main	_(0% / 0%)_
-* Lewis North	_(0% / 0%)_
+### Camp Murray (TAZ 3061)
+|Sub Area|Inbound|Outbound|
+|-----|------|------|
+|I-5 Thurston County|57%|57%|
+|DuPont|11%|11%|
+|Steilacoom / University Place|10%|10%|
+|Lakewood|5%|5%|
+|Tacoma|6%|6%|
+|King County|0%|0%|
+|Puyallup|6%|6%|
+|East Pierce County|3%|3%|
+|Kitsap Peninsula|2%|2%|
+|Lewis Main|0%|0%|
+|Lewis North|0%|0%|
+
 
 
 ### Lewis North (TAZ 3070) _(Inbound/Outbound)_
