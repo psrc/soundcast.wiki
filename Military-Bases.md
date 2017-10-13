@@ -3,15 +3,28 @@ The Puget Sound region is home to a number of military bases that house and empl
 Enlisted personnel are placed on military parcels according to current distributions and do not grow into future, concurrent with military plans of steady staffing into the future. These military-specific parcels are appended to the original land-use file, providing a new set of households and workers for Daysim, thereby allowing travel to and from military zones. 
 
 ## JBLM
-Joint Base Lewis McChord is one of the largest employers in the region. Travel in and out of the installation is constrained to 17 gates spread throughout the installation where more than 153,000 daily vehicle trips occur everyday. In SoundCast, trips to and from JBLM are matched to base year observations by gate. This is accomplished by treating each gate as a separate traffic analysis zone and scaling the total trips at each gate to the observed gate volumes.
+Joint Base Lewis McChord is one of the largest employers in the region. Travel in and out of the installation is constrained to 17 gates spread throughout the installation where more than 153,000 daily vehicle trips occur everyday. In SoundCast, trips to and from JBLM are matched to base year observations by gate. This is accomplished by treating each gate as a separate traffic analysis zone and scaling the total trips at each gate to the observed gate volumes. There are 11 distinct gates with major traffic volumes and those gates are:
 
-Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distrusted to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution.
+### Total Daily Gate Volumes
+* Camp Murray	_4,000_
+* Lewis North	_34,000_
+* McChord Family Housing _3,000_
+* McChord Main Gate	_15,000_
+* McChord South Gate	_6,200_
+* Liberty Gate	_33,000_
+* Logistics Center	_5,000_
+* Madigan Gate	_23,000_
+* DuPont Gate	_13,000_
+* East Gate	_14,500_
+* Mounts Road	_2,000_
+
+Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distrusted to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution. The total trips by purpuse in the base year are:
 
 * **Total Workers Commuting from Off Base: 41,700**
 * **Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
 * **Total Daily Non-Work Trips: 69,700**
 
-Work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate and are shown below.
+As noted above, work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate and are shown below.
 
 ### Camp Murray (TAZ 3061) _(Inbound/Outbound)_
 * I-5 Thurston	_(57% / 57%)_
@@ -66,7 +79,7 @@ Work trips for each gate are distributed to TAZ's around the region using the re
 * Lewis Main	_(0% / 0%)_
 * Lewis North	_(21% / 18%)_
 
-### Logistics Gate (TAZ 3352) _(Inbound/Outbound)_
+### Madigan & Logistics Gate (TAZ's 3352 & 3353) _(Inbound/Outbound)_
 * I-5 Thurston	_(35% / 36%)_
 * DuPont	_(9% / 5%)_
 * Steilacoom  /University Place	_(1% / 0%)_
@@ -78,3 +91,44 @@ Work trips for each gate are distributed to TAZ's around the region using the re
 * Kitsap Peninsula	_(1% / 1%)_
 * Lewis Main	_(0% / 0%)_
 * Lewis North	_(2% / 2%)_
+
+### DuPont Gate (TAZ 3354) _(Inbound/Outbound)_
+* I-5 Thurston	_(57% / 57%)_
+* DuPont	_(11% / 11%)_
+* Steilacoom  /University Place	_(10% / 10%)_
+* Lakewood	_(5% / 5%)_
+* Tacoma	_(6% / 6%)_
+* King County	_(0% / 0%)_
+* Puyallup	_(6% / 6%)_
+* East Pierce County	_(3% / 3%)_
+* Kitsap Peninsula	_(2% / 2%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(0% / 0%)_
+
+### East Gate (TAZ 3355) _(Inbound/Outbound)_
+* I-5 Thurston	_(0% / 0%)_
+* DuPont	_(0% / 0%)_
+* Steilacoom  /University Place	_(0% / 0%)_
+* Lakewood	_(0% / 0%)_
+* Tacoma	_(0% / 0%)_
+* King County	_(0% / 0%)_
+* Puyallup	_(3% / 3%)_
+* East Pierce County	_(97% / 97%)_
+* Kitsap Peninsula	_(0% / 0%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(0% / 0%)_
+
+### Mounts Road Gate (TAZ 3356) _(Inbound/Outbound)_
+* I-5 Thurston	_(100% / 100%)_
+* DuPont	_(0% / 0%)_
+* Steilacoom  /University Place	_(0% / 0%)_
+* Lakewood	_(0% / 0%)_
+* Tacoma	_(0% / 0%)_
+* King County	_(0% / 0%)_
+* Puyallup	_(0% / 0%)_
+* East Pierce County	_(0% / 0%)_
+* Kitsap Peninsula	_(0% / 0%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(0% / 0%)_
+
+These improvements to JBLM have led to noticeable improvements in traffic flow in and around JBLM in Pierce County.
