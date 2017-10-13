@@ -1,3 +1,0 @@
-- [Soundcast Documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
-- [Overview Presentation](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
-- [Overall Design with Feedback and Assignment](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
