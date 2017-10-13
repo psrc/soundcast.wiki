@@ -11,18 +11,70 @@ Trips are broken down by work and non-work related trip purposes using existing 
 * **Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
 * **Total Daily Non-Work Trips: 69,700**
 
-Work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate.
+Work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate and are shown below.
 
-Subarea Name	Inbound	Outbound
-* I-5 Thurston	57%	57%
-* DuPont	11%	11%
-* Steilacoom  /University Place	10%	10%
-* Lakewood	5%	5%
-* Tacoma	6%	6%
-* King County	0%	0%
-* Puyallup	6%	6%
-* East Pierce County	3%	3%
-* Kitsap Peninsula	2%	2%
-* Lewis Main	0%	0%
-* Lewis North	0%	0%
-* Total	100%	100%
+### Camp Murray (TAZ 3061) _(Inbound/Outbound)_
+* I-5 Thurston	_(57% / 57%)_
+* DuPont	_(11% / 11%)_
+* Steilacoom  /University Place	_(10% / 10%)_
+* Lakewood	_(5% / 5%)_
+* Tacoma	_(6% / 6%)_
+* King County	_(0% / 0%)_
+* Puyallup	_(6% / 6%)_
+* East Pierce County	_(3% / 3%)_
+* Kitsap Peninsula	_(2% / 2%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(0% / 0%)_
+
+
+### Lewis North (TAZ 3070) _(Inbound/Outbound)_
+* I-5 Thurston	_(24% / 26%)_
+* DuPont	_(3% / 3%)_
+* Steilacoom  /University Place	_(2% / 2%)_
+* Lakewood	_(9% / 7%)_
+* Tacoma	_(8% / 10%)_
+* King County	_(1% / 2%)_
+* Puyallup	_(11% / 11%)_
+* East Pierce County	_(10% / 6%)_
+* Kitsap Peninsula	_(1% / 2%)_
+* Lewis Main	_(31% / 31%)_
+* Lewis North	_(0% / 0%)_
+
+### McChord Gates (TAZ's 3346, 3348, 3350) _(Inbound/Outbound)_
+* I-5 Thurston	_(20% / 17%)_
+* DuPont	_(2% / 1%)_
+* Steilacoom  /University Place	_(0% / 0%)_
+* Lakewood	_(36% / 34%)_
+* Tacoma	_(23% / 23%)_
+* King County	_(2% / 2%)_
+* Puyallup	_(10% / 14%)_
+* East Pierce County	_(3% / 3%)_
+* Kitsap Peninsula	_(2% / 3%)_
+* Lewis Main	_(2% / 3%)_
+* Lewis North	_(0% / 0%)_
+
+### Liberty Gate (TAZ 3351) _(Inbound/Outbound)_
+* I-5 Thurston	_(32% / 37%)_
+* DuPont	_(6% / 4%)_
+* Steilacoom  /University Place	_(1% / 2%)_
+* Lakewood	_(14% / 11%)_
+* Tacoma	_(13% / 15%)_
+* King County	_(2% / 2%)_
+* Puyallup	_(8% / 7%)_
+* East Pierce County	_(2% / 3%)_
+* Kitsap Peninsula	_(1% / 1%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(21% / 18%)_
+
+### Logistics Gate (TAZ 3352) _(Inbound/Outbound)_
+* I-5 Thurston	_(35% / 36%)_
+* DuPont	_(9% / 5%)_
+* Steilacoom  /University Place	_(1% / 0%)_
+* Lakewood	_(20% / 17%)_
+* Tacoma	_(19% / 26%)_
+* King County	_(2% / 2%)_
+* Puyallup	_(9% / 9%)_
+* East Pierce County	_(2% / 2%)_
+* Kitsap Peninsula	_(1% / 1%)_
+* Lewis Main	_(0% / 0%)_
+* Lewis North	_(2% / 2%)_
