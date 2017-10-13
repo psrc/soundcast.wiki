@@ -18,7 +18,7 @@ Joint Base Lewis McChord is one of the largest employers in the region. Travel i
 * East Gate	_14,500_
 * Mounts Road	_2,000_
 
-Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distrusted to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution. The total trips by purpuse in the base year are:
+Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distributed to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution. The total trips by purpose in the base year are:
 
 * **Total Workers Commuting from Off Base: 41,700**
 * **Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
