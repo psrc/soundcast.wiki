@@ -7,10 +7,10 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [Daysim Person Trip Demand](https://github.com/psrc/soundcast/wiki/DaySim)
     - [Network Assignment](https://github.com/psrc/soundcast/wiki/Network)
     - [Submodels](https://github.com/psrc/soundcast/wiki/Submodels)
-    - Other Documentation Sources
-        - [Soundcast Documentation](https://www.psrc.org/activity-based-travel-model-soundcast)
+    - Other Documentation Resources
+        - [Technical Documents](https://www.psrc.org/activity-based-travel-model-soundcast)
         - [Overview Presentation](https://www.psrc.org/sites/default/files/soundcasttwg04272016-intro.pdf)
-        - [Overall Design with Feedback and Assignment](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
+        - [Design Presenation](https://www.psrc.org/sites/default/files/soundcastdesign2014.pdf)
 
 - Model Use
     - [Install](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
