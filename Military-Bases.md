@@ -5,23 +5,10 @@ Enlisted personnel are placed on military parcels according to current distribut
 ## JBLM
 Joint Base Lewis McChord is one of the largest employers in the region. Travel in and out of the installation is constrained to 17 gates spread throughout the installation where more than 153,000 daily vehicle trips occur everyday. In SoundCast, trips to and from JBLM are matched to base year observations by gate. This is accomplished by treating each gate as a separate traffic analysis zone and scaling the total trips at each gate to the observed gate volumes.
 
-Trips are broken down by work and non-work related trip purposes using existing staffing levels.
+Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distrusted to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution.
 
-Total Work Trips by JBLM Gate				
-TAZ	Gate Name	In	Out	Total
-3061	Camp Murray	1,089	1,089	2,178
-3070	Lewis North	9,259	9,259	18,518
-3346	McChord Family Housing	817	817	1,634
-3348	McChord North Gate	109	109	218
-3349	McChord Main	4,085	4,085	8,170
-3350	McChord South	1,688	1,688	3,376
-3351	Liberty	8,987	8,987	17,974
-3352	Logistics Center	1,362	1,362	2,724
-3353	Madigan	6,263	6,263	12,526
-3354	DuPont	3,812	3,268	7,080
-3355	East Gate	3,949	3,949	7,898
-3356	Center/Mounts	272	817	1,089
-Total Daily Work Trips for all Gates		41,692	41,693	83,385
+**Total Workers Commuting from Off Base: 41,700**
+**Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
+**Total Daily Non-Work Trips: 69,700**
 
-
-Traffic at each gate is distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant 
+Work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate.
