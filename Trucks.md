@@ -1,4 +1,4 @@
-The truck model in Soundcast is largely unchanged from the 4k Trip-Based Model. The truck model defines a truck based on relative weight classes and
+The structure of the truck model in Soundcast is largely unchanged from the 4k Trip-Based Model. The truck model defines a truck based on relative weight classes and
 separates medium & heavy trucks for analysis purposes, which are defined to match the definitions used for collecting truck counts by the WSDOT. While these
 definitions rely primarily on weight, these categories also are loosely correlated to other
 defining characteristics of trucks for other purposes. The following general categories of trucks
@@ -13,6 +13,18 @@ In these definitions, the medium trucks are directly correlated to single-unit t
 the WSDOT truck counts, and heavy trucks are directly correlated to double- and triple-unit
 trucks in the counts. Commercial vehicle trips (Light Trucks) are not included in the truck model because they are captured, at least in part, by Daysim (the Activity Based Model engine in Soundcast).
 
+### Truck Model Improvements
+
+Although the structure remains similar, many improvements have been made to the forecasting of truck demand in Soundcast. These improvements include:
+
+* Inclusion on hundreds of additional medium and heavy truck counts on both arterials and freeways across the region
+* Improved generation of truck trips by providing and crosswalk between the employment that generates truck trips and the underlying land use required for industrial and truck activity
+* Improved network attributes including restricting truck activity for parts of the network that do not allow heavy truck traffic.
+* Updated truck special generators for the Ports of Seattle, Tacoma and Everett
+* Updated external truck inputs provided by the Washington State Department of Transportation
+
+The inclusion on increased truck data was used to further improve the validation of truck activity in the model and weer the first other improvements for trucks planned over the next year.
+ 
 ## Employment Data used for Truck Generation
 The socioeconomic data used in the truck model are consistent with those data used in the
 passenger model, except that the employment data are stratified into more employment
@@ -84,14 +96,6 @@ counts across the region.
 | Productions | 0.413 |  0.309 |
 | Attractions | 1.375 |   0.5  |
 
-### truck improvements
 
-got more 
-Truck counts -smaller adjustment factors updated the generation
-updated port activity, externals
-updated the truck network based on places not allowed
-removed light trucks (medium and heavy trucks) 
-
-ATRI data analysis
 
 
