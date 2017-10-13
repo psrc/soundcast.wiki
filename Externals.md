@@ -30,7 +30,7 @@ External trips are an input to SoundCast and are balanced to observed vehicle vo
 |3750|SR-302|**4,100**|
 
 ## External Truck Trips
-Truck trips are based on a combination of observed truck counts where available and HPMS based truck percentages for lower volume screenline where truck trips do not exist. External truck destinations continue to be based on the REEBIE truck flow data from the early 2000's. These destinations will be updated using currently available ATRI data in the near future. External truck trips account for approximately 28,000 of the daily external vehicle trips (9% of the total external trips).
+Truck trips are based on a combination of observed truck counts where available and HPMS based truck percentages for lower volume screenlines where truck trips do not exist. External truck destinations continue to be based on the REEBIE truck flow data from the early 2000's. These destinations will be updated using currently available ATRI data in the near future. External truck trips account for approximately 28,000 of the daily external vehicle trips (9% of the total external trips).
 
 ### Total Daily External Truck Trips
 |TAZ|Location|Daily Count|
