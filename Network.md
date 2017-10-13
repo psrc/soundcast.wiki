@@ -97,21 +97,12 @@ Four travel attributes are skimmed for every highway vehicle class: travel time 
 |svtl1	 |SOV Toll Income Level 1     |	x|	x|	x|	
 |svtl2	 |SOV Toll Income Level 2     |	x|	x|	x|	x|
 |svtl3	 |SOV Toll Income Level 3     |	x|	x|	x|	
-|svnt1	 |SOV No Toll Income Level 1  |	x|	x|	x|	
-|svnt2	 |SOV No Toll Income Level 2  |	x|	x|	x|	
-|svnt3	 |SOV No Toll Income Level 3  |	x|	x|	x|	
 |h2tl1	 |HOV 2 Toll Income Level 1   |	x|	x|	x|	
 |h2tl2	 |HOV 2 Toll Income Level 2   |	x|	x|	x|	
-|h2tl3	 |HOV 2 Toll Income Level 3   |	x|	x|	x|	
-|h2nt1	 |HOV 2 No Toll Income Level 1|	x|	x|	x|	
-|h2nt2	 |HOV 2 No Toll Income Level 2|	x|	x|	x|	
-|h2nt3	 |HOV 2 No Toll Income Level 3|	x|	x|	x|	
+|h2tl3	 |HOV 2 Toll Income Level 3   |	x|	x|	x|		
 |h3tl1	 |HOV 3 Toll Income Level 1   |	x|	x|	x|	
 |h3tl2	 |HOV 3 Toll Income Level 2   |	x|	x|	x|	
 |h3tl3	 |HOV 3 Toll Income Level 3   |	x|	x|	x|	
-|h3nt1	 |HOV 3 No Toll Income Level 1|	x|	x|	x|	
-|h3nt2	 |HOV 3 No Toll Income Level 2|	x|	x|	x|	
-|h3nt3	 |HOV 3 No Toll Income Level 3|	x|	x|	x|	
 |lttrk	 |Light Trucks                |	x|	x|	x|	x|
 |metrk	 |Medium Trucks               | x|	x|	x|	x|
 |hvtrk	 |Heavy Trucks                |	x|	x|	x|	x|
