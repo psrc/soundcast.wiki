@@ -7,24 +7,26 @@ External trip making in SoundCast consists of three distinct trip types:
 
 External trips are an input to SoundCast and are balanced to observed vehicle volumes across 18 external stations in the region. Traffic volumes at external stations are updated with each new base year and are obtained from the Washington State Department of Transportation. 80% of the total non-truck external trips are assumed to be SOV and the remaining are treated as shared ride trips. The total daily external vehicle trips in the 2014 base year are:
 	
-* TAZ 3733	(I-5 @ Thurston County):	**124,000**
-* TAZ 3734	(SR-507):	**20,000**
-* TAZ 3735	(SR-7):	**2,350**
-* TAZ 3736	(Paradise Rd.):	**2,100**
-* TAZ 3737	(SR-123):	**570**
-* TAZ 3738	(SR-410):	**500**
-* TAZ 3739	(I-90):	**29,000**
-* TAZ 3740	(US 2):	**3,250**
-* TAZ 3741	(Mountain Loop Hwy):	**90**
-* TAZ 3742	(SR-530):	**1,500**
-* TAZ 3743	(SR-9):	**2,000**
-* TAZ 3744	(I-5 @ Skagit County):	**55,000**
-* TAZ 3745	(Old Pacific Hwy):	**9,100**
-* TAZ 3746	(SR-532):	**20,500**
-* TAZ 3747	(Mukilteo-Clinton Ferry):	**6,000**
-* TAZ 3748	(SR-104 (Hood Canal Br.)):	**16,300**
-* TAZ 3749	(SR-3):	**16,800**
-* TAZ 3750	(SR-302):	**4,100**
+|3733|I-5 @ Thurston County|**124,000**|
+|3734|SR-507|**20,000**|
+|3735|SR-7|**2,350**|
+
+
+3736	(Paradise Rd.):	**2,100**
+3737	(SR-123):	**570**
+3738	(SR-410):	**500**
+3739	(I-90):	**29,000**
+3740	(US 2):	**3,250**
+3741	(Mountain Loop Hwy):	**90**
+3742	(SR-530):	**1,500**
+3743	(SR-9):	**2,000**
+3744	(I-5 @ Skagit County):	**55,000**
+3745	(Old Pacific Hwy):	**9,100**
+3746	(SR-532):	**20,500**
+3747	(Mukilteo-Clinton Ferry):	**6,000**
+3748	(SR-104 (Hood Canal Br.)):	**16,300**
+3749	(SR-3):	**16,800**
+3750	(SR-302):	**4,100**
 
 ## External Truck Trips
 Truck trips are based on a combination of observed truck counts where available and HPMS based truck percentages for lower volume screenline where truck trips do not exist. External truck destinations continue to be based on the REEBIE truck flow data from the early 2000's. These destinations will be updated using currently available ATRI data in the near future. External truck trips account for approximately 28,000 of the daily external vehicle trips (9% of the total external trips).
