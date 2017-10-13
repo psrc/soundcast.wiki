@@ -30,33 +30,24 @@ Network assignment is performed separately for each mode (auto and transit) and 
 ## Highway Assignment
 The highway assignment uses an equilibrium procedure to assign vehicle trips to the roadway network for different time periods. This is a user-optimal procedure that is based on the assumption that each traveler chooses a route that is the shortest time path. The highway assignment is performed in the Emme software and utilizes the gradient-based path analysis.
 
-The multiclass assignment is performed for 21 vehicle classes, which are developed based on mode and income group:
+The multi-class assignment is performed for 12 vehicle classes, which are developed based on mode and income group. Three income stratifications are used as follows
 
 **Highway Vehicle Classes**
 
-|Name|Description|
-|:------|:--------|
-| svtl1	 |SOV Toll Income Level 1	|
-| svtl2	 |SOV Toll Income Level 2	|
-| svtl3	 |SOV Toll Income Level 3	|
-| svnt1	 |SOV No Toll Income Level 1	|
-| svnt2	 |SOV No Toll Income Level 2	|
-| svnt3	 |SOV No Toll Income Level 3	|
-| h2tl1	 |HOV 2 Toll Income Level 1	|
-| h2tl2	 |HOV 2 Toll Income Level 2	|
-| h2tl3	 |HOV 2 Toll Income Level 3	|
-| h2nt1	 |HOV 2 No Toll Income Level 1	|
-| h2nt2	 |HOV 2 No Toll Income Level 2	|
-| h2nt3	 |HOV 2 No Toll Income Level 3	|
-| h3tl1	 |HOV 3 Toll Income Level 1	|
-| h3tl2	 |HOV 3 Toll Income Level 2	|
-| h3tl3	 |HOV 3 Toll Income Level 3	|
-| h3nt1	 |HOV 3 No Toll Income Level 1	|
-| h3nt2	 |HOV 3 No Toll Income Level 2	|
-| h3nt3	 |HOV 3 No Toll Income Level 3	|
-| lttrk	 |Light Trucks	|
-| metrk	 |Medium Trucks	|
-| hvtrk	 |Heavy Trucks	|
+|Name|Description|Value of Time ($/hr)|
+|:------|:--------|:-----|
+| svtl1	 |SOV Income Level 1	|$13.07|
+| svtl2	 |SOV Income Level 2	|$26.14|
+| svtl3	 |SOV Income Level 3	|$43.56|
+| h2tl1	 |HOV 2 Income Level 1	|$21.78|
+| h2tl2	 |HOV 2 Income Level 2	|$32.67|
+| h2tl3	 |HOV 2 Income Level 3	|$54.45|
+| h3tl1	 |HOV 3 Income Level 1	|$26.14|
+| h3tl2	 |HOV 3 Income Level 2	|$38.11|
+| h3tl3	 |HOV 3 Income Level 3	|$59.89|
+| lttrk	 |Light Trucks	|$43.56|
+| metrk	 |Medium Trucks	|$49.00|
+| hvtrk	 |Heavy Trucks	|$54.45|
 
 The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/psrc/soundcast/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
