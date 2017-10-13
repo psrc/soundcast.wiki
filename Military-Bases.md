@@ -78,7 +78,7 @@ As noted above, work trips for each gate are distributed to TAZ's around the reg
 |-----|------|------|
 |I-5 Thurston County|32%|37%|
 |DuPont|6%|4%|
-|Steilacoom / University Place|1%|2%|
+|Steilacoom / Universit3y Place|1%|2%|
 |Lakewood|14%|11%|
 |Tacoma|13%|15%|
 |King County|2%|2%|
@@ -88,57 +88,64 @@ As noted above, work trips for each gate are distributed to TAZ's around the reg
 |Lewis Main|0%|0%|
 |Lewis North|21%|18%|
 
+### Madigan & Logistics Gate (TAZ's 3352 & 3353)
+|Sub Area|I1nbound|Outbound|
+|-----|------|------|
+|I-5 Thurston County|35%|36%|
+|DuPont|9%|5%|
+|Steilacoom / University Place|1%|0%|
+|Lakewood|20%|17%|
+|Tacoma|19%|26%|
+|King County|2%|2%|
+|Puyallup|9%|9%|
+|East Pierce County|2%|2%|
+|Kitsap Peninsula|1%|1%|
+|Lewis Main|0%|0%|
+|Lewis North|2%|2%|
 
-### Madigan & Logistics Gate (TAZ's 3352 & 3353) _(Inbound/Outbound)_
-* I-5 Thurston	_(35% / 36%)_
-* DuPont	_(9% / 5%)_
-* Steilacoom  /University Place	_(1% / 0%)_
-* Lakewood	_(20% / 17%)_
-* Tacoma	_(19% / 26%)_
-* King County	_(2% / 2%)_
-* Puyallup	_(9% / 9%)_
-* East Pierce County	_(2% / 2%)_
-* Kitsap Peninsula	_(1% / 1%)_
-* Lewis Main	_(0% / 0%)_
-* Lewis North	_(2% / 2%)_
+### DuPont Gate (TAZ 3354)
+|Sub Area|I1nbound|Outbound|
+|-----|------|------|
+|I-5 Thurston County|57%|57%|
+|DuPont|11%|11%|
+|Steilacoom / University Place|10%|10%|
+|Lakewood|5%|5%|
+|Tacoma|6%|6%|
+|King County|0%|0%|
+|Puyallup|6%|6%|
+|East Pierce County|3%|3%|
+|Kitsap Peninsula|2%|2%|
+|Lewis Main|0%|0%|
+|Lewis North|0%|0%|
 
-### DuPont Gate (TAZ 3354) _(Inbound/Outbound)_
-* I-5 Thurston	_(57% / 57%)_
-* DuPont	_(11% / 11%)_
-* Steilacoom  /University Place	_(10% / 10%)_
-* Lakewood	_(5% / 5%)_
-* Tacoma	_(6% / 6%)_
-* King County	_(0% / 0%)_
-* Puyallup	_(6% / 6%)_
-* East Pierce County	_(3% / 3%)_
-* Kitsap Peninsula	_(2% / 2%)_
-* Lewis Main	_(0% / 0%)_
-* Lewis North	_(0% / 0%)_
+### East Gate (TAZ 3355)
+|Sub Area|I1nbound|Outbound|
+|-----|------|------|
+|I-5 Thurston County|0%|0%|
+|DuPont|0%|0%|
+|Steilacoom / University Place|0%|0%|
+|Lakewood|0%|0%|
+|Tacoma|0%|0%|
+|King County|0%|0%|
+|Puyallup|3%|3%|
+|East Pierce County|97%|97%|
+|Kitsap Peninsula|0%|0%|
+|Lewis Main|0%|0%|
+|Lewis North|0%|0%|
 
-### East Gate (TAZ 3355) _(Inbound/Outbound)_
-* I-5 Thurston	_(0% / 0%)_
-* DuPont	_(0% / 0%)_
-* Steilacoom  /University Place	_(0% / 0%)_
-* Lakewood	_(0% / 0%)_
-* Tacoma	_(0% / 0%)_
-* King County	_(0% / 0%)_
-* Puyallup	_(3% / 3%)_
-* East Pierce County	_(97% / 97%)_
-* Kitsap Peninsula	_(0% / 0%)_
-* Lewis Main	_(0% / 0%)_
-* Lewis North	_(0% / 0%)_
-
-### Mounts Road Gate (TAZ 3356) _(Inbound/Outbound)_
-* I-5 Thurston	_(100% / 100%)_
-* DuPont	_(0% / 0%)_
-* Steilacoom  /University Place	_(0% / 0%)_
-* Lakewood	_(0% / 0%)_
-* Tacoma	_(0% / 0%)_
-* King County	_(0% / 0%)_
-* Puyallup	_(0% / 0%)_
-* East Pierce County	_(0% / 0%)_
-* Kitsap Peninsula	_(0% / 0%)_
-* Lewis Main	_(0% / 0%)_
-* Lewis North	_(0% / 0%)_
+### Mounts Road Gate (TAZ 3356)
+|Sub Area|I1nbound|Outbound|
+|-----|------|------|
+|I-5 Thurston County|100%|100%|
+|DuPont|0%|0%|
+|Steilacoom / University Place|0%|0%|
+|Lakewood|0%|0%|
+|Tacoma|0%|0%|
+|King County|0%|0%|
+|Puyallup|0%|0%|
+|East Pierce County|0%|0%|
+|Kitsap Peninsula|0%|0%|
+|Lewis Main|0%|0%|
+|Lewis North|0%|0%|
 
 These improvements to JBLM have led to noticeable improvements in traffic flow in and around JBLM in Pierce County.
