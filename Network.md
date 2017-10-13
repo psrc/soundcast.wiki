@@ -134,7 +134,7 @@ The model also produces travel time skims for bike and walk modes. The skims are
 |biket| Bike travel time
 |walkt| Walk travel time
 |mfbkat	|Actual auxiliary transit times
-|mfbkpt	|	
+|mfbkpt	|Perceived biking time	
 
 # Bike Model
 Soundcast has a separate [bike assignment model](https://github.com/psrc/soundcast/wiki/Bike-Model) that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
