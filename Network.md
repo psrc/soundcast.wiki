@@ -58,7 +58,7 @@ The multiclass assignment is performed for 21 vehicle classes, which are develop
 | metrk	 |Medium Trucks	|
 | hvtrk	 |Heavy Trucks	|
 
-The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/RSGInc/BKRCastInputs/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
+The highway assignment procedure is applied iteratively; travel times are updated after each iteration to reflect congestion occurring on the network. These updates to travel time are based on a [volume-delay function](https://github.com/psrc/soundcast/tree/master/inputs/vdfs) for each link. The majority of roads use a derivative of the volume-delay function originally developed by the Bureau of Public Roads (BPR). The free-flow time is based initially on the network data provided for each link and then updated in each iteration to represent the travel time from the last iteration. This process continues until “equilibrium" is reached, which is based on achieving one of the following criteria:
 
 * The best relative gap is less than 0.01% (0.001). This is the difference between the current assignment and a perfect equilibrium assignment.
 * The normalized gap or trip time difference is less than 0.001. This is the difference between the mean trip time of the current assignment and the mean minimal trip time.
@@ -155,9 +155,9 @@ The model also produces travel time skims for bike and walk modes. The skims are
 |mfbkpt	|	
 
 # Bike Model
-BKRCast has a separate [bike assignment model](https://github.com/psrc/soundcast/wiki/Bike-Model) that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
+Soundcast has a separate [bike assignment model](https://github.com/psrc/soundcast/wiki/Bike-Model) that uses generalized cost based on multiple attributes that affect likelihood of biking on a roadway. Three important attributes are used in the calculation of bike cost (bike weight): 
 1. Total vehicles on the roadway
 1. Bike facility - premium (Trail/Separated bike lane), standard (bike lane striped, Bike shoulder, and Wider lane/shared shoulder), or none
 1. Elevation gain (up slope) on the roadway
 
-The weights (perception factor) for the above attributes are provided by a user in [input_configuration.py](https://github.com/RSGInc/BKRCast/blob/master/input_configuration.py). Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
+The weights (perception factor) for the above attributes are provided by a user in [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py). Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
