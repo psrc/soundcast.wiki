@@ -87,7 +87,7 @@ The transit mode contains five transit submodes:
 |f| Passenger Ferry
 
 # Network Skimming
-Network skims are produced by time period in HDF5 format and are stored [here](`inputs/[tod].h5`). The files contain both highway and transit skims.
+Network skims are produced by time period in HDF5 format and are stored [in the input directory](https://github.com/psrc/soundcast/tree/master/inputs). The files contain both highway and transit skims.
 
 ## Highway
 Four travel attributes are skimmed for every highway vehicle class: travel time (t), distance (d), cost (c), and generalized cost (g). The following table presents highway skims produced by the model. In the table, an `x` represents availability of the attribute for the vehicle class. For example, three skims are available for svtl1: travel time (svtl1t), travel distance (svtl1d), and travel cost (svtl1c).
