@@ -7,8 +7,22 @@ Joint Base Lewis McChord is one of the largest employers in the region. Travel i
 
 Trips are broken down by work and non-work related trip purposes using existing staffing levels. Work trips are then distrusted to fixed locations based on license plate and zip code surveys while non-work related trips rely on a gravity model distribution.
 
-**Total Workers Commuting from Off Base: 41,700**
-**Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
-**Total Daily Non-Work Trips: 69,700**
+* **Total Workers Commuting from Off Base: 41,700**
+* **Total Daily Work Trips to JBLM: 83,400 (each worker gets 2 work trips)**
+* **Total Daily Non-Work Trips: 69,700**
 
 Work trips for each gate are distributed to TAZ's around the region using the results of a JBLM zip code survey and Bluetooth observations of flow from a 2013 survey performed for the Washington State Department of Transportation. The distribution of these trips remains constant into the future. These distributions vary for each gate.
+
+Subarea Name	Inbound	Outbound
+* I-5 Thurston	57%	57%
+* DuPont	11%	11%
+* Steilacoom  /University Place	10%	10%
+* Lakewood	5%	5%
+* Tacoma	6%	6%
+* King County	0%	0%
+* Puyallup	6%	6%
+* East Pierce County	3%	3%
+* Kitsap Peninsula	2%	2%
+* Lewis Main	0%	0%
+* Lewis North	0%	0%
+* Total	100%	100%
