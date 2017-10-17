@@ -1,4 +1,4 @@
-The following steps must be performed before Soundcast can be run. They should only have to be performed on a new modeling machine once. The recommended hardware specifications are as follows:
+The following steps must be performed before Soundcast can be run. This procedure should only be necessary to follow once for a new modeling machine. Recommended hardware specifications for running Soundcast are as follows:
 
 * Windows 7
 * 12 or more processers
@@ -6,10 +6,10 @@ The following steps must be performed before Soundcast can be run. They should o
 * 130 GB hard disk space
 
 ## Clone Soundcast Repository
-Download the master branch of [this repository](https://github.com/psrc/soundcast) as a ZIP file or use the command line utility. 
+Download the master branch of [this repository](https://github.com/psrc/soundcast) as a ZIP file, or use a [Git GUI or command line utility](https://git-for-windows.github.io/). 
 
 ## Virtual Environment Setup
-Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions. To setup Soundcast on a new machine, follow these steps:
+Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separte from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
 
 * Download and install the **[Python 2.7 Anaconda](https://www.continuum.io/downloads)** package. 
     * Make sure to download Python 2.7 and *not* Python 3.6. 
@@ -18,8 +18,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
          * The default install path is long. You may prefer to change it a simpler path like C:/Anaconda
          * Add Anaconda to the PATH and register Anaconda as default Python 2.7
     
-
-* After installed, open an Anaconda prompt and navigate to the Soundcast repository. 
+* After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). 
 * Run the following command to build a virtual environment for Soundcast:
     `conda env create -f inputs\soundcast.yml`
 * This could take several minutes. If you need to uninstall the soundcast environment at any point, you can use the command: `conda env remove -n soundcast`
