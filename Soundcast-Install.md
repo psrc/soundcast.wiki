@@ -1,6 +1,6 @@
 The following steps must be performed before Soundcast can be run. This procedure should only be necessary to follow once for a new modeling machine. Recommended hardware specifications for running Soundcast are as follows:
 
-* Windows -based
+* Windows-based
 * 12 or more processers
 * 32 or more GB RAM
 * 130 GB hard disk space
