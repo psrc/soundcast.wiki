@@ -2,7 +2,7 @@
 You can download the [2014 LODES based inputs here](https://file.ac/FkkcbCvLwlc/).  This zip file (1.7 GB) in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 120 GB of free disk space.
 
 ## Input Configuration
-The primary control configuration for typical runs is the **input_configuration.py** file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
+The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
