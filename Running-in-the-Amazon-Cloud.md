@@ -1,4 +1,4 @@
-PSRC has begun testing running SoundCast in the Amazon cloud. SoundCast was installed as described in this wiki and the 2014 LODEs based inputs were used. We needed to install Visual Studio 2015 on the cloud instance to make it work because of the Daysim .Net version.
+PSRC has begun testing running SoundCast in the Amazon cloud. SoundCast was installed as described in this wiki and the 2014 LODES based inputs were used. We needed to install Visual Studio 2015 on the cloud instance to make it work because of the Daysim .Net version.
 
 The table below describes some of the findings.
 
