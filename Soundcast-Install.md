@@ -1,4 +1,6 @@
-The following steps must be performed before Soundcast can be run. This procedure should only be necessary to follow once for a new modeling machine. Recommended hardware specifications for running Soundcast are as follows:
+The following steps must be performed before Soundcast can be run. This procedure should only be necessary to follow once for a new modeling machine. 
+
+## Recommended hardware specifications
 
 * Windows-based
 * 12 or more processers
