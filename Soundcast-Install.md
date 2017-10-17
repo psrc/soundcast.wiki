@@ -1,5 +1,8 @@
 The following steps must be performed before Soundcast can be run. They should only have to be performed on a new modeling machine once.
 
+## Clone Soundcast Repository
+Download the master branch of [this repository](https://github.com/psrc/soundcast) as a ZIP file or use the command line utility. 
+
 ## Virtual Environment Setup
 Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions. To setup Soundcast on a new machine, follow these steps:
 
