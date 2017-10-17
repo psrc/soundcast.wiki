@@ -3,7 +3,7 @@ The following steps must be performed before Soundcast can be run. This procedur
 ## Recommended hardware specifications
 
 * Windows-based
-* 12 or more logical procesoers
+* 12 or more logical processors
 * 32 or more GB RAM
 * 130 GB hard disk space
 
