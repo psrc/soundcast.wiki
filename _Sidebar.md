@@ -1,4 +1,4 @@
-# Soundcast User's Guide
+# [Soundcast User's Guide](https://github.com/psrc/soundcast/wiki)
 The wiki describes the basic theory and process to use Soundcast for travel modeling applications. 
 
 ## Sections
