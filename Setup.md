@@ -1,16 +1,16 @@
 ## Input Files
-You can download the [2014 LODES based inputs here](https://file.ac/FkkcbCvLwlc/).  This zip file (1.7 GB), in combination with the code in this repository has all the files you need to test a model. Extract the zip file to the location where you are going to the run the model. A full completed model run is around 120 GB, so you will need the location that has adequate space.
+You can download the [2014 LODES based inputs here](https://file.ac/FkkcbCvLwlc/).  This zip file (1.7 GB) in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 120 GB of free disk space.
 
 ## Input Configuration
 The primary control configuration for typical runs is the **input_configuration.py** file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
-If you extracted the input file above to your C: drive (for example), the name of the main inputs folder would be C:\2014_lodes.
+If you extracted the input file above to your C: drive (for example), the name of the main inputs folder should be `C:\2014_lodes`.
 
-    scenario_name = '2014_lodes'
+    `scenario_name = '2014_lodes'
     model_year = '2014'
-    main_inputs_folder =  'C:\2014_lodes'
+    main_inputs_folder =  'C:\2014_lodes'`
 
 
 
