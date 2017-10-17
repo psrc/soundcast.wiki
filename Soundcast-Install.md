@@ -1,10 +1,9 @@
-The following steps must be performed before Soundcast can be run. They should only have to be performed on a new modeling machine once.
+The following steps must be performed before Soundcast can be run. They should only have to be performed on a new modeling machine once. The recommended hardware specifications are as follows:
 
-## Recommended hardware specifications
-The recommended specifications are as follows:
 * Windows 7
-* 12 processors or more
-* 32 GB or more
+* 12 or more processers
+* 32 or more GB RAM
+* 130 GB hard disk space
 
 ## Clone Soundcast Repository
 Download the master branch of [this repository](https://github.com/psrc/soundcast) as a ZIP file or use the command line utility. 
