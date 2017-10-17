@@ -7,7 +7,7 @@ The following steps must be performed before Soundcast can be run. This procedur
 * 32 or more GB RAM
 * 130 GB hard disk space
 
-PSRC uses eight servers to run the models. They use Windows Server 2012 and have two sockets, each with 12 cores, for a total of 24 logical processors. The processors are E5-2643 V3 @3.40 GHZ.
+PSRC uses eight servers to run the models. They use Windows Server 2012 and have two sockets, each with 12 cores, for a total of 24 logical processors. The processors are Intel Xeon E5-2643 V3 @3.40 GHZ.
 
 
 ## Clone Soundcast Repository
