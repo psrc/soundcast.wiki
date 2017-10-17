@@ -58,10 +58,7 @@ The following table lists the text files (by time period) describing volume-dela
 
 |File|Description|
 |:----|:------|
-|vdfs6to9.txt|Volume-delay functions for AM period (6:00 a.m. to 9:00 a.m.)
-|vdfs9to1530.txt|Volume-delay functions for MD period (9:00 a.m. to 3:30 p.m.)
-|vdfs1530to1830.txt|Volume-delay functions for PM period (3:30 p.m. to 6:30 p.m.)
-|vdfs1830to6.txt|Volume-delay functions for NI period (6:30 p.m. to 6:00 a.m.)
+|vdfsxtoy.txt|Volume-delay functions for period x to y hours
 
 ### fares
 The following table lists input files providing transit fares, by transit zones: 
@@ -105,10 +102,7 @@ The `seed_skims` sub-directory contains seed skims for four time periods. These 
 
 |File|Description|
 |:----|:----|
-|6to9.h5|Skims for AM period (6:00 a.m. to 9:00 a.m.)
-|9to1530.h5|Skims for MD period (9:00 a.m. to 3:30 p.m.)
-|1530to1830.h5|Skims for AM period (3:30 p.m. to 6:30 p.m.)
-|1830to6.h5|Skims for AM period (6:30 p.m. to 6:00 a.m.)
+|xtoy.h5|Skims for period x to y hours
 
 ### accessibility
 This directory contains input files for parcel accessibility calculations; the accessibility calculations involve generating a buffered parcel file:
