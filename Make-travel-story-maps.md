@@ -4,7 +4,7 @@ These instructions show you how to make the Tableau maps that are located here: 
 
 2. Next, download the workbook from https://public.tableau.com/profile/psrc.data#!/vizhome/SoundCastmaps/TravelStory by selecting Download and Tableau Workbook.
 
-3. Open the workbook in Tableau. These instructions have been tested to work with Tableau public.
+3. Open the workbook in Tableau. These instructions have been tested to work with Tableau Public only.
 
 4. Click on the worksheet VMT. Under the data tab, select taz_avg.csv. Then point to the taz_avg file you have just created. 
 
