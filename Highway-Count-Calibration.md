@@ -40,3 +40,4 @@
 | **Total**              | **5,974,900**  | **5,893,400**   | **81,300** | **1%**       |
 
 [[images/Freeway Counts Time of Day.jpg]]
+[[images/HeavyTrucks2014.png]]
