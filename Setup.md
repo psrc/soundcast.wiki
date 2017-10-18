@@ -6,7 +6,7 @@ The primary control configuration for typical runs is the [input_configuration.p
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
-If you extracted the input file above to your C: drive (for example), the name of the main inputs folder should be `'C:\2014_lodes'`.
+If you extracted the input file above to your C: drive (for example), the name of the main inputs folder should be `'C:\2014'`.
 
     scenario_name = '2014'
     model_year = '2014'
