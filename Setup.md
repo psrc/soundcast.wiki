@@ -12,7 +12,7 @@ If you extracted the input file above to your C: drive (for example), the name o
     model_year = '2014'
     main_inputs_folder =  'C:\2014'
 
-When running with the downloaded zip file (as linked above), you will need to make sure to not run supplemental generation. The reason is that it has already been run using ESD data, so you want to use the created production-attraction matrix that is non-confidential.  This is how you set that flag:
+When running with the downloaded zip file (as linked above), you will need to make sure to not run supplemental generation because it does not have some of the inputs, as they are confidential ESD data. You want to use the created production-attraction matrix that is non-confidential, which is provided in the dataset as linked above.  This is how you set that flag, if it is not already set:
 
     run_supplemental_generation = False
 
