@@ -12,6 +12,9 @@ If you extracted the input file above to your C: drive (for example), the name o
     model_year = '2014'
     main_inputs_folder =  'C:\2014'
 
+When running with the downloaded zip file (as linked above), you will need to make sure to not run supplemental generation. The reason is that it has already been run using ESD data, so you want to use the created production-attraction matrix that is non-confidential.  This is how you set that flag:
+
+    run_supplemental_generation = False
 
 
 ### Model Component Control
