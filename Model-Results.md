@@ -1,8 +1,8 @@
 # Soundcast Outputs
 
 At the end of a model run, a number of outputs are produced in Excel, HTML, and text format. These outputs are a starting point for analyzing results and users may create other summaries from emmebanks on their own. In this folder are two HTML pages that should serve as the starting point for checking results:
-- **topsheet.html**: aggregate results for VMT, VHT, and Delay, by time of day and facility type, mode share
-- **metrics.html**: average costs, etc.
+- [**topsheet.html**](http://nbviewer.jupyter.org/github/psrc/soundcast/blob/fd7fa529159d0f33c0538507101791b7008dd5c9/scripts/summarize/notebooks/topsheet.ipynb): aggregate results for VMT, VHT, and Delay, by time of day and facility type, mode share
+- [**metrics.html**](http://nbviewer.jupyter.org/github/psrc/soundcast/blob/fd7fa529159d0f33c0538507101791b7008dd5c9/scripts/summarize/notebooks/metrics.ipynb): average costs, etc.
 
 The other most useful outputs include the following spreadsheets:
 - **outputs\network\network_summary_detailed.xlsx**: several sheets reporting a wide variety of results, from traffic counts to transit boardings and VMT, VHT, and delay by time of day. 
