@@ -73,7 +73,7 @@ These components may be run or skipped individually, as defined by parameters in
 |run_long_term_report|True||
 |run_time_choice_report|True||
 |run_district_summary_report|True||
-|pop_sample|[1, 1, 1, 1, 1, 1, 1, 1, 1]||
+|pop_sample|[1, 1, 1, 1, 1, 1, 1, 1, 1]|Smaller population samples can be scaled for shorter run-times on initial iterations. The default and recommended setting is to run full populations each global iteration.|
 |max_iterations_list|[10, 100, 100, 100, 100, 100, 100, 100, 100]|List must be same length as `pop_sample`|
 |min_pop_sample_convergence_test|10||
 |shadow_work|[2,1,1,1]||
