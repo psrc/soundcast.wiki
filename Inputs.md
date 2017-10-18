@@ -17,12 +17,12 @@ The following table lists the directories and files in `inputs` folder under the
 |[node_to_node_distance_2014.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
 |[parcel_nodes_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
 |[p_r_nodes.csv](https://github.com/psrc/soundcast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|Park-and-ride locations|
-|[bkr_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-bkr_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
+|[psrc_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-psrc_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
 |[TAZIndex.txt](https://github.com/psrc/soundcast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
 |[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
-|[bkr_roster.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-file-bkr_rostercsv)|File|DaySim impedance roster file|
-|[bkr-roster.combinations.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-combinations-file-bkr-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
+|[psrc_roster.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-file-psrc_rostercsv)|File|DaySim impedance roster file|
+|[psrc-roster.combinations.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-combinations-file-psrc-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
 |[coefficients](https://github.com/psrc/soundcast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
 |[shadow_pricing](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
 |**Auxiliary Models**|
@@ -132,7 +132,7 @@ The buffer variables that DaySim uses include:
 
 In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
 
-The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. As BKRCast is based on SoundCast, the all-street network is provided by PSRC. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
+The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -251,7 +251,7 @@ Relevant DaySim configuration parameters:
 * MaximumMilesToDriveToParkAndRide (to save run time, a limit on the drive search radius for park-and-ride lot/path choice)
 * MaximumRatioDriveToParkAndRdieVersusDriveToDestination (to save run time and avoid illogical lot choices, a limit on the ratio of the drive access distance to park-and-ride and the drive access distance to the final destination)
 
-### IXXI Worker Fractions (bkr_worker_ixxifractions.dat)
+### IXXI Worker Fractions (psrc_worker_ixxifractions.dat)
 This is a file that DaySim uses for the work location model. This is the file that is used to set the percentage of workers living in each zone that work outside the region and the percentage of jobs in each zone that are filled by workers living outside the region.  DaySim does not select a usual workplace or simulate internal home-work tours for the I-X fraction of workers, and makes the X-I fraction of jobs unavailable as usual work locations for regional residents. Both fractions tend to be larger toward the edges of modeled regions.
 
 The file is an ASCII delimited file with optional header.
@@ -347,17 +347,7 @@ Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-### Zone-to-District Correspondence (TAZ_District_CrossWalk.csv)
-This file is used by the popsampler process to identify zones corresponding to a district. Seven districts are identified: BKR, Kitsap, Pierce, Rest of King, Seattle, and Snohomish.
-
-This is a comma-delimited file with a header record.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|zone_id | 1-1355|Zone ID|
-|district|"BKR," "Kitsap," "Pierce," "Rest of King," "Seattle," or "Snohomish" |District name
-
-### DaySim Roster File (bkr_roster.csv)
+### DaySim Roster File (psrc_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
 
 The file is a CSV file with a header record.
@@ -380,7 +370,7 @@ The file is a CSV file with a header record.
 |factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
 |scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
 
-### DaySim Roster Combinations File (bkr-roster.combinations.csv)
+### DaySim Roster Combinations File (psrc-roster.combinations.csv)
 The roster combinations file is used with the Roster file to determine which mode-path type combinations are valid in the Roster file. A “path type” is essentially a “submode” in DaySim, such as tolled versus nontolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the nine modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and seven rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
 
 Here is an example of the file:
@@ -429,7 +419,7 @@ Here is a list of coefficient files in the directory:
 ### Shadow Pricing
 This directory contains "shadow_pricing.txt" file. This file, if `should_build_shadow_price` is set to `False`, is used as a starting point for shadow prices in order to obtain stable results. Fixed starting shadow prices is also helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. In absence of initial shadow prices, set `should_build_shadow_price` is to `False` and the model will create shadow prices from scratch. The shadow prices should be built from scratch when the model is run with new sets of inputs. Once a model run produces satisfactory results, the shadow prices from that run can be used as starting shadow prices to future runs get stable results.
 
-Shadow prices are used to constrain employment and school enrollment in a parcel by its actual capacity. In every feedback loop, BKRCast runs three iterations of DaySim with only work and school location choice models to create stable shadow prices. At each iteration of running the work location model, the shadow price for a particular parcel (or the corresponding TAZ if the number of workers in the parcel is smaller than a user-specified threshold) is incremented by an amount equal to `LN(Jobs in the land use data / Workers predicted to work there)*StepSize`, where StepSize is also a user-specified input.  There are other user-specified threshold-values that tell DaySim what is “close enough”, so that it doesn’t try to match everything exactly. 
+Shadow prices are used to constrain employment and school enrollment in a parcel by its actual capacity. In every feedback loop, SoundCast runs three iterations of DaySim with only work and school location choice models to create stable shadow prices. At each iteration of running the work location model, the shadow price for a particular parcel (or the corresponding TAZ if the number of workers in the parcel is smaller than a user-specified threshold) is incremented by an amount equal to `LN(Jobs in the land use data / Workers predicted to work there)*StepSize`, where StepSize is also a user-specified input.  There are other user-specified threshold-values that tell DaySim what is “close enough”, so that it doesn’t try to match everything exactly. 
 
 ## Auxiliary Models
 
@@ -451,9 +441,8 @@ This directory contains inputs used in supplemental models (external, group quar
 |purp_tod_dict.json|File|
 |time_dict.json|File|
 
-The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, BKRCast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
+The seed supplemental trips are used when `run_skims_and_paths_seed_trips` is set to `True` in input_configuration.py. In that case, Soundcast used DaySim seed trips and seed supplemental trips to assign an initial demand on the network and create an initial set of skims. The seed supplemental trips can be updated from a previous model run outputs.
 
-While transferring PSRC's SoundCast model to BKRCast, the seed supplemental trips were converted from PSRC's 4k zone system to BKR's zone system using [this script](https://github.com/psrc/soundcast/wiki/SoundCast-to-BKRCast#psrc2bkr_tripspy) under `psrc_to_bkrcast_scripts`. The conversion is no longer required as the supplemental trips from a previous BKRCast run (`outputs/supplemental/[tod].h5`) can be used as seed supplemental trips for any new BKRCast run.
 
 ### bikes
 This directory contains inputs for bike model.
