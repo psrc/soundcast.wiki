@@ -31,8 +31,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [Highway Calibration](https://github.com/psrc/soundcast/wiki/Highway-Count-Calibration)
     - [Transit Calibration](https://github.com/psrc/soundcast/wiki/Transit-Boarding-Calibration)
     - [Calibration Dashboard](https://public.tableau.com/profile/psrc.data#!/vizhome/Soundcast-Latest_0/SoundcastResults)
-    - [Sensitivity Tests]
-    - [Example Outputs](https://github.com/psrc/soundcast/wiki/Sensitivity-Tests)
+    - [Sensitivity Tests](https://github.com/psrc/soundcast/wiki/Sensitivity-Tests)
 
 
 
