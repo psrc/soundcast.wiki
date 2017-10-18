@@ -41,4 +41,4 @@ Under the Modeller tab, replace the "Python path" field with the path to your An
 Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
 ## .NET Framework
-[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET needs to be installed on your machine for all the libraries to work.  Currently, if you install Visual Studio 2015, the correct framework will be available.  If you run into an error about one of the dll's(such as HDFDotNet) not working this probably what you need to fix.
+[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version if correct.
