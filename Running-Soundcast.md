@@ -1,5 +1,5 @@
 ## Running Soundcast
-To start a Soundcast run, clone [this repository](https://github.com/psrc/soundcast) or download as a ZIP file, and set [configuration parameters](https://github.com/psrc/soundcast/wiki/Setup), then open a command prompt. . Use the command prompt to navigate to the Soundcast directory ('cd D:/user/models/soundcast').
+To start a Soundcast run, [clone this repository](https://github.com/psrc/soundcast/wiki/Soundcast-Install#clone-soundcast-repository) or download as a ZIP file, [download inputs](https://github.com/psrc/soundcast/wiki/Setup#input-files), and set [configuration parameters](https://github.com/psrc/soundcast/wiki/Setup), then open a command prompt. . Use the command prompt to navigate to the Soundcast directory ('cd D:/user/models/soundcast').
 
 Start the virtual environment:
 `activate soundcast`
