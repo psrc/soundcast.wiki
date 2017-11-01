@@ -21,6 +21,7 @@ A new input management system is being designed to control input files. The work
 Some inputs do not change much from one scenario to the next so probably should be on GitHub instead.  Here are these files:
 
 | Table Name | Original Input File |
+|-------|------------------------------|
 |hh_trip_loc|inputs/supplemental/generation/rates/hh_triprates.in|
 |nonhh_trip_loc|inputs/supplemental/generation/rates/nonhh_triprates.in|
 
