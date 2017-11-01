@@ -16,6 +16,9 @@ A new input management system is being designed to control input files. The work
 |synth_hh|landuse\hh_and_persons.h5|
 |synth_person|landuse\hh_and_persons.h5|
 |transit_stops|landuse\transit_stops.csv|
+|taz_data|inputs/trucks/tazdata.in|
+|pums_data_loc|inputs/supplemental/generation/pums/|
+|externals_loc|inputs/supplemental/generation/externals.csv|
 
 
 Some inputs do not change much from one scenario to the next so probably should be on GitHub instead.  Here are these files:
@@ -24,4 +27,5 @@ Some inputs do not change much from one scenario to the next so probably should 
 |-------|------------------------------|
 |hh_trip_loc|inputs/supplemental/generation/rates/hh_triprates.in|
 |nonhh_trip_loc|inputs/supplemental/generation/rates/nonhh_triprates.in|
+|puma_taz_loc|inputs/supplemental/generation/ensembles/puma00.ens|
 
