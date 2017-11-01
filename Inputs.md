@@ -1,4 +1,4 @@
-The following table lists the directories and files in `inputs` folder under the model directory root.
+The following table lists the directories and files in `inputs` folder under the model directory root. Ongoing development is using a [database approach](https://github.com/psrc/soundcast/wiki/Database-Inputs) to manage inputs. 
 
 |Name|Type|Description|
 |:----|:----|:-----------|
