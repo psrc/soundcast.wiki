@@ -16,6 +16,10 @@ A new input management system is being designed to control input files. The work
 |synth_hh|landuse\hh_and_persons.h5|
 |synth_person|landuse\hh_and_persons.h5|
 |transit_stops|landuse\transit_stops.csv|
+
+
+Some inputs do not change much from one scenario to the next so probably should be on GitHub instead.  Should they be on GitHub in a database or text files? Here are these files:
+| Table Name | Original Input File |
 |hh_trip_loc|inputs/supplemental/generation/rates/hh_triprates.in|
 |nonhh_trip_loc|inputs/supplemental/generation/rates/nonhh_triprates.in|
 
