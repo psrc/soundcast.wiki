@@ -25,13 +25,11 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). 
 * Run the following command to build a virtual environment for Soundcast:
-    `conda env create -f inputs\soundcast.yml`
+    `conda create --name soundcast --file inputs\soundcast-spec.txt`
 * This could take several minutes. If you need to uninstall the soundcast environment at any point, you can use the command: `conda env remove -n soundcast`
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     `activate soundcast`
     * Every time a new prompt is opened, the virtual environment must be activated as above. This ensures that Python is using the correct set of libraries to run Soundcast. 
-* Finally, one manual change must be made to update the virtual environment and prevent a clash with Emme:
-    `pip uninstall gdal`
 
 ## Emme Setup
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
