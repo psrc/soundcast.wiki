@@ -13,6 +13,6 @@ A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5).
 * Pay special attention to make sure you have the right .NET framework.
 * If you need to update or install EMME, use the option to install EMME off-line. This will let you download the authorization file (.auth) to a different location and copy it to R:\, then move it over to the cloud.  
 
-
-
+**Step 3: Start your run**
+* At this point, doing a run should be exactly like running on an internal server.
 
