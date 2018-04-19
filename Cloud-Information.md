@@ -8,7 +8,7 @@ r4.8xlarge - which has 32 virtual CPUs, 244 GB of memory, and an hourly price of
 
 **Step 2. Do any installation that is required _(shouldn't usually have to- only if you are making a change to the install or EMME)_:**
 
-* If you need to update or install EMME, use the option to install EMME off-line. This will let you download the authorization file (.auth) to a different location and copy it to R:\, then move it over to the cloud.  
+* If you need to update or install EMME, use the option to install EMME off-line. This will let you download the authorization file (.auth) to a different location and copy it to R:\, then move it over to the cloud.  Do the usual steps about installation and get Kris's help like usual.
 * Follow these steps for the install: [General Install Notes](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
 Put files you need on the R:\drive and pull them across the network. So for example, you can get the latest SoundCast code from github, put it on the R:\drive and then copy it to the cloud.
 * Pay special attention to make sure you have the right .NET framework, as described in  [General Install Notes](https://github.com/psrc/soundcast/wiki/Soundcast-Install).  You can get the right one by installing Visual Studio.
