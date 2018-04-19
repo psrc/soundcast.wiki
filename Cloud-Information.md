@@ -4,7 +4,7 @@ r4.8xlarge - which has 32 virtual CPUs, 244 GB of memory, and an hourly price of
 
 * Log on to the server using the usual modeller login and password.
 
-* You may need want to re-map the R:\ drive on PSRC's network so you can pull model inputs across.  When you do this, select the option to use another login when mapping the drive.  The reason is that modeller does not have permissions on the R:\ drive. You can use your usual PSRC login and password.
+* You may (or it might already be there) need to re-map the R:\ drive on PSRC's network so you can pull model inputs across.  When you do this, select the option to use another login when mapping the drive.  The reason is that modeller does not have permissions on the R:\ drive. You can use your usual PSRC login and password.
 
 **Step 2. Do any installation that is required _(shouldn't usually have to- only if you are making a change to the install or EMME)_:**
 
