@@ -18,10 +18,11 @@ Put files you need on the R:\drive and pull them across the network. So for exam
 To share an emme key from a local model server to the cloud:
 * Open Manage_ILS.exe on the local server (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
 * Share the license across the internet.
-* Open the INROSoftwareManager.exe on the local server. Select Licenses-Disconnect- Connection
+* Open the INROSoftwareManager.exe on the local server. 
+ Then select Licenses-Disconnect- Connection.
 * Find the local server ip address
 * Open the INROSoftwareManager.exe in the cloud: (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
-* Select the licenses tab. Select connection – manual- type connect
+* Select the licenses tab. Select connection – manual- type connect.
 * ype in the ip address of the model server, and connect to it.
 
 **Step 3: Start your run**
