@@ -18,6 +18,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [Run](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
     - [Interpret Results](https://github.com/psrc/soundcast/wiki/Model-Results)
     - [Make Special Summaries](https://github.com/psrc/soundcast/wiki/Make-summaries)
+    - [Cloud Information](https://github.com/psrc/soundcast/wiki/Cloud-information)
 
 
 - Model Directory
