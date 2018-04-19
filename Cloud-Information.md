@@ -15,7 +15,7 @@ Put files you need on the R:\drive and pull them across the network. So for exam
 
 **Step 3: If you need to get an EMME key from one of the local servers (currently ModelSrv8's key is being used by the cloud):**
 
-To share an emme key from a local model server to the cloud.
+To share an emme key from a local model server to the cloud:
 * Open Manage_ILS.exe on the local server (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
 * Share the license across the internet.
 * Open the INROSoftwareManager.exe on the local server. Select Licenses-Disconnect- Connection
