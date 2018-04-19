@@ -1,0 +1,1 @@
+https://github.com/psrc/soundcast/wiki/Soundcast-Install
