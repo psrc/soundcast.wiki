@@ -23,7 +23,7 @@ To share an emme key from a local model server to the cloud:
 * Find the local server ip address
 * Open the INROSoftwareManager.exe in the cloud: (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
 * Select the licenses tab. Select connection – manual- type connect.
-* ype in the ip address of the model server, and connect to it.
+* Type in the ip address of the model server, and connect to it.
 
 **Step 3: Start your run**
 * At this point, doing a run should be exactly like running on an internal server. See [Running SoundCast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
