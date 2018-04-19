@@ -9,12 +9,14 @@ A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5).
 * You may need want to re-map the R:\ drive on PSRC's network so you can pull model inputs across.  When you do this, select the option to use another login when mapping the drive.  The reason is that modeller does not have permissions on the R:\ drive. You can use your usual PSRC login and password.
 
 **Step 2. Do any installation that is required _(shouldn't usually have to- only if you are making a change to the install or EMME)_:**
+
 * If you need to update or install EMME, use the option to install EMME off-line. This will let you download the authorization file (.auth) to a different location and copy it to R:\, then move it over to the cloud.  
-* Follow these steps for the install: https://github.com/psrc/soundcast/wiki/Soundcast-Install
+* Follow these steps for the install: [General Install Notes](https://github.com/psrc/soundcast/wiki/Soundcast-Install)
 Put files you need on the R:\drive and pull them across the network. So for example, you can get the latest SoundCast code from github, put it on the R:\drive and then copy it to the cloud.
-* Pay special attention to make sure you have the right .NET framework, as described in https://github.com/psrc/soundcast/wiki/Soundcast-Install.  You can get the right one by installing Visual Studio.
+* Pay special attention to make sure you have the right .NET framework, as described in  [General Install Notes](https://github.com/psrc/soundcast/wiki/Soundcast-Install).  You can get the right one by installing Visual Studio.
 
 ** Step 3: **If you need an EMME key from one of the servers that is not currently using EMME:**
+
 To share an emme key from a local model server to the cloud.
 * Open Manage_ILS.exe on the local server (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
 * Share the license across the internet.
@@ -25,5 +27,5 @@ To share an emme key from a local model server to the cloud.
 * ype in the ip address of the model server, and connect to it.
 
 **Step 3: Start your run**
-* At this point, doing a run should be exactly like running on an internal server. https://github.com/psrc/soundcast/wiki/Running-Soundcast
+* At this point, doing a run should be exactly like running on an internal server. See [Running SoundCast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 
