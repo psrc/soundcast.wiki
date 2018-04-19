@@ -16,14 +16,14 @@ Put files you need on the R:\drive and pull them across the network. So for exam
 
 ** Step 3: **If you need an EMME key from one of the servers that is not currently using EMME:**
 To share an emme key from a local model server to the cloud.
-a.	Open Manage_ILS.exe on the local server (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
-b.	Share the license across the internet.
-c.	Open the INROSoftwareManager.exe on the local server. Select Licenses-Disconnect- Connection
-d.	Find the local server ip address
-e.	Open the INROSoftwareManager.exe in the cloud: (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
-f.	Select the licenses tab. Select connection – manual- type connect
-g.	Type in the ip address of the model server, and connect to it.
+* Open Manage_ILS.exe on the local server (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
+* Share the license across the internet.
+* Open the INROSoftwareManager.exe on the local server. Select Licenses-Disconnect- Connection
+* Find the local server ip address
+* Open the INROSoftwareManager.exe in the cloud: (in C:\Program Files (x86)\INRO\INRO Software Manager\INRO Software Manager 1.1.0)
+* Select the licenses tab. Select connection – manual- type connect
+* ype in the ip address of the model server, and connect to it.
 
 **Step 3: Start your run**
-* At this point, doing a run should be exactly like running on an internal server.
+* At this point, doing a run should be exactly like running on an internal server. https://github.com/psrc/soundcast/wiki/Running-Soundcast
 
