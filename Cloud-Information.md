@@ -4,6 +4,12 @@ r4.8xlarge which has 32 virtual CPUs, 244 GB of memory, and an hourly price of $
 
 A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5).
 
-*
+* Log on to the server using the usual modeller login and password.
 
-https://github.com/psrc/soundcast/wiki/Soundcast-Install
+* You will want to map the R:\ drive on PSRC's network so you can pull model results across.  When you do this, select the option to use another login when mapping the drive.  The reason is that modeller does not have permissions on the R:\ drive. You can use your usual PSRC login and password.
+
+* Note if you need to install SoundCast again (which you shouldn't have to very frequently because we already have an image with the software we need) - follow these steps: https://github.com/psrc/soundcast/wiki/Soundcast-Install
+- Pay special attention to make sure you have the right .NET framework.
+- If you need to update or install EMME, use the option to install EMME off-line. 
+
+
