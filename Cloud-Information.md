@@ -10,6 +10,8 @@ A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5).
 
 * Note if you need to install SoundCast again (which you shouldn't have to very frequently because we already have an image with the software we need) - follow these steps: https://github.com/psrc/soundcast/wiki/Soundcast-Install
 - Pay special attention to make sure you have the right .NET framework.
-- If you need to update or install EMME, use the option to install EMME off-line. 
+- If you need to update or install EMME, use the option to install EMME off-line. This will let you download the authorization file (.auth) to a different location and copy it to R:\, then move it over to the cloud.  
+
+
 
 
