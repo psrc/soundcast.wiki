@@ -48,14 +48,16 @@ Note that scenario inputs should be stored in a standard location for Soundcast 
 
 |Name|Description|
 |:----|:-----------|
-|||
-
-|[networks](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
+|[**bike**](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Directory|Bike model inputs|
+|[**landuse**]|
+|[**networks**](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
+|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs|
+|[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
 
 |[Fares](https://github.com/psrc/soundcast/wiki/Inputs#fares)|Directory|Transit fare files|
 |[tolls](https://github.com/psrc/soundcast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
-|[accessibility](https://github.com/psrc/soundcast/wiki/Inputs#accessibility)|Directory|Parcel accessibility (buffer) inputs|
+
 |[2014](https://github.com/psrc/soundcast/wiki/Inputs#2014)|Directory|Land-use and skim inputs for 2014 scenario|
 |[lu_type.csv](https://github.com/psrc/soundcast/wiki/Inputs#lu_typecsv)|File|Land-use type definitions|
 |**DaySim**|
@@ -66,17 +68,7 @@ Note that scenario inputs should be stored in a standard location for Soundcast 
 |[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
 
-|[shadow_pricing](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
-|**Auxiliary Models**|
 
-|[bikes](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Directory|Bike model inputs|
-
-|[4k](https://github.com/psrc/soundcast/wiki/Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
-|[etc](https://github.com/psrc/soundcast/wiki/Inputs#etc)|Directory|Other inputs; see trips and household survey file
-|**Skim and Assignment**|
-
-|[daysim_outputs_seed_trips.h5](https://github.com/psrc/soundcast/wiki/Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
-|[skim_flags.csv](https://github.com/psrc/soundcast/wiki/Inputs#skim_flagscsv)|File|
 
 ## Network
 
