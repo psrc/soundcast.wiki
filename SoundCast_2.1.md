@@ -1,4 +1,6 @@
-SoundCast 2.1 code and inputs reflect model improvements up to May 2018.
+The SoundCast 2.1 code and inputs reflect the latest model as of May 2018.
+
+The source code is available [here](https://github.com/psrc/soundcast/releases/tag/v2.1) on GitHub.
 
 2014 base year inputs
 LODES employment data based
