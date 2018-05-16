@@ -1,4 +1,4 @@
-The SoundCast 2.1 code and inputs reflect the latest model as of May 2018. SoundCast 2.0 code (link) was used in the [PSRC Regional Transportation Plan](https://www.psrc.org/our-work/rtp) (RTP) in Fall 2017. QCEW confidential employment data was also used in the RTP, and in comparison the inputs that are available online come from the [https://lehd.ces.census.gov/data/](open LODES employment data source).
+The SoundCast 2.1 code and inputs reflect the latest model as of May 2018. SoundCast 2.0 code (link) was used in the [PSRC Regional Transportation Plan](https://www.psrc.org/our-work/rtp) (RTP) in Fall 2017. QCEW confidential employment data was also used in the RTP, and in comparison the inputs that are available online come from the [open LODES employment data source](https://lehd.ces.census.gov/data/).
 
 ### Code
 The source code is available [here](https://github.com/psrc/soundcast/releases/tag/v2.1) on GitHub.
