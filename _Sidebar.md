@@ -34,7 +34,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [Testing and Example Outputs](https://github.com/psrc/soundcast/wiki/Sensitivity-Tests)
 
 - Release Notes
-    - [Notes Latest Code and Inputs](https://github.com/psrc/soundcast/wiki/SoundCast_2.1)
+    - [Notes on Latest Code and Inputs](https://github.com/psrc/soundcast/wiki/SoundCast_2.1)
 
 
 
