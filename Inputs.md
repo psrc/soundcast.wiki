@@ -1,10 +1,57 @@
-The following table lists the directories and files in `inputs` folder under the model directory root. Ongoing development is using a [database approach](https://github.com/psrc/soundcast/wiki/Database-Inputs) to manage inputs. 
+The following table lists the directories and files in `inputs` folder under the model directory root. Inputs are separated into the following subsets:
 
-|Name|Type|Description|
-|:----|:----|:-----------|
-|**Network**|
-|[networks](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Directory|Network inputs|
-|[vdfs](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Directory|Volume-delay functions|
+* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2014. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). 
+* **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios.
+* **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data.
+
+The following details are split into these 3 categories.
+
+## Base Year Inputs
+
+|Name|Description|
+|:----|:-----------|
+|ObservedTravelTimes.xlsx||
+|all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
+|all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
+|bike_count_link.csv||
+|enlisted_personnel.csv|
+|loop_counts_2014.csv||
+|[node_index_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2014txt)|Node index file|
+|observed_daily_counts.csv||
+|observed_screenline_volumes.json||
+|observed_travel_times.json||
+|[parcel_nodes_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|Nearest all-street nodes for parcels|
+|parking_gz.csv||
+|psrc_node_node_index.dat||
+|psrc_parcel_nodes.dat||
+|[psrc_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-psrc_worker_ixxifractionsdat)|Zone-based shares of workers who are in-commuting and out-commuting| 
+|screenline_count_ids.txt||
+|screenline_dict.json||
+|taz2010.geojson||
+|transit_agency_dict.json||
+
+## Model Inputs
+
+|Name|Description|
+|:----|:-----------|
+|[**coefficients**](https://github.com/psrc/soundcast/wiki/Inputs#coefficients)|DaySim coefficient files|
+|[**intrazonals**](https://github.com/psrc/soundcast/wiki/Inputs#intrazonals)|Input files for intrazonal travel time calculations|
+|lookup|land use lookup tables for land use types|
+|[**roster**](https://github.com/psrc/soundcast/wiki)|Daysim roster files|
+|[**skim_parameters**](https://github.com/psrc/soundcast/wiki/Inputs#skim_params)|Parameter settings for skimming and assignment|
+|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs|
+|[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
+|[**vdfs**](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Volume-delay functions|
+
+# Scenario Inputs
+Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run.
+
+|Name|Description|
+|:----|:-----------|
+|||
+
+|[networks](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
+
 |[Fares](https://github.com/psrc/soundcast/wiki/Inputs#fares)|Directory|Transit fare files|
 |[tolls](https://github.com/psrc/soundcast/wiki/Inputs#tolls)|Directory|Toll inputs|
 |**Land Use**|
@@ -13,27 +60,21 @@ The following table lists the directories and files in `inputs` folder under the
 |[lu_type.csv](https://github.com/psrc/soundcast/wiki/Inputs#lu_typecsv)|File|Land-use type definitions|
 |**DaySim**|
 |[parcels_urbansim.txt](https://github.com/psrc/soundcast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
-|[node_index_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2014txt)|File|Node index file|
 |[node_to_node_distance_2014.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
-|[parcel_nodes_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|File|Nearest all-street nodes for parcels|
 |[p_r_nodes.csv](https://github.com/psrc/soundcast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|Park-and-ride locations|
-|[psrc_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-psrc_worker_ixxifractionsdat)|File|Zone-based shares of workers who are in-commuting and out-commuting| 
 |[TAZIndex.txt](https://github.com/psrc/soundcast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
 |[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
 |[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
-|[psrc_roster.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-file-psrc_rostercsv)|File|DaySim impedance roster file|
-|[psrc-roster.combinations.csv](https://github.com/psrc/soundcast/wiki/Inputs#daysim-roster-combinations-file-psrc-rostercombinationscsv)|File|Input for mode/path-type combinations in DaySim|
-|[coefficients](https://github.com/psrc/soundcast/wiki/Inputs#coefficients)|Directory|DaySim coefficient files|
+
 |[shadow_pricing](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|Directory|Starting shadow prices|
 |**Auxiliary Models**|
-|[supplemental](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Directory|Supplemental model inputs|
+
 |[bikes](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Directory|Bike model inputs|
-|[trucks](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Directory|Truck model inputs|
+
 |[4k](https://github.com/psrc/soundcast/wiki/Inputs#4k)|Directory|Truck model inputs based on estimates from trip-based 4k model
 |[etc](https://github.com/psrc/soundcast/wiki/Inputs#etc)|Directory|Other inputs; see trips and household survey file
 |**Skim and Assignment**|
-|[IntraZonals](https://github.com/psrc/soundcast/wiki/Inputs#intrazonals)|Directory|Input files for intrazonal travel time calculations|
-|[skim_params](https://github.com/psrc/soundcast/wiki/Inputs#skim_params)|Directory|Parameter settings for skimming and assignment|
+
 |[daysim_outputs_seed_trips.h5](https://github.com/psrc/soundcast/wiki/Inputs#daysim_outputs_seed_tripsh5)|File|DaySim seed trips for initial assignment|
 |[skim_flags.csv](https://github.com/psrc/soundcast/wiki/Inputs#skim_flagscsv)|File|
 
@@ -52,6 +93,12 @@ The following table lists the network-related inputs:
 |sc_headways.csv|File|Transit headways by route and time period
 |rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni
 |fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni
+
+### roster
+|File|Description|
+|:----|:------|
+|psrc_roster.csv|DaySim impedance roster file|
+|psrc-roster.combinations.csv|Input for mode/path-type combinations in DaySim|
 
 ### vdfs
 The following table lists the text files (by time period) describing volume-delay functions (vdfs) for both roadway and transit assignments:
@@ -109,10 +156,9 @@ This directory contains input files for parcel accessibility calculations; the a
 
 |File|Description|
 |:----|:----|
-|all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
-|all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
+
 |distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|enlisted_personnel.csv| Not needed?
+
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
 |parcels_urbansim.txt|Input parcel file with landuse data
 |PugetSoundNetwork.h5|Not needed?
@@ -415,6 +461,7 @@ Here is a list of coefficient files in the directory:
 |[WorkTourDestinationModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
 |[WorkTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourModeModel.F12)|Work tour mode model
 |[WorkTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
+|||
 
 ### Shadow Pricing
 This directory contains "shadow_pricing.txt" file. This file, if `should_build_shadow_price` is set to `False`, is used as a starting point for shadow prices in order to obtain stable results. Fixed starting shadow prices is also helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. In absence of initial shadow prices, set `should_build_shadow_price` is to `False` and the model will create shadow prices from scratch. The shadow prices should be built from scratch when the model is run with new sets of inputs. Once a model run produces satisfactory results, the shadow prices from that run can be used as starting shadow prices to future runs get stable results.
