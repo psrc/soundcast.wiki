@@ -18,6 +18,6 @@ The 2040 Constrained Plan-Land Use Vision inputs are available for download here
 
 
 ### Outputs for Comparison
-You may want to compare your model results to PSRC's. Here is a SoundCast 2.1 summary using the LODES employment dataset This summary also includes comparison to Regional Transportation Plan run results and results using the confidential QCEW data.
+You may want to compare your model results to PSRC's. Here is a SoundCast 2.1 summary using the LODES employment dataset. This summary also includes comparison to Regional Transportation Plan run results and results using the confidential QCEW data.
 
 
