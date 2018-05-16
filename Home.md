@@ -36,7 +36,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
 
 
 - Release Notes
-    - [SoundCast 2.1](https://github.com/psrc/soundcast/wiki/SoundCast_2.1)
+    - [Notes Latest Code and Inputs](https://github.com/psrc/soundcast/wiki/SoundCast_2.1)
 
 
 
