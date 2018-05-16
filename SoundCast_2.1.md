@@ -1,4 +1,4 @@
-The SoundCast 2.1 code and inputs reflect the latest model as of May 2018.
+The SoundCast 2.1 code and inputs reflect the latest model as of May 2018. SoundCast 2.0 code (link) was used in the Regional Transportation Plan in Fall 2017.
 
 ### Code
 The source code is available [here](https://github.com/psrc/soundcast/releases/tag/v2.1) on GitHub.
@@ -10,15 +10,14 @@ Code changes since the SoundCast 2.0 release for the Regional Transportation Pla
 * Script that allows moving households and jobs for land use changes
 
 ### Inputs
-The inputs are designed to work the code version above.  They use LODES employment data. Comparisons of model runs results using LODES vs. confidential QCEW can be found in this document (link).
+The openly available inputs are designed to work the code version above and are not compatible with SoundCast 2.0.  They use LODES employment data. The Regional Transportation Plan (link) used confidential QCEW employment data. Comparisons of model runs results using LODES vs. confidential QCEW can be found in this document (link).
 
 The 2014 Base Year inputs are available for download here (link).
 
 The 2040 Constrained Plan-Land Use Vision inputs are available for download here (link).The 2040 constrained plan represents the regional vision for land use and transportation under fiscally constraint.
 
 
-
-
-
+### Outputs for Comparison
+You may want to compare your model results to PSRC's. Here is a SoundCast 2.1 summary using the LODES employment dataset This summary also includes comparison to Regional Transportation Plan run results and results using the confidential QCEW data.
 
 
