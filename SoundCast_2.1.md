@@ -16,7 +16,7 @@ The openly available inputs are designed to work the code version above and are 
 
 The 2014 Base Year inputs are available for download here (link).
 
-The 2040 Constrained Plan-Land Use Vision inputs are available for download here (link).The 2040 constrained plan represents the regional vision for land use and transportation under fiscally constraint.
+The 2040 Constrained Plan-Land Use Vision inputs are available for download here (link).The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
 
 
 ### Outputs for Comparison
