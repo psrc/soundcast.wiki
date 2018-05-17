@@ -20,8 +20,13 @@ The 2040 Constrained Plan-Land Use Vision inputs are available for download here
 
 
 ### Outputs for Comparison
-You may want to compare your model results to results performed by PSRC. [Here is a SoundCast 2.1 summary](https://github.com/psrc/soundcast/blob/dev/output_templates/SoundCastResults_2.1_for_comparison.xlsx) using the LODES employment dataset. This summary also includes comparison to Regional Transportation Plan run results and results using the confidential QCEW data.
+You may want to compare your model results to results performed by PSRC. 
 
-For direct comparison, when the model run completes, there should be an output named topsheet.html.  This has the overarching model metrics like VMT, VHT and mode shares.  For comparison to 2014, [download this 2014 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet_2014_SoundCast2.1.html). For comparison to 2040, [Download this 2040 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet%20-%202040_SoundCast2.1.html) comes from a 2040 run with SoundCast 2.1 code and LODES employment data 
+For direct comparison, when the model run completes, there should be an output named topsheet.html.  This has the overarching model metrics like VMT, VHT and mode shares.  For comparison to 2014, [download this 2014 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet_2014_SoundCast2.1.html). For comparison to 2040, [Download this 2040 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet%20-%202040_SoundCast2.1.html) comes from a 2040 run with SoundCast 2.1 code and LODES employment data.
+
+For a more detailed comparison, [Here is a SoundCast 2.1 summary](https://github.com/psrc/soundcast/blob/dev/output_templates/SoundCastResults_2.1_for_comparison.xlsx) using the LODES employment dataset.
+
+For comparison to the previous code set and ESD inputs, [download this file](https://github.com/psrc/soundcast/blob/dev/output_templates/SoundCastResults_2.0_for_comparison.xlsx).
+
 
 
