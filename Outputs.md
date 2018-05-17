@@ -29,11 +29,15 @@ The following is a list of files produced by the model in the `outputs` folder u
 |DayPatternReport.xlsx|File|Day pattern model summary|
 |DaysimReport.xlsx|File|DaySim demand summary|
 |**Landuse**|Folder||
-|parcel_summary.xlsx|File|Avg, min, max, and std dev. for various land use metrics, for each regional growth center|
-|**Network**|Folder||
-|||
-|||
-|||
+|buffered_parcels.txt|File|Parcel files with network-buffered attributes (i.e., summaries of nearby attributes within given network distances from the parcel centroid)|
+|psrc_worker_ixxifractions.dat|File|Computer share of zonal workers living outside or inside the region|
+|**Logs**|Folder|Detailed log files. The "skims_log.txt" file is useful in debugging assignment convergence and run time.|
+|**Network**|Folder|Various network-level outputs|
+|daily_network_results.csv|Link-level attributes summed for all time periods|
+|network_results.csv|File|Link-level attributes by time of day period|
+|network_shape.csv|File|Link i and j coordinates for mapping results|
+|network_summary.xlsx|File|Summary of high level network results and screenlines|
+|network_summary_detailed.xlsx|File|Summary spreadsheet containing various assignment-related results. This is the primary network results file to be used.|
 
 ## DaySim
 
