@@ -2,6 +2,8 @@ The following is a list of files produced by the model in the `outputs` folder u
 
 |File Name|File Type|Description|
 |---------|---------|-----------|
+|topsheet.html|File|High-level metrics, generally a first place to find results.|
+|metrics.html|File|Additional high-level metrics for more detailed results analysis.|
 |**Bike**|Folder||
 |bike_attr.csv|File|Link attributes for bike assignment|
 |**DaySim**|Folder||
@@ -38,6 +40,9 @@ The following is a list of files produced by the model in the `outputs` folder u
 |network_shape.csv|File|Link i and j coordinates for mapping results|
 |network_summary.xlsx|File|Summary of high level network results and screenlines|
 |network_summary_detailed.xlsx|File|Summary spreadsheet containing various assignment-related results. This is the primary network results file to be used.|
+|**Supplemental**|Folder|Supplemental trip table results|
+
+
 
 ## DaySim
 
