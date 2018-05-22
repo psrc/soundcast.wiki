@@ -9,7 +9,7 @@
 | Other          | 1,378,543  | 1,229,200  | 149,343    | 6%           |
 | Urban Arterial | 277,904    | 293,300    | -15396     | 21%          |
 | Centroid       | 18,477     | 18,200     | 277        | 2%           |
-**|      Total     | 58,246,754 | 54,881,300 | 3,365,454  | 6%           |**
+|      Total     | 58,246,754 | 54,881,300 | 3,365,454  | 6%           |
 
 ### Screenline Volumes 
 | Primary Screenline     | Modeled Volume | Observed Volume | Difference | % Difference |
