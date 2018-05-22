@@ -23,15 +23,15 @@ Note [SoundCast 2.1 uses LODES employment data](https://github.com/psrc/soundcas
 | Total         | 300,583        | 253,681           | 46,902     | 18%          |
 
 ## Special Routes
-| Route Name                  | Model       | Observed | Difference   | % Difference |
-|-----------------------------|-------------|----------|--------------|--------------|
-| RapidRideA                  | 8835.722153 | 8566     | 269.7221527  | 3%           |
-| RapidRideB                  | 8700.374588 | 6063     | 2637.374588  | 43%          |
-| RapidRideC                  | 8537.479765 | 7200     | 1337.479765  | 19%          |
-| RapidRideD                  | 9213.764324 | 9740     | -526.2356758 | -5%          |
-| RapidRideE                  | 19049.30167 | 12168    | 6881.301666  | 57%          |
-| ST Commuter Rail North      | 693.8742867 | 11663    | -10969.12571 | -94%         |
-| ST Commuter Rail South      | 10729.60178 | 1205     | 9524.601776  | 790%         |
-| ST Light Rail - Tacoma      | 2906.912296 | 3288     | -381.0877037 | -12%         |
-| ST Light Rail -Central Link | 31490.28665 | 27088    | 4402.286652  | 16%          |
-| Swift                       | 4890.604073 | 4868     | 22.60407257  | 0%           |
+| Route Name                  | Model  | Observed | Difference | % Difference |
+|-----------------------------|--------|----------|------------|--------------|
+| RapidRideA                  | 8,836  | 8,566    | 270        | 3%           |
+| RapidRideB                  | 8,700  | 6,063    | 2,637      | 43%          |
+| RapidRideC                  | 8,537  | 7,200    | 1,337      | 19%          |
+| RapidRideD                  | 9,214  | 9,740    | (526)      | -5%          |
+| RapidRideE                  | 19,049 | 12,168   | 6,881      | 57%          |
+| ST Commuter Rail North      | 694    | 1,205    | (511)      | -42%         |
+| ST Commuter Rail South      | 10,730 | 11,663   | (933)      | -8%          |
+| ST Light Rail - Tacoma      | 2,907  | 3,288    | (381)      | -12%         |
+| ST Light Rail -Central Link | 31,490 | 27,088   | 4,402      | 16%          |
+| Swift                       | 4,891  | 4,868    | 23         | 0%           |
