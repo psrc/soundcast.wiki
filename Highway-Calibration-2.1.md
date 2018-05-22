@@ -39,7 +39,7 @@
 | TransLake              | 253,300        | 234,200         | 19,200     | 8%           |
 | Tukwila                | 214,400        | 245,400         | -31,000    | -13%         |
 | Woodinville            | 128,200        | 87,900          | 40,300     | 46%          |
-| **Total **             | 5,904,500      | 5,893,400       | 11,100     | 0.2%         |
+| Total                  | 5,904,500      | 5,893,400       | 11,100     | 0.2%         |
 
 [[images/Freeway Counts Model 2.1.jpg]]
 [[images/HeavyTrucks2014.png]]
