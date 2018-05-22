@@ -1,13 +1,15 @@
+Note SoundCast 2.1 uses LODES employment data which resulted in slightly higher transit boardings.
+
 [[images/Modeled-vs-Observed Boardings.png]]
 ## Model vs Observed Boardings by Operator: Peak
- Operator      | Peak Model | Peak Observed | Difference | % Difference |
+| Operator      | Peak_model | Peak_observed | Difference | % Difference |
 |---------------|------------|---------------|------------|--------------|
-| CT            | 18,647     | 17,611        | 1,036      | 6%           |
-| Kitsap        | 5,468      | 4,002         | 1,466      | 37%          |
-| Metro         | 216,067    | 212,621       | 3,446      | 2%           |
-| Pierce        | 18,782     | 16,204        | 2,578      | 16%          |
-| Sound Transit | 58,248     | 57,915        | 333        | 1%           |
-| Total         | 317,212    | 308,353       | 8,859      | 3%           |
+| CT            | 19,468     | 17,611        | 1,857      | 11%          |
+| Kitsap        | 5,990      | 4,002         | 1,988      | 50%          |
+| Metro         | 226,881    | 212,621       | 14,260     | 7%           |
+| Pierce        | 18,821     | 16,204        | 2,617      | 16%          |
+| Sound Transit | 63,951     | 57,915        | 6,036      | 10%          |
+| Total         | 335,110    | 308,353       | 26,757     | 9%           |
 
 ## Model vs Observed Boardings by Operator: Off-peak
  Operator      | Off-Peak model | Off-Peak observed | Difference | % Difference |
