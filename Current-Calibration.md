@@ -1,6 +1,4 @@
-Current Calibration  
-
-uses SoundCast 2.1 and LODES employment data
+The current calibration uses the SoundCast 2.1 code set and LODES employment.
 
 * [[Highway Calibration 2.1]]
 * [[Transit Calibration 2.1]]
