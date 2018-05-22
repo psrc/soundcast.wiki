@@ -12,14 +12,15 @@ Note [SoundCast 2.1 uses LODES employment data](https://github.com/psrc/soundcas
 | Total         | 335,110    | 308,353       | 26,757     | 9%           |
 
 ## Model vs Observed Boardings by Operator: Off-peak
- Operator      | Off-Peak model | Off-Peak observed | Difference | % Difference |
+
+| Operator      | Off-Peak_model | Off-Peak_observed | Difference | % Difference |
 |---------------|----------------|-------------------|------------|--------------|
-| CT            | 13,671         | 12,180            | 1,491      | 12%          |
-| Kitsap        | 5,427          | 4,529             | 898        | 20%          |
-| Metro         | 191,156        | 177,714           | 13,442     | 8%           |
-| Pierce        | 21,137         | 19,136            | 2,001      | 10%          |
-| Sound Transit | 52,364         | 40,122            | 12,242     | 31%          |
-| Total         | 283,756        | 253,681           | 30,075     | 12%          |
+| CT            | 13,992         | 12,180            | 1,812      | 15%          |
+| Kitsap        | 5,874          | 4,529             | 1,345      | 30%          |
+| Metro         | 201,501        | 177,714           | 23,787     | 13%          |
+| Pierce        | 20,857         | 19,136            | 1,721      | 9%           |
+| Sound Transit | 58,359         | 40,122            | 18,237     | 45%          |
+| Total         | 300,583        | 253,681           | 46,902     | 18%          |
 
 ## Special Routes
 | Route Name                  | Model  | Observed | Difference | % Difference |
