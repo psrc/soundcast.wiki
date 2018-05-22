@@ -9,7 +9,7 @@
 | Other          | 1,378,543  | 1,229,200  | 149,343    | 6%           |
 | Urban Arterial | 277,904    | 293,300    | -15396     | 21%          |
 | Centroid       | 18,477     | 18,200     | 277        | 2%           |
-| Total          | 58,246,754 | 54,881,300 | 3,365,454  | 6%           |
+| **Total **     | 58,246,754 | 54,881,300 | 3,365,454  | 6%           |
 
 ### Screenline Volumes 
 | Primary Screenline     | Modeled Volume | Observed Volume | Difference | % Difference |
@@ -39,7 +39,7 @@
 | TransLake              | 253,300        | 234,200         | 19,200     | 8%           |
 | Tukwila                | 214,400        | 245,400         | -31,000    | -13%         |
 | Woodinville            | 128,200        | 87,900          | 40,300     | 46%          |
-|                        | 5,904,500      | 5,893,400       | 11,100     | 0.2%         |
+| **Total **             | 5,904,500      | 5,893,400       | 11,100     | 0.2%         |
 
 [[images/Freeway Counts Time of Day.jpg]]
 [[images/HeavyTrucks2014.png]]
