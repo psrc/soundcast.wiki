@@ -1,6 +1,6 @@
 Note [SoundCast 2.1 uses LODES employment data](https://github.com/psrc/soundcast/wiki/SoundCast_2.1) which resulted in slightly higher transit boardings.
 
-[[images/Modeled-vs-Observed Boardings.png]]
+[[images/ModelvObserved Boardings 2.1.jpg]]
 ## Model vs Observed Boardings by Operator: Peak
 | Operator      | Peak_model | Peak_observed | Difference | % Difference |
 |---------------|------------|---------------|------------|--------------|
