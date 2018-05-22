@@ -1,13 +1,15 @@
 ### 2014 Model Volumes vs Counts
-| Facility Type  | Model Volume | Observed Count | Difference | % Difference |
-|----------------|--------------|----------------|------------|--------------|
-| Freeway        | 41,176,518   | 38,307,300     | 2,869,218  | 7%           |
-| Expressway     | 2,573,645    | 2,125,800      | 447,845    | 21%          |
-| Rural Arterial | 2,510,986    | 2,283,060      | 227,926    | 10%          |
-| Urban Arterial | 285,607      | 293,300        | (7,693)    | -3%          |
-| Centroid       | 18,481       | 18,200         | 281        | 2%           |
-| Other          | 1,374,475    | 1,229,200      | 145,275    | 12%          |
-| **Total**      | **58,772,386**   | **54,881,300**     | **3,891,086**  | **7%**          |
+
+| Facility Type  | Model      | Observed   | Difference | % Difference |
+|----------------|------------|------------|------------|--------------|
+| Freeway        | 40,616,311 | 38,307,300 | 2,309,011  | -5%          |
+| Urban Arterial | 10,901,964 | 10,624,440 | 277,524    | 3%           |
+| Expressway     | 2,577,325  | 2,125,800  | 451,525    | 8%           |
+| Rural Arterial | 2,476,231  | 2,283,060  | 193,171    | 12%          |
+| Other          | 1,378,543  | 1,229,200  | 149,343    | 6%           |
+| Urban Arterial | 277,904    | 293,300    | -15396     | 21%          |
+| Centroid       | 18,477     | 18,200     | 277        | 2%           |
+| Total          | 58,246,754 | 54,881,300 | 3,365,454  | 6%           |
 
 ### Screenline Volumes 
 | Primary Screenline     | Modeled Volume | Observed Volume | Difference | % Difference |
