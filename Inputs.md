@@ -13,21 +13,21 @@ The following details are split into these 3 categories.
 |ObservedTravelTimes.xlsx||
 |all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
 |all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
-|bike_count_link.csv||
-|enlisted_personnel.csv|
+|bike_count_link.csv|Observed bike data|
+|enlisted_personnel.csv|Zonal count of military personel|
 |loop_counts_2014.csv||
 |[node_index_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2014txt)|Node index file|
-|observed_daily_counts.csv||
-|observed_screenline_volumes.json||
-|observed_travel_times.json||
+|observed_daily_counts.csv|2014 daily count totals|
+|observed_screenline_volumes.json|2014 screenline volumes|
+|observed_travel_times.json|2014 observed travel time times on highways and arterials|
 |[parcel_nodes_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|Nearest all-street nodes for parcels|
-|parking_gz.csv||
-|psrc_node_node_index.dat||
-|psrc_parcel_nodes.dat||
+|parking_gz.csv|Regions ("ensembles") that define different parking cost areas|
+|psrc_node_node_index.dat|Input for accessibility calculations|
+|psrc_parcel_nodes.dat|2014 network node information, used for accessibility calculations|
 |[psrc_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-psrc_worker_ixxifractionsdat)|Zone-based shares of workers who are in-commuting and out-commuting| 
-|screenline_count_ids.txt||
-|screenline_dict.json||
-|taz2010.geojson||
+|screenline_count_ids.txt|2014 Observed counts on screenlines|
+|screenline_dict.json|Lookup between screenline IDs and locations|
+|taz2010.geojson|TAZ mapping file in geojson format|
 |transit_agency_dict.json||
 
 ## Model Inputs
@@ -44,29 +44,27 @@ The following details are split into these 3 categories.
 |[**vdfs**](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Volume-delay functions|
 
 # Scenario Inputs
-Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run.
+Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs"folder"** and **"scenario_name"** in `input_configuration.py`. 
 
 |Name|Description|
 |:----|:-----------|
-|[**bike**](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Directory|Bike model inputs|
+|[**bike**](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Bike model inputs|
 |[**landuse**]|
 |[**networks**](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
 |[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs|
 |[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
-
-|[Fares](https://github.com/psrc/soundcast/wiki/Inputs#fares)|Directory|Transit fare files|
-|[tolls](https://github.com/psrc/soundcast/wiki/Inputs#tolls)|Directory|Toll inputs|
+|[Fares](https://github.com/psrc/soundcast/wiki/Inputs#fares)|Transit fare files|
+|[tolls](https://github.com/psrc/soundcast/wiki/Inputs#tolls)|Toll inputs|
 |**Land Use**|
-
-|[2014](https://github.com/psrc/soundcast/wiki/Inputs#2014)|Directory|Land-use and skim inputs for 2014 scenario|
-|[lu_type.csv](https://github.com/psrc/soundcast/wiki/Inputs#lu_typecsv)|File|Land-use type definitions|
+|[2014](https://github.com/psrc/soundcast/wiki/Inputs#2014)|Land-use and skim inputs for 2014 scenario|
+|[lu_type.csv](https://github.com/psrc/soundcast/wiki/Inputs#lu_typecsv)|Land-use type definitions|
 |**DaySim**|
-|[parcels_urbansim.txt](https://github.com/psrc/soundcast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|File|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
-|[node_to_node_distance_2014.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|File|Node-to-node shortest distances|
-|[p_r_nodes.csv](https://github.com/psrc/soundcast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|File|Park-and-ride locations|
-|[TAZIndex.txt](https://github.com/psrc/soundcast/wiki/Inputs#zone-file-tazindextxt)|File|Zone index file|
-|[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|File|Synthetic population|
-|[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|File|Zone-to-district correspondence|
+|[parcels_urbansim.txt](https://github.com/psrc/soundcast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
+|[node_to_node_distance_2014.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|Node-to-node shortest distances|
+|[p_r_nodes.csv](https://github.com/psrc/soundcast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|Park-and-ride locations|
+|[TAZIndex.txt](https://github.com/psrc/soundcast/wiki/Inputs#zone-file-tazindextxt)|Zone index file|
+|[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Synthetic population|
+|[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|Zone-to-district correspondence|
 
 
 
