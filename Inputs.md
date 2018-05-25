@@ -1,10 +1,10 @@
-The following table lists the directories and files in `inputs` folder under the model directory root. Inputs are separated into the following subsets:
+The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
-* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2014. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). 
+* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2014. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
 * **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios.
 * **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data.
 
-The following details are split into these 3 categories.
+The following details are discuss these 3 categories separately.
 
 ## Base Year Inputs
 
@@ -49,23 +49,10 @@ Note that scenario inputs should be stored in a standard location for Soundcast 
 |Name|Description|
 |:----|:-----------|
 |[**bike**](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Bike model inputs|
-|[**landuse**]|
+|[**landuse**](https://github.com/psrc/soundcast/wiki/Inputs#landuse)|Landuse inputs|
 |[**networks**](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
-|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs|
+|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs (external and special generators)|
 |[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
-|[Fares](https://github.com/psrc/soundcast/wiki/Inputs#fares)|Transit fare files|
-|[tolls](https://github.com/psrc/soundcast/wiki/Inputs#tolls)|Toll inputs|
-|**Land Use**|
-|[2014](https://github.com/psrc/soundcast/wiki/Inputs#2014)|Land-use and skim inputs for 2014 scenario|
-|[lu_type.csv](https://github.com/psrc/soundcast/wiki/Inputs#lu_typecsv)|Land-use type definitions|
-|**DaySim**|
-|[parcels_urbansim.txt](https://github.com/psrc/soundcast/wiki/Inputs#primary-parcel-file-parcels_urbansimtxt)|Primary parcel file; this is an input to accessibility calculations that produces a buffered parcel file for DaySim|
-|[node_to_node_distance_2014.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2014h5)|Node-to-node shortest distances|
-|[p_r_nodes.csv](https://github.com/psrc/soundcast/wiki/Inputs#park-and-ride-nodes-p_r_nodescsv)|Park-and-ride locations|
-|[TAZIndex.txt](https://github.com/psrc/soundcast/wiki/Inputs#zone-file-tazindextxt)|Zone index file|
-|[hh_and_persons.h5](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5)|Synthetic population|
-|[TAZ_District_CrossWalk.csv](https://github.com/psrc/soundcast/wiki/Inputs#zone-to-district-correspondence-taz_district_crosswalkcsv)|Zone-to-district correspondence|
-
 
 
 ## Network
@@ -120,22 +107,19 @@ The following table lists input files providing cost (tolls or fare) to use the 
 ## Land Use
 
 ### 2014
-The following table lists land-use and seed skim inputs for the 2014 scenario; in the beginning of a model run, these inputs are copied to corresponding directories. The directory contains two subdirectories:
-* landuse
-* seed_skims
+The following table lists land-use inputs for a scenario; in the beginning of a model run, these inputs are copied to corresponding directories. 
 
 The `landuse` subdirectory contains files for accessibility calculations:
 
 |File|Description|
 |:----|:----|
-|daily_parking_costs.csv|Daily parking cost in format: ensemble, avg. daily cost
-|hourly_parking_costs.csv|Hourly parking cost in format: ensemble, avg. hourly cost
-|hh_and_persons.h5|Synthetic population in HDF5 format; the file contains `Household` and `Person` data
-|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|parcels_urbansum.txt|Input parcel file with land-use data
+|distribute_jblm_jobs.csv|File used to distribute jobs across TAZs in the Joint Base Lewis McChord area.
+|enrollment.csv|School enrollment data|
+|parking_costs.csv|Daily and hourly parking costs for parking zones (ensembles)
+|hh_and_persons.h5|Synthetic person and household data
+|parcels_urbansum.txt|Primary parcel file with all land-use data
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-
-The `seed_skims` sub-directory contains seed skims for four time periods. These skims are used to speed up run time. The seed skims can be updated by simply copying them from a previous model run and put in this sub-folder. When `run_skims_and_paths_seed_trips` is set to `False` and `run_copy_seed_skims` is set to `True` in [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py), the model copies these skims to the `inputs` folder for DaySim to use. Alternatively, if you do not want to use seed skims, set `run_skims_and_paths_seed_trips` to `True` and the model will build an initial set of skims (travel times, costs and distances) using DaySim seed trips.
+||
 
 |File|Description|
 |:----|:----|
