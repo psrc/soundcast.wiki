@@ -16,7 +16,7 @@ Download the master branch of [this repository](https://github.com/psrc/soundcas
 ## Virtual Environment Setup
 Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separte from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
 
-* Download and install the Anaconda python library set. Here is the download link to specific version that works with SoundCast : [Python 2.7 Anaconda version 2-4.3.1](https://repo.continuum.io/archive/Anaconda3-4.3.1-Windows-x86_64.exe) package. We have found that May-June 2018 versions of Anaconda are not working well, so we've linked you to an anaconda version from 2017.
+* Download and install the Anaconda python library set. [Python 2.7 Anaconda version 2-4.3.1](https://repo.continuum.io/archive/Anaconda3-4.3.1-Windows-x86_64.exe). We have found that May-June 2018 versions of Anaconda are not working well, so we've linked you to an anaconda version from 2017.
 
 Here is a link to the page that contains [all the Anaconda versions](https://repo.continuum.io/archive/) in case you need them. If you choose another installation, make sure you choose a Python 2.7 version.
 
