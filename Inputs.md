@@ -1,3 +1,8 @@
+The latest model inputs are available on PSRC's ftp site.
+*[2014 SoundCast Inputs](https://file.ac/0aKGxLSYIfU/)
+*[2040 SoundCast Inputs](https://file.ac/ufVdqVT_TrM/)
+
+
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
 * **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2014. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
