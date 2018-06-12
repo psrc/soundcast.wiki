@@ -30,6 +30,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * This could take several minutes. If you need to uninstall the soundcast environment at any point, you can use the command: `conda env remove -n soundcast`
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     `activate soundcast`
+* After activating soundcast, type conda install xlrd to install one more library.
     * Every time a new prompt is opened, the virtual environment must be activated as above. This ensures that Python is using the correct set of libraries to run Soundcast. 
 
 ## Emme Setup
@@ -39,5 +40,6 @@ Under the Modeller tab, replace the "Python path" field with the path to your An
 
 Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
-## .NET Framework
+## .NET Frameworky
+
 [The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version if correct.
