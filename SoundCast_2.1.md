@@ -26,7 +26,7 @@ For direct comparison, when the model run completes, there should be an output n
 
 For a more detailed summary, [download this excel SoundCast 2.1 summary](https://github.com/psrc/soundcast/blob/dev/output_templates/SoundCastResults_2.1_for_comparison.xlsx) using the LODES employment dataset.
 
-For comparison to the previous code set and ESD inputs, [download this excel SoundCast 2.0 file](https://github.com/psrc/soundcast/blob/dev/output_templates/SoundCastResults_2.0_for_comparison.xlsx).
+
 
 
 
