@@ -12,11 +12,11 @@ Code changes since the SoundCast 2.0 release for the Regional Transportation Pla
 * Script that allows moving households and jobs for land use changes
 
 ### Inputs
-The openly available inputs are designed to work the code version above and are not compatible with SoundCast 2.0.  They use LODES employment data. The [PSRC Regional Transportation Plan](https://www.psrc.org/our-work/rtp) used confidential QCEW employment data. Comparisons of model runs results using LODES vs. confidential QCEW can be found in this [draft document](files/Employment_Datasets_for_SoundCast_Draft1.docx).
+The openly available inputs use LODES employment data. The [PSRC Regional Transportation Plan](https://www.psrc.org/our-work/rtp) used confidential QCEW employment data. Comparisons of model runs results using LODES vs. confidential QCEW can be found in this [draft document](files/Employment_Datasets_for_SoundCast_Draft1.docx).
 
 The 2014 Base Year inputs are available for [download here](https://file.ac/0aKGxLSYIfU/). The zipped file is approximately 1.8 GB.
 
-The 2040 Constrained Plan-Land Use Vision inputs are available for [download here](https://file.ac/ufVdqVT_TrM/). The zipped file is approximately 1.8 GB.The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
+The 2040 Constrained Plan-Land Use Vision inputs are available for [download here](https://file.ac/YnPkk2MoNQQ/). The zipped file is approximately 1.8 GB.The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
 
 
 ### Outputs for Comparison
