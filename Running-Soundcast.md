@@ -12,4 +12,4 @@ Sit back and relax. Run times are about 15 hours on PSRC servers.
 [Running in the Amazon Cloud](https://github.com/psrc/soundcast/wiki/Running-in-the-Amazon-Cloud)
 
 ----
-### ----> Next Step: [Interpret Results](https://github.com/psrc/soundcast/wiki/Model-Results)
+### Next Step: [Interpret Results](https://github.com/psrc/soundcast/wiki/Model-Results)
