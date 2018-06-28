@@ -43,3 +43,6 @@ Click "Apply" and "Install Modller Package". If installed properly, the button s
 ## .NET Framework
 
 [The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version if correct.
+
+-----
+### ----> Next Install Step: [Setup](https://github.com/psrc/soundcast/wiki/Setup)
