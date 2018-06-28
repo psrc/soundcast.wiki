@@ -78,3 +78,6 @@ These components may be run or skipped individually, as defined by parameters in
 |min_pop_sample_convergence_test|10||
 |shadow_work|[2,1,1,1]||
 |shadow_con|30|% RMSE for shadow pricing convergence|
+
+-----
+### ----> Next Step: [Run](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
