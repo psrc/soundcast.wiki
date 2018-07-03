@@ -25,6 +25,6 @@ To share an emme key from a local model server to the cloud:
 * Select the licenses tab. Select connection – manual- type connect.
 * Type in the ip address of the model server, and connect to it.
 
-**Step 3: Start your run**
+**Step 4: Start your run**
 * At this point, doing a run should be exactly like running on an internal server. See [Running SoundCast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 
