@@ -28,3 +28,11 @@ To share an emme key from a local model server to the cloud:
 **Step 4: Start your run**
 * At this point, doing a run should be exactly like running on an internal server. See [Running SoundCast](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 
+**Troubleshooting EMME Authorization:**
+If you have trouble with the EMME authorization, it may be because the C:\ProgramData\boost_interprocess file is hidden.
+
+Here is a workaround: 
+
+An unknown authorization error occurred. Error code: 60” indicates that there is an access issue on a subfolder boost_interprocess in C:\ProgramData folder (might be hidden). Rename this folder (to for exampleboost_interprocess.issue) and then try adding the authorization files again.
+
+
