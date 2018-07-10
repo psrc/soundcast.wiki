@@ -11,7 +11,7 @@ PSRC runs the models on in-house servers. They configured with Windows Server 20
 
 
 ## Clone Soundcast Repository
-Download [version 2.1 of SoundCast here](https://github.com/psrc/soundcast/tree/v2.1) or as a [ZIP file](https://github.com/psrc/soundcast/releases), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). 
+Clone in Git [version 2.1 of SoundCast here](https://github.com/psrc/soundcast/tree/v2.1) or as a download [ZIP file](https://github.com/psrc/soundcast/releases), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). 
 
 ## Virtual Environment Setup
 Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separte from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
