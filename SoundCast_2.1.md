@@ -16,7 +16,7 @@ The openly available inputs use LODES employment data. The [PSRC Regional Transp
 
 The 2014 Base Year inputs are available for [download here](https://file.ac/yOfAWIolaEQ/). The zipped file is approximately 1.8 GB.
 
-The 2040 Constrained Plan-Land Use Vision inputs are available for [download here](https://file.ac/jTcUrn260kg/). The zipped file is approximately 1.8 GB.The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
+The 2040 Constrained Plan-Land Use Vision inputs are available for [download here](https://file.ac/ncpEHdtBQ68/). The zipped file is approximately 1.8 GB.The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
 
 
 ### Outputs for Comparison
