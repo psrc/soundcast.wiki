@@ -1,6 +1,6 @@
 The latest model inputs are available on PSRC's ftp site.
 * [Download 2014 SoundCast Inputs](https://file.ac/yOfAWIolaEQ/)  (1.8 GB)
-* [Download 2040 SoundCast Inputs](https://file.ac/jTcUrn260kg/) (1.8 GB)
+* [Download 2040 SoundCast Inputs](https://file.ac/ncpEHdtBQ68/) (1.8 GB)
 
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
