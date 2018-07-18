@@ -1,5 +1,5 @@
 The latest model inputs are available on PSRC's ftp site.
-* [Download 2014 SoundCast Inputs](https://file.ac/yOfAWIolaEQ/)  (1.8 GB)
+* [Download 2014 SoundCast Inputs](https://file.ac/hnTWnA-Yg-Y/)  (1.8 GB)
 * [Download 2040 SoundCast Inputs](https://file.ac/ncpEHdtBQ68/) (1.8 GB)
 
 
