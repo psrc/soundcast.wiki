@@ -3,4 +3,4 @@
 * For cloud runs, follow [these instructions](https://github.com/psrc/soundcast/wiki/Cloud-information).
 
 # Download or clone the current code on the machine where you are running.
-*We are currently - as of 7/25/2018- using the [dev branch](https://github.com/psrc/soundcast/tree/dev)
+* We are currently - as of 7/25/2018- using the [dev branch](https://github.com/psrc/soundcast/tree/dev)
