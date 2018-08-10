@@ -49,7 +49,7 @@ The following details are discuss these 3 categories separately.
 |[**vdfs**](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Volume-delay functions|
 
 # Scenario Inputs
-Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs"folder"** and **"scenario_name"** in `input_configuration.py`. 
+Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
 
 |Name|Description|
 |:----|:-----------|
