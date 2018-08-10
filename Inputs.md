@@ -119,11 +119,13 @@ The `landuse` subdirectory contains files for accessibility calculations:
 |File|Description|
 |:----|:----|
 |distribute_jblm_jobs.csv|File used to distribute jobs across TAZs in the Joint Base Lewis McChord area.
-|parking_costs.csv|Daily and hourly parking costs for parking zones (ensembles)
+|parking_costs.csv|Daily and hourly parking costs for parking zones
+|parking_gz.csv|Parking price zone definitions 
 |hh_and_persons.h5|Synthetic person and household data
 |parcels_urbansim.txt|Primary parcel file with all land-use data
 |parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-||
+|tazdata.in|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
+|TAZIndex.txt|Lookup for TAZ ID and ordinal value
 
 |File|Description|
 |:----|:----|
@@ -483,7 +485,6 @@ This directory contains data and settings for the truck model.
 
 |Name|Description|
 |----|-----------|
-|tazdata.in|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
 |hhemp|Household and employment data by zone
 |trucks.in|Zones with industrial use allowed
 |district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
