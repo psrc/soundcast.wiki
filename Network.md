@@ -143,3 +143,7 @@ Soundcast has a separate [bike assignment model](https://github.com/psrc/soundca
 1. Elevation gain (up slope) on the roadway
 
 The weights (perception factor) for the above attributes are provided by a user in [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py). Based on the weights for the three attributes, a total weight for biking on a link is calculated. This total weight is then used to assign bike trips on the network. After the assignment , bike skims are also generated based on the total weight.
+
+----
+
+Previous: [Daysim](https://github.com/psrc/soundcast/wiki/DaySim) | Next: [Submodels](https://github.com/psrc/soundcast/wiki/Submodels)
