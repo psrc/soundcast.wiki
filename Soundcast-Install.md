@@ -28,7 +28,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * Run the following command to build a virtual environment for Soundcast:
     `conda create --name soundcast --file inputs\soundcast-spec.txt`
     * Note that for the dev branch, the environment is installed with:
-    `conda env create -f inputs\model-spec.yml'
+    `conda env create -f inputs\model-spec.yml`
 * This could take several minutes. If you need to uninstall the soundcast environment at any point, you can use the command: `conda env remove -n soundcast`
 * This newly-created virtual environment must be used to run Soundcast. To activate it run:
     `activate soundcast`
