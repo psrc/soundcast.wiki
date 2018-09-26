@@ -30,7 +30,7 @@ The `emissions_summary` file reports total (**tons**) of emissions, for starts, 
 * PM10 Total
 * PM25 Total
 
-The `link_running_emissions` file reports link-level outputs, by time-of-day for the entire model network. More disaggregate calculations (such as emissions totals on corridors or for sub-regions) can be generated from this intermediate output. 
+The `link_running_emissions` file reports link-level outputs, by time-of-day for the entire model network. More disaggregate calculations (such as emissions totals on corridors or for sub-regions) can be generated from this intermediate output. Note that this file includes columns of rates for each pollutant (by pollutant ID) in **grams per mile**, and totals (VMT*grams_per_mile) for each pollutant, in grams (e.g., "87_total" for a given row is total grams of VOCs emitted along a link at one time of day, in grams.) 
 
 ## Scripts and Inputs
 The script `scripts\summarize\standard\emissions.py` is automatically run immediately after `network_summary.py`. The network summary script generates some of the necessary inputs (such as a file of link-level outputs with final assigned traffic volumes). 
