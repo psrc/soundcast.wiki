@@ -18,6 +18,7 @@ The 2014 Base Year inputs are available for [download here](https://file.ac/hnTW
 
 The 2040 Constrained Plan-Land Use Vision inputs are available for [download here](https://file.ac/ncpEHdtBQ68/). The zipped file is approximately 1.8 GB.The 2040 constrained plan represents the regional vision for land use and transportation under fiscal constraint.
 
+Note that zipped source code and inputs may cause run-time issues. Before unzipped these files, right-click the zipped folders and select "unblock" in the General pane. This will ensure that all files are accessible as required, especially for compiled Daysim programs. 
 
 ### Outputs for Comparison
 You may want to compare your model results to results performed by PSRC. 
