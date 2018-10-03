@@ -1,6 +1,8 @@
 ## Input Files
 You can download the [2014 LODES based inputs here](https://file.ac/hnTWnA-Yg-Y/).  This zip file (1.7 GB) in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 120 GB of free disk space. Check that the folder has full security control on your computer after unzipping, and update it to full control if not.
 
+Inputs for 2040 that represent the adopted Regional Transportation Plan are also [available here](https://file.ac/ncpEHdtBQ68/). 
+
 ## Input Configuration
 The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
 
