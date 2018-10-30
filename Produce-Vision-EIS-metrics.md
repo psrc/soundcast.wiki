@@ -9,7 +9,7 @@ os.chdir(r"os.chdir(r"H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_
 
 4. Repeat this process for each model run you would like to summarize.
 
-5. Now append all the outputs row-wise into a csv single file, by copying each output into the file.  Add a column "Model Run", and fill it in with the name of each run.
+5. Now append all the outputs row-wise into a csv single file, by copying each output into the file.  Add a column "Model Run", and fill it in with the name of each run. Name the empty first column "ID".
 
 6. Open Tableau-Public on your machine. Download the workbook here: [EIS Tableau workbook](https://public.tableau.com/profile/suzanne.childress#!/vizhome/EISLongListVersion/Story1).
 
