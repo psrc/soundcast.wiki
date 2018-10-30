@@ -11,7 +11,7 @@ os.chdir(r"os.chdir(r"H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_
 
 5. Now append all the outputs row-wise into a csv single file, by copying each output into the file.  Add a column "Model Run", and fill it in with the name of each run.
 
-6.Open Tableau-Public on your machine. Download the workbook here: [EIS Tableau workbook](https://public.tableau.com/profile/suzanne.childress#!/vizhome/EISLongListVersion/Story1).
+6. Open Tableau-Public on your machine. Download the workbook here: [EIS Tableau workbook](https://public.tableau.com/profile/suzanne.childress#!/vizhome/EISLongListVersion/Story1).
 
 7. On the Data Source page in Tableau, edit the connection the file called "Vision2050_long_list_Version2". Update it to look at your file.
 
