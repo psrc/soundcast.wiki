@@ -3,7 +3,7 @@ There are special summaries for the Vision 2050 EIS process. Here are the steps 
 At the top of the file point to your model run by hard-coding the path to the run like this:
 os.chdir(r"os.chdir(r"H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_3_2018_08_17_13_06\2050\scripts\summarize\notebooks")scripts\summarize\notebooks")
 
-2. The summary scripts will create outputs in the directory outputs of your model run. (For example, "H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_3_2018_08_17_13_06\2050\outputs\Vision2050_longlist.csv")
+2. The summary scripts will create outputs in the directory outputs of your model run. For example, "H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_3_2018_08_17_13_06\2050\outputs\Vision2050_longlist.csv"
 
 3. The file will have the columns blank id (no label), Value, Data Item, Geography, Grouping and Order)
 
