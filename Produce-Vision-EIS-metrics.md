@@ -17,7 +17,7 @@ os.chdir(r"os.chdir(r"H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_
 
 8. Click on Story 1 in your Tableau workbook.  It should have formatted tables now.
 
-9. Save your file to Tableau public.  Now you can download the tables individually on-line to paste into the EIS excel template, by clicking in a cell on a table and then download crosstab.
+9. Save your file to Tableau public.  Now you can download the tables individually online to paste into the EIS excel template, by clicking in a cell on a table and then download crosstab.
 
 
 
