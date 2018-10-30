@@ -1,5 +1,5 @@
 There are special summaries for the Vision 2050 EIS process. Here are the steps to produce them:
-1. On every model run you are summarizing, run this script : [EIS Summary script](https://github.com/psrc/soundcast/blob/dev/scripts/summarize/notebooks/Vision_2050_EIS_long_list.py)
+1. On every model run you are summarizing, run this script : [EIS Summary script](https://github.com/psrc/soundcast/blob/dev/scripts/summarize/notebooks/Vision_2050_EIS_long_list.py).
 At the top of the file point to your model run by hard-coding the path to the run like this:
 os.chdir(r"os.chdir(r"H:\vision2050\soundcast\integrated\draft_runs\stc\stc_run_3_2018_08_17_13_06\2050\scripts\summarize\notebooks")scripts\summarize\notebooks")
 
