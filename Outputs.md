@@ -36,12 +36,13 @@ The following is a list of files produced by the model in the `outputs` folder u
 |**Logs**|Folder|Detailed log files. The "skims_log.txt" file is useful in debugging assignment convergence and run time.|
 |**Network**|Folder|Various network-level outputs|
 |daily_network_results.csv|Link-level attributes summed for all time periods|
-|network_results.csv|File|Link-level attributes by time of day period|
+|[network_results.csv](https://github.com/psrc/soundcast/wiki/Outputs#Network-Outputs)|File|Link-level attributes by time of day period|
 |network_shape.csv|File|Link i and j coordinates for mapping results|
 |network_summary.xlsx|File|Summary of high level network results and screenlines|
 |network_summary_detailed.xlsx|File|Summary spreadsheet containing various assignment-related results. This is the primary network results file to be used.|
 |**Supplemental**|Folder|Supplemental trip table results|
 
+## Network Outputs
 
 
 ## DaySim
