@@ -23,13 +23,6 @@ The following is a list of files produced by the model in the `outputs` folder u
 |[archive_shadow_prices.txt](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|File|Shadow prices|
 |[buffered_parcels.dat](https://github.com/psrc/soundcast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
 |run_*.log|File|Daysim log file
-|WorkFAZReport.xslx|File|Summary of work locations by FAZ|
-|TimeChoiceReport.xlsx|File|DaySim time-of-day model summary|
-|LongTermReport.xlsx|File|Long-term choice models summary|
-|DaySimDestChoiceReport.xlsx|File|Destination choice model summary|
-|ModeChoiceReport.xlsx|File|Mode choice model summary|
-|DayPatternReport.xlsx|File|Day pattern model summary|
-|DaysimReport.xlsx|File|DaySim demand summary|
 |**Landuse**|Folder||
 |buffered_parcels.txt|File|Parcel files with network-buffered attributes (i.e., summaries of nearby attributes within given network distances from the parcel centroid)|
 |psrc_worker_ixxifractions.dat|File|Computer share of zonal workers living outside or inside the region|
@@ -43,7 +36,27 @@ The following is a list of files produced by the model in the `outputs` folder u
 |**Supplemental**|Folder|Supplemental trip table results|
 
 ## Network Outputs
-
+This CSV output includes data for each each IJ link and time period. The data columns are defined as follows:
+* i
+* j
+* tveh (total passenger car volumes, SOV, HOV2, and HOV3 across all classes)
+* metrk (medium truck volumes)
+* hvtrk (heavy truck volumes)
+* speed_limit
+* facility_type 
+    * 1: Other
+    * 2: Freeway
+    * 3: Expressway
+    * 4: Urban Arterial 
+    * 5: Centroid
+    * 6: Rural Arterial
+* capacity
+* lanes
+* ij_length
+* time (travel time in minutes)
+* bvol (bike volume)
+* tod (time of day period)
+* ij (concatenation of i and j link ID)
 
 ## DaySim
 
