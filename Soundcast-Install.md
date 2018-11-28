@@ -50,9 +50,18 @@ Additionally, it's recommended to change the following paths for Toolboxes in th
     - %<$ProjectPath>%\standard.mtbx
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
+To check that Emme is working properly for Soundcast, open an Anaconda prompt and try the following commands:
+
+     > activate soundcast
+     > python
+     >>> import inro
+     >>> import inro.emme.desktop.app
+
+These commands import Inro's Python libraries into the Soundcast enviornment; if all is well, there should be no error messages. 
+
 ## .NET Framework
 
-[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version if correct.
+[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version is correct.
 
 -----
 ### ----> Next Install Step: [Setup](https://github.com/psrc/soundcast/wiki/Setup)
