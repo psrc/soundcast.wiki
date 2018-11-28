@@ -37,7 +37,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
     `activate soundcast`
 * After activating soundcast, type conda install xlrd to install one more library.
-    **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
+* **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
 
 ## Emme Setup
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
