@@ -9,7 +9,7 @@ The following steps must be performed before Soundcast can be run. This procedur
 
 PSRC runs models on in-house and cloud servers. Local servers are configured with Windows Server 2012, 32 GB RAM, and have two sockets, each with 12 cores, for a total of 24 logical processors. The two processors are Intel Xeon E5-2643 V3 @3.40 GHZ. 
 
-Cloud servers are provided by AWS, which allow scalable machine power. An ideal AWS machine is "r4.8xlarge," which provides 32 virtual CPUs and allows up to 244 GB of memory, at a cost of $3.60/hour (as of fall 2018). Lower-powered machines (such as c5.4xlarge [16 CPUs, 32 GB of memory, at $1.42/hour] have also been used, with a somewhat slower run time
+Cloud servers are provided by AWS, which allow scalable machine power. An ideal AWS machine is "r4.8xlarge," which provides 32 virtual CPUs and allows up to 244 GB of memory, at a cost of $3.60/hour (as of fall 2018). Lower-powered machines (such as c5.4xlarge [16 CPUs, 32 GB of memory, at $1.42/hour] have also been used, with a somewhat slower run time.
 
 
 ## Clone Soundcast Repository
