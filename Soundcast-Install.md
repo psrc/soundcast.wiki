@@ -13,10 +13,12 @@ Cloud servers are provided by AWS, which allow scalable machine power. An ideal 
 
 
 ## Clone Soundcast Repository
-Clone in Git [version 2.1 of SoundCast here](https://github.com/psrc/soundcast/tree/v2.1) or as a download [ZIP file](https://github.com/psrc/soundcast/releases), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). 
+Clone in Git [version 2.1 of SoundCast here](https://github.com/psrc/soundcast/tree/v2.1) or as a download [ZIP file](https://github.com/psrc/soundcast/releases/tag/v2.1), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). For those unfamiliar with Git, we recommend downloading the code as a ZIP file for simplicity. 
+
+**NOTE:** before unzipping any inputs or code, **be sure the folder is "unblocked"** by right-clicking the downloaded, zipped folder to access "Properties" -> "General"; check the boxed labeled "Unblock" in the Security section at the bottom of the window. 
 
 ## Virtual Environment Setup
-Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separte from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
+Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separate from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
 
 * Download and install the Anaconda python library set. Here is a download [link to install Python 2.7 Anaconda version 2-4.3.1](https://repo.continuum.io/archive/Anaconda2-4.3.1-Windows-x86_64.exe) for SoundCast. We have found that May-June 2018 versions of Anaconda are not working well, so we've linked you to an anaconda version from 2017. _Here is a link to the page that contains [all the Anaconda versions](https://repo.continuum.io/archive/) in case you need them. If you choose another installation, make sure you choose a Python 2.7 version._
 
