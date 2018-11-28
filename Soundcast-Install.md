@@ -25,7 +25,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 
     * When prompted: 
          * Install for "Just Me" to avoid admin issues 
-         * The default install path is long. You may prefer to change it a simpler path like C:/Anaconda
+         * The default install path is long. You may prefer to change it to a simpler path like `C:/Anaconda`
          * Add Anaconda to the PATH and register Anaconda as default Python 2.7
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). 
