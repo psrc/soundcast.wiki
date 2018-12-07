@@ -14,11 +14,6 @@ If you extracted the input file above to your C: drive (for example), the name o
     model_year = '2014'
     main_inputs_folder =  'C:\2014'
 
-When running with the downloaded zip file (as linked above), confidential ESD employment data is unavailable, so trip generation for supplemental trips must be skipped. A previously-generated production-attraction matrix (non-confidential), is provided in the dataset as linked above. To ensure this matrix is used rather than attempting trip generation, confirm the following variable setting:
-
-    run_supplemental_generation = False
-
-
 ### Model Component Control
 The default setting for Soundcast is to run all model components, including 
 - freeflow assignment and skimming
