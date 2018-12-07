@@ -18,10 +18,6 @@ The 2014 Base Year inputs and 2040 Constrained Plan-Land Use Vision inputs are a
 
 Note that zipped source code and inputs may cause run-time issues. Before unzipping these files, right-click the zipped folders and select "unblock" in the General pane. This will ensure that all files are accessible as required, especially for compiled Daysim programs. 
 
-### Outputs for Comparison
-You may want to compare your model results to results performed by PSRC. 
-
-For direct comparison, when the model run completes, there should be an output named topsheet.html.  This has the overarching model metrics like VMT, VHT and mode shares.  For comparison to 2014, [view this 2014 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet_2014_SoundCast2.1.html). For comparison to 2040, [view this 2040 topsheet](http://htmlpreview.github.io/?https://github.com/psrc/soundcast/blob/dev/output_templates/topsheet%20-%202040_SoundCast2.1.html) comes from a 2040 run with SoundCast 2.1 code and LODES employment data.
 
 
 
