@@ -34,7 +34,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
     - [[Older Calibration]]
 
 - Release Notes
-    - [Notes on Latest Code and Inputs](https://github.com/psrc/soundcast/wiki/Latest-Release)
+    - [Notes on Latest Code and Inputs](https://github.com/psrc/soundcast/releases/tag/v2.1.1)
 
 
 
