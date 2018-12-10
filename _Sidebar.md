@@ -2,7 +2,7 @@
 The wiki describes the basic theory and process to use Soundcast for travel modeling applications. 
 
 ## Sections
-- [Model Design](https://github.com/psrc/soundcast/home#model-design)
+- [Model Design](https://github.com/psrc/soundcast/wiki#model-design)
     - [Overview](https://github.com/psrc/soundcast/wiki/Overview)
     - [Daysim Person Trip Demand](https://github.com/psrc/soundcast/wiki/DaySim)
     - [Network Assignment](https://github.com/psrc/soundcast/wiki/Network)
