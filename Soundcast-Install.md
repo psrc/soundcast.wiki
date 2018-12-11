@@ -29,20 +29,20 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
          * Add Anaconda to the PATH and register Anaconda as default Python 2.7
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast-2.1`)
-* Run the following command to build a virtual environment for Soundcast:
-    `conda create --name soundcast --file inputs\soundcast-spec.txt`
+* Run the following command to build a virtual environment called "model" for running Soundcast:
+    `conda create --name model --file inputs\soundcast-spec.txt`
     * Note that for the dev branch, the environment is installed with:
     `conda env create -f inputs\model-spec.yml`
-* This could take several minutes. If you need to uninstall the soundcast environment at any point, you can use the command: `conda env remove -n soundcast`
+* This could take several minutes. If you need to uninstall the "model" environment at any point, you can use the command: `conda env remove -n model`
 * This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
-    `activate soundcast`
-* After activating soundcast, type conda install xlrd to install one more library.
+    **`activate model`**
+* After activating the "model" environment, type **conda install xlrd** to install one more library.
 * **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
 
 ## Emme Setup
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
-Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the env\soundcast directory of the Anaconda install. For instance, if Anaconda is installed at C:\Anaconda, the virtual environment path is C:\Anaconda\env\soundcast. 
+Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the `env\model` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model`. 
 
 Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
@@ -50,14 +50,14 @@ Additionally, it's recommended to change the following paths for Toolboxes in th
     - %<$ProjectPath>%\standard.mtbx
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
-To check that Emme is working properly for Soundcast, open an Anaconda prompt and try the following commands:
+To check that Emme is working properly for the "model" enviornment, open an Anaconda prompt and try the following commands:
 
-     > activate soundcast
+     > activate model
      > python
      >>> import inro
      >>> import inro.emme.desktop.app
 
-These commands import Inro's Python libraries into the Soundcast enviornment; if all is well, there should be no error messages. 
+These commands import Inro's Python libraries into the "model" enviornment; if all is well, there should be no error messages. 
 
 ## .NET Framework
 
