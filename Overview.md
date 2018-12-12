@@ -13,5 +13,27 @@ school location and auto ownership) are simulated for all members of the populat
 
 The trips predicted by DaySim are aggregated into EMME trip matrices and combined with predicted trips for special generators, external trips and commercial traffic into time- and mode-specific trip matrices. The EMME network traffic assignment models load the trips onto the network. Traffic assignment is iteratively equilibrated with the Long Term Choice Simulator, DaySim and the other demand models. The parcel level land use inputs come from UrbanSim.
 
+## Basic Model Flow
+A simplified description of model processes is shown below. Initial setup scripts are run only once, while iterative steps are repeated until a global convergence is met.
+
+### Initial Setup
+- Create empty banks by time of day
+- Create Emme project folders
+- Copy scenario inputs to local directory (inputs -> scenario)
+- Accessibility calculations
+- Import networks for all time periods
+
+### Iterative Model Steps
+- Assignment and skim creation (using free flow demand first)
+- Daysim demand models
+- Truck model
+- Supplemental trips (externals, airport)
+- Check for global convergence
+
+###
+- Final Model Steps
+- Generate summaries
+
+
 ----
 Next: [DaySim Person Trip Demand Models](https://github.com/psrc/soundcast/wiki/DaySim)
