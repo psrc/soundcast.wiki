@@ -30,8 +30,7 @@ A simplified description of model processes is shown below. Initial setup script
 - Supplemental trips (externals, airport)
 - Check for global convergence
 
-###
-- Final Model Steps
+### Final Model Steps
 - Generate summaries
 
 
