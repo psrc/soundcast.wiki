@@ -45,6 +45,7 @@ Under the Modeller tab, replace the "Python path" field with the path to your An
 Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
 Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
+
     - %<$ProjectPath>%\standard.mtbx
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
