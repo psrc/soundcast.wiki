@@ -1,6 +1,6 @@
 **Step 1. Turn on and set up server.**
 * To turn on the server, you need to go to the [Amazon EC2 dashboard](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances:sort=instanceId) The current best-found instance is
-r4.8xlarge - which has 32 virtual CPUs, 244 GB of memory, and an hourly price of $3.60 per hour. A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5).
+z1d.6xlarge. A 2014 model run takes about 14 hours on this instance (similar to Modelsrv5). 
 
 * Log on to the server using the usual modeller login and password.
 
