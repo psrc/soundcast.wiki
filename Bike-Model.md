@@ -1,6 +1,6 @@
-Bike trips are adjusted in Soundcast by modifying the network with bike perception factors that affect assignment. The bike model includes two distinct portions 
-    - network modification process 
-    - assignment and skimming.
+Bike trips are adjusted in Soundcast by modifying the network with bike perception factors that affect assignment. The bike model includes two distinct portions:
+- network modification process, and
+- assignment and skimming.
 
 ## Network Modification
 Elevation change, bicycle provisions, and adjacent traffic volume and used to estimate a perceived travel cost along each network link. Work by Broach et al. (2012) in Portland provides the basis for a model that relates these three factors to perceived distance impacts. We use a simple elasticity calculation from this work to build a network attribute that represents considerations other than simple distance to assign trips. These attributes provide a more realistic representation of network conditions and provide a chance to test the impact of bike facility projects. 
