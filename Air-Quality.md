@@ -22,18 +22,18 @@ After a run is complete, total emissions summaries and intermediate calculation 
     - regional_intrazonal_emissions_summary.csv
     - regional_start_emissions.csv
 
+The highest level results are emissions_by_veh_type_summary.csv and regional_emissions_summary.csv, which report total daily (**tons**) of emissions from starts, intrazonal, and interzonal travel, for the following set of pollutants. (Note that only a subset of pollutants [those which are GHG related] are tabulated for results by vehicle type, as indicated by an asterisk.) 
 
-The `emissions_summary` file reports total (**tons**) of emissions, for starts, intrazonals, and interzonals (as well as a "daily_total" for all processes) for the following pollutants:
-* Total Gaseous HCs
+* Total Gaseous HCs*
 * CO
 * NOx
-* Methane
-* N20
+* Methane*
+* N20*
 * Non-methane HCs
 * VOCs
-* Atmospheric CO2
-* Total Energy
-* CO2 Equivalent
+* Atmospheric CO2*
+* Total Energy*
+* CO2 Equivalent*
 * PM10 Exhaust
 * PM10 Brakewear
 * PM10 Tirewear
@@ -46,8 +46,6 @@ The `emissions_summary` file reports total (**tons**) of emissions, for starts, 
 * H20 Aerosol
 * PM10 Total
 * PM25 Total
-
-The `link_running_emissions` file reports link-level outputs, by time-of-day for the entire model network. More disaggregate calculations (such as emissions totals on corridors or for sub-regions) can be generated from this intermediate output. Note that this file includes columns of rates for each pollutant (by pollutant ID) in **grams per mile**, and totals (VMT*grams_per_mile) for each pollutant, in grams (e.g., "87_total" for a given row is total grams of VOCs emitted along a link at one time of day, in grams.) 
 
 ## Scripts and Inputs
 The script `scripts\summarize\standard\emissions.py` is automatically run immediately after `network_summary.py`. The network summary script generates some of the necessary inputs (such as a file of link-level outputs with final assigned traffic volumes). 
