@@ -1,7 +1,15 @@
-Regional emissions are tallied automatically for each Soundcast run, using rates from [EPA's MOVES model](https://www.epa.gov/moves). Totals are available for multiple pollutant species across a modeled day, and include running emissions (from intra- and inter-zonal trips) as well as an estimate of emissions from starting engine processes, which emit pollutants at different rates than running engines. The calculation process is consistent with past methods to estimate regional emissions for the [Regional Transportation Plan update in 2018](https://www.psrc.org/our-work/rtp).
+Each model run will automatically report emissions estimates, using rates from [EPA's MOVES model](https://www.epa.gov/moves). Totals are available for multiple pollutant species across a modeled day, and include running emissions (from intra- and inter-zonal trips) as well as an estimate of emissions from starting engine processes, which emit pollutants at different rates than running engines. The calculation process is consistent with past methods to estimate regional emissions for the [Regional Transportation Plan [RTP] update in 2018](https://www.psrc.org/our-work/rtp) and GHG impacts of the 4-Part Strategy.
+
+## Output
+Two sets of emissions are calculated, which have been used for different applications:
+- Regional Emissions
+- Emissions by Vehicle Type
+
+**Regional Emissions** are consistent with the Regional Transportation Plan analyses (e.g., [FEIS addendum to the RTP](https://www.psrc.org/sites/default/files/rtp2018-final_sepaaddendum20180405.pdf)). These estimates do not separate emission rates by vehicle type. 
+
+**Emissions by Vehicle Type** use distinct rates by light, medium, and heavy vehicles to compute totals that result in slightly different results than those calculated with aggregate rates across all vehicle types. The distinction was initially made to test policies specific to vehicle type for GHG analyses (e.g., 5% emissions reduction in medium and heavy trucks), which was not possible with regional rates. 
 
 ## Output Files
-
 After a run is complete, emissions results should be available in `outputs\emissions`. This directory will contain two files:
 - `emissions_summary.csv`
 - `link_running_emissions.csv`
