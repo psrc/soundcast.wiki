@@ -19,7 +19,8 @@ After a run is complete, total emissions summaries and intermediate calculation 
 - regional
     - regional_emissions_summary.csv
     - regional_emissions_summary_detailed.csv
-    - regional_intrazonal_emissions_summary.csv
+    - regional_interzonal_emissions.csv
+    - regional_intrazonal_emissions.csv
     - regional_start_emissions.csv
 
 The highest level results are emissions_by_veh_type_summary.csv and regional_emissions_summary.csv, which report total daily (**tons**) of emissions from starts, intrazonal, and interzonal travel, for the following set of pollutants. (Note that only a subset of pollutants [those which are GHG related] are tabulated for results by vehicle type, as indicated by an asterisk.) 
