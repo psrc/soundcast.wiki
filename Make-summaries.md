@@ -5,3 +5,4 @@ Some Soundcast outputs require additional steps. See below for help in producing
 - [Produce Benefit-Cost Summaries](https://github.com/psrc/soundcast/wiki/How-to-Produce-Benefit-Cost-Summaries)
 - [Make an Accessibility Map](https://github.com/psrc/soundcast/wiki/Make-an-accessibility-map)
 - [[Produce Vision EIS metrics]]
+- [Air Quality / Emissions Analysis](https://github.com/psrc/soundcast/wiki/Air-Quality)
