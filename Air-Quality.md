@@ -1,6 +1,6 @@
 Each model run will automatically report emissions estimates, using rates from [EPA's MOVES model](https://www.epa.gov/moves). Totals are available for multiple pollutant species across a modeled day, and include running emissions (from intra- and inter-zonal trips) as well as an estimate of emissions from starting engine processes, which emit pollutants at different rates than running engines. The calculation process is consistent with past methods to estimate regional emissions for the [Regional Transportation Plan [RTP] update in 2018](https://www.psrc.org/our-work/rtp) and GHG impacts of the 4-Part Strategy.
 
-## Output
+## Emission Summaries
 Two sets of emissions are calculated, which have been used for different applications:
 - Regional Emissions
 - Emissions by Vehicle Type
@@ -10,9 +10,18 @@ Two sets of emissions are calculated, which have been used for different applica
 **Emissions by Vehicle Type** use distinct rates by light, medium, and heavy vehicles to compute totals that result in slightly different results than those calculated with aggregate rates across all vehicle types. The distinction was initially made to test policies specific to vehicle type for GHG analyses (e.g., 5% emissions reduction in medium and heavy trucks), which was not possible with regional rates. 
 
 ## Output Files
-After a run is complete, emissions results should be available in `outputs\emissions`. This directory will contain two files:
-- `emissions_summary.csv`
-- `link_running_emissions.csv`
+After a run is complete, total emissions summaries and intermediate calculation files are available in `outputs\emissions`. This directory contains directories that hold emissions summaries from regional and vehicle-specific rates. Two files are also available that report inter- and intra-zonal vehicle miles traveled (VMT) by rate category. Rates are applied to these VMT totals, which are grouped by unique speed bins (0-15 mph, 15-30, mph, etc.), road types (arterial, local), hour, county, and vehicle type, except for regional rates that do not differentiate by vehicle type. These intermediate VMT files are useful for tracking summaries and validating that VMT totals are calculated as expected. These files are used by both types of emissions calculated. Further results are specific to each calculation method and stored in separate folders as follows:
+- by_vehicle_type
+    - emissions_by_veh_type_summary.csv
+    - interzonal_emissions_by_veh_type.csv
+    - intrazonal_emissions_by_veh_type.csv
+    - start_emissions_by_veh_type.csv
+- regional
+    - regional_emissions_summary.csv
+    - regional_emissions_summary_detailed.csv
+    - regional_intrazonal_emissions_summary.csv
+    - regional_start_emissions.csv
+
 
 The `emissions_summary` file reports total (**tons**) of emissions, for starts, intrazonals, and interzonals (as well as a "daily_total" for all processes) for the following pollutants:
 * Total Gaseous HCs
