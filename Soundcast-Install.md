@@ -29,7 +29,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
          * Add Anaconda to the PATH and register Anaconda as default Python 2.7
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast-2.1`)
-* **NOTE 9.27.19**: the virtual environment install file included in Soundcast 2.1.1 (inputs\model-spec.yml) is out of date and may not install properly. [Please update the file from this link] (https://github.com/psrc/soundcast/blob/dev/inputs/model-spec.yml) before running the following step. The text can be copied or the entire YML file can be downloaded to replace the version from 2.1.1. 
+* **NOTE 9.27.19**: the virtual environment install file included in Soundcast 2.1.1 (inputs\model-spec.yml) is out of date and may not install properly. [Please update the file from this link](https://github.com/psrc/soundcast/blob/dev/inputs/model-spec.yml) before running the following step. The text can be copied or the entire YML file can be downloaded to replace the version from 2.1.1. 
 * Run the following command to build a virtual environment called "model" for running Soundcast:
     `conda env create -f inputs\model-spec.yml`
 * This could take several minutes. If you need to uninstall the "model" environment at any point, you can use the command: `conda env remove -n model`
