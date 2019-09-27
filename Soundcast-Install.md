@@ -29,6 +29,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
          * Add Anaconda to the PATH and register Anaconda as default Python 2.7
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast-2.1`)
+* **NOTE 9.27.19**: the virtual environment install file included in Soundcast 2.1.1 (inputs\model-spec.yml) is out of date and may not install properly. [Please update the file from this link] (https://github.com/psrc/soundcast/blob/dev/inputs/model-spec.yml) before running the following step. The text can be copied or the entire YML file can be downloaded to replace the version from 2.1.1. 
 * Run the following command to build a virtual environment called "model" for running Soundcast:
     `conda env create -f inputs\model-spec.yml`
 * This could take several minutes. If you need to uninstall the "model" environment at any point, you can use the command: `conda env remove -n model`
@@ -42,14 +43,14 @@ After installing Anaconda, change Emme's settings to use the Anaconda installati
 
 Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the `env\model` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model`. 
 
-Click "Apply" and "Install Modller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
+Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
 Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
 
     - %<$ProjectPath>%\standard.mtbx
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
-To check that Emme is working properly for the "model" enviornment, open an Anaconda prompt and try the following commands:
+To check that Emme is working properly for the "model" environment, open an Anaconda prompt and try the following commands:
 
      > activate model
      > python
