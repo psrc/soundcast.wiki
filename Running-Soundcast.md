@@ -1,7 +1,7 @@
 ## Running Soundcast
-To start a Soundcast run, [clone this repository](https://github.com/psrc/soundcast/wiki/Soundcast-Install#clone-soundcast-repository) or download as a ZIP file, [download inputs](https://github.com/psrc/soundcast/wiki/Setup#input-files), and set [configuration parameters](https://github.com/psrc/soundcast/wiki/Setup), then open a command prompt. Use the command prompt to navigate to the Soundcast directory (e.g., 'cd D:/user/models/soundcast').
+To start a Soundcast run, [clone this repository](https://github.com/psrc/soundcast/wiki/Soundcast-Install#clone-soundcast-repository) or download as a ZIP file, [download inputs](https://github.com/psrc/soundcast/wiki/Setup#input-files), and set [configuration parameters](https://github.com/psrc/soundcast/wiki/Setup), then open the Emme Shell. Use the shell to navigate to the Soundcast directory (e.g., 'cd D:/user/models/soundcast'). Note that the Emme Shell is more dependable than the standard Windows command prompt or the Anaconda prompt, so we recommend using it to run Soundcast.
 
-Start the virtual environment:
+From the Emme Shell, start the virtual environment:
 `activate model`
 
 Next to the cursor, you should see "(model)" indicating your virtual environment is active. To start a new run:
