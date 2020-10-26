@@ -30,7 +30,7 @@ To share an emme key from a local model server to the cloud:
 
 # Troubleshooting 
 
-## EMME Authorization:**
+## EMME Authorization:
 If you have trouble with the EMME authorization, it may be because the C:\ProgramData\boost_interprocess file is hidden.
 
 Here is a workaround: 
