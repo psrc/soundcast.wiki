@@ -14,19 +14,20 @@ Load the pandas library and apply the handle "pd"; any time pd appears in the co
 For this example we will load a set of standard outputs for households and persons. We will **create a simple calculation of total workers per TAZ**. This will involve loading 2 datasets, merging them together, filtering, and aggregating. Though this specific measure is rudimentary, the methods demonstrated here are the basic building blocks for most analyses that need to be performed on this data.
 
 Note that the file path specified should be a full path (e.g., 'C://user/soundcast/outputs/daysim/_households.tsv') to the file location or the IDE/script should be running from the Soundcast root directory (e.g., 'C://user/soundcast').  
-
-`df_hh = pd.read_csv('outputs/daysim/_household.tsv', delim_whitespace=True)`
-`df_person = pd.read_csv('outputs/daysim/_person.tsv', delim_whitespace=True)`
+```
+df_hh = pd.read_csv('outputs/daysim/_household.tsv', delim_whitespace=True)
+df_person = pd.read_csv('outputs/daysim/_person.tsv', delim_whitespace=True)
+```
 
 Merge household data to person datasets (called dataframes [df] in Pandas vocabulary) to have the household TAZ information at the person level. This method merges all the fields from df_hh based on the common field 'hhno' using a left join (so each person has household information). The result is reassigned as the variable df_person, so df_person will have all the household attributes. 
 
 `df_person = df_person.merge(df_hh, on='hhno', how='left')`
 
 Note that if working from an interactive IDE or a Jupyter Notebook, you can check the results with:
-
-`df_person .head()`    # to see the top 10 rows of the dataframe
-`df_person .columns`    # to get a list of all columns
-
+```
+df_person .head()    # to see the top 10 rows of the dataframe
+df_person .columns    # to get a list of all columns
+```
 We can filter by worker type to get only full-time workers. Recall that a [data dictionary for Daysim outputs](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5) is available within the wiki. Since this is a filter of the full data, we can keep the original full df_person table and store this subset table as a new variable *df_worker*
 
 `df_worker = df_person[df_person['pwtyp'] == 1]`
@@ -40,34 +41,33 @@ This function aggregates at the household TAZ level (hhtaz), which we joined to 
 # Loading HDF5 Data
 The household and person input file is stored in HDF5 format (H5 for short). H5 is an efficient file storage system, akin to a database. To access h5 files, we use the **h5py** Python library as follows:
 
-`import h5py`
-`hh_person = h5py.File('inputs/scenario/landuse/hh_and_persons.h5')`
+```import h5py
+hh_person = h5py.File('inputs/scenario/landuse/hh_and_persons.h5')
+```
 
-# Inside this H5 file are 2 data tables. The data are stored as dictionaries, 
-# where the key is the table name and the value is the data itself. 
-# To view the table names:
+Inside this H5 file are 2 data tables. The data are stored as dictionaries, where the key is the table name and the value is the data itself. To view the table names:
 
 `hh_person.keys()`
 
-# To access the data, you must pass the table name:
+To access the data, you must pass the table name:
+
 `hh_person['Household']`
 
-# For each table, data is stored by the column, so each table's column is called separately
-# This data is again stored in a dictionary format, but now the key is the column and the value is the column data
+For each table, data is stored by the column, so each table's column is called separately. This data is again stored in a dictionary format, but now the key is the column and the value is the column data
+
 `hh_person['Household'].keys()`
 
-# To access a complete column as an array, pass the data table key, the column key, and a numpy indexer [:] to select all values
+To access a complete column as an array, pass the data table key, the column key, and a numpy indexer [:] to select all values.
 
 `hh_person['Household']['hhno'][:]`
 
-# The following function uses this logic to extract each column of data to its appropriate table.
-# The results are stored in two pandas dataframes
+The following function uses this logic to extract each column of data to its appropriate table. The results are stored in two pandas dataframes (`hh` and `person`).
 
-`hh = pd.DataFrame()`
-`person = pd.DataFrame()`
-
-`for col in hh_person['Household']:`
-    `hh[col] = hh_person['Household'][col][:]`
-
-`for col in hh_person['Person']:`
-    `person[col] = hh_person['Person'][col][:]`
+```
+ hh = pd.DataFrame()
+ person = pd.DataFrame()
+ for col in hh_person['Household']:
+     hh[col] = hh_person['Household'][col][:]
+ for col in hh_person['Person']:
+     person[col] = hh_person['Person'][col][:]
+```
