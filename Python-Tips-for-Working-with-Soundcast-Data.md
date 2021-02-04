@@ -25,8 +25,8 @@ Merge household data to person datasets (called dataframes [df] in Pandas vocabu
 
 Note that if working from an interactive IDE or a Jupyter Notebook, you can check the results with:
 ```
-df_person .head()    # to see the top 10 rows of the dataframe
-df_person .columns    # to get a list of all columns
+df_person.head()    # to see the top 10 rows of the dataframe
+df_person.columns    # to get a list of all columns
 ```
 We can filter by worker type to get only full-time workers. Recall that a [data dictionary for Daysim outputs](https://github.com/psrc/soundcast/wiki/Inputs#synthetic-population-hh_and_personsh5) is available within the wiki. Since this is a filter of the full data, we can keep the original full df_person table and store this subset table as a new variable *df_worker*
 
