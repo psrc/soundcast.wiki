@@ -46,6 +46,7 @@ The household and person input file is stored in HDF5 format (H5 for short). H5 
 # Inside this H5 file are 2 data tables. The data are stored as dictionaries, 
 # where the key is the table name and the value is the data itself. 
 # To view the table names:
+
 `hh_person.keys()`
 
 # To access the data, you must pass the table name:
@@ -56,6 +57,7 @@ The household and person input file is stored in HDF5 format (H5 for short). H5 
 `hh_person['Household'].keys()`
 
 # To access a complete column as an array, pass the data table key, the column key, and a numpy indexer [:] to select all values
+
 `hh_person['Household']['hhno'][:]`
 
 # The following function uses this logic to extract each column of data to its appropriate table.
