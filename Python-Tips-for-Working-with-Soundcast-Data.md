@@ -3,9 +3,9 @@ Soundcast inputs and outputs come in a variety of data formats. Many are convent
 # Working with Large Text-Based Files
 There are many inputs and outputs that are simple text files, delimited by comma (CSV), whitespace, or tabs. Since Soundcast works at a highly disaggregate level of parcels and individual trips (over 15 million rows), these files can often be quite large. These large files often require merging operations (e.g., adding household information to trip records, parcel data to households, etc.) 
 
-For these reasons, PSRC uses the Python library **Pandas** to work with almost all of the Soundcast data. Pandas allows users to quickly read and operate on text-based data much like one would in a sophisticated spreadsheet or in a database. Using Python for these operations has the added benefit of documenting procedures for repeatability and review. The following code snippets are provided to show examples of how the Pandas library is used to process some key input and output data. 
+For these reasons, PSRC uses the Python library **[Pandas](https://pandas.pydata.org/docs/user_guide/10min.html)** to work with almost all of the Soundcast data. Pandas allows users to quickly read and operate on text-based data much like one would in a sophisticated spreadsheet or in a database. Using Python for these operations has the added benefit of documenting procedures for repeatability and review. The following code snippets are provided to show examples of how the Pandas library is used to process some key input and output data. 
 
-To use Python for these procedures, we recommend using either an IDE or **Jupyter notebooks**
+To use Python for these procedures, we recommend using either an IDE or **[Jupyter notebooks](https://jupyter.org/)**
 
 Load the pandas library and apply the handle "pd"; any time pd appears in the code, it means we are using a component of the pandas library.
 
@@ -71,3 +71,6 @@ The following function uses this logic to extract each column of data to its app
  for col in hh_person['Person']:
      person[col] = hh_person['Person'][col][:]
 ```
+
+# Other Resources
+Many examples of using pandas for data analysis can be found on the web, as well as within the Soundcast code itself. Many of the Soundcast Jupyter Notebook (such as [this one](https://github.com/psrc/soundcast/blob/master/scripts/summarize/notebooks/topsheet.ipynb)) can be viewed directly in the browser through Github. A set of other notebooks can be found in [scripts/summarize/standard/notebooks](https://github.com/psrc/soundcast/tree/master/scripts/summarize/notebooks).
