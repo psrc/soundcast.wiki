@@ -74,3 +74,23 @@ The following function uses this logic to extract each column of data to its app
 
 # Other Resources
 Many examples of using pandas for data analysis can be found on the web, as well as within the Soundcast code itself. Many of the Soundcast Jupyter Notebook (such as [this one](https://github.com/psrc/soundcast/blob/master/scripts/summarize/notebooks/topsheet.ipynb)) can be viewed directly in the browser through Github. A set of other notebooks can be found in [scripts/summarize/standard/notebooks](https://github.com/psrc/soundcast/tree/master/scripts/summarize/notebooks).
+
+# Virtual Environments
+Soundcast is designed to be run within a virtual environment. This is a specific version of Python libraries and versions that can be turned on and off as needed. In addition to the virtual environment used by Soundcast, it may be useful to create other environments for different types of analysis. For instance, the environment used for Soundcast must use a specific, older version of Python 2, but as newer tools become available, users may want to use Python 3 separately. The following section describes how to create a new environment and install some specific libraries. The example is centered around the use of the **geopandas** library, which is very useful for spatial analyses often performed manually in ArcGIS. The geopandas library is very helpful for automating such processes, but works much better with Python 3. Therefore, we recommend installing a separate virtual environment for this as demonstrated below. 
+
+* [Download and install Anaconda with Python 3](https://repo.anaconda.com/archive/Anaconda3-2020.11-Windows-x86_64.exe)
+* After install is complete, open the Anaconda Prompt to [create a new virtual environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands): 
+```
+conda create --name myenv
+```
+* This creates a new virtual environment with the name **myenv**. The environment is created, but not activated (in other words, we are not yet using it). To [activate the virtual environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment):
+```
+activate myenv
+```
+* This should now display (*myenv*) in the command prompt, indicating that you are using the *myenv* environment. Now that it's activate, we will need to install some important libraries often used with Soundcast but not always available in a standard Anaconda install of Python. To add these libraries, enter the following commands (pressing Enter after each):
+```
+conda install geopandas
+conda install h5py
+```
+* To test whether these are available, enter ```python``` to start a Python interpreter. When Python is loaded, enter```import geopandas```. If not errors are reported the library is now available. Test for each added environments. 
+* Refer to the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#managing-environments) for other actions and more information regarding virtual environments
