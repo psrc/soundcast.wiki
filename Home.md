@@ -16,7 +16,7 @@ The wiki describes the basic theory and process to use Soundcast for travel mode
 - [Setup](https://github.com/psrc/soundcast/wiki/Setup)
 - [Run](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
 - [Interpret Results](https://github.com/psrc/soundcast/wiki/Model-Results)
-- [Python Tips for Working with Data](https://github.com/psrc/soundcast/wiki/Python-tips)
+- [Python Tips for Working with Data](https://github.com/psrc/soundcast/wiki/Python-Tips-for-Working-with-Soundcast-Data)
 - [Cloud Information](https://github.com/psrc/soundcast/wiki/Cloud-information)
 - [[Troubleshooting]]
 
