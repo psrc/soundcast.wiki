@@ -6,3 +6,4 @@ Some Soundcast outputs require additional steps. See below for help in producing
 - [Make an Accessibility Map](https://github.com/psrc/soundcast/wiki/Make-an-accessibility-map)
 - [[Produce Vision EIS metrics]]
 - [Air Quality / Emissions Analysis](https://github.com/psrc/soundcast/wiki/Air-Quality)
+- [Comparison HTML Reports](https://github.com/psrc/soundcast/wiki/Comparison-Reports)
