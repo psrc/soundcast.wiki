@@ -73,30 +73,15 @@ The following table lists the network-related inputs. When Soundcast is run, net
 |transit_stops.csv|CSV|List of transit stop locations with flags for transit submode (bus, commuter_rail, ferry, etc.)
 |vehicles.txt|Emme|Transit vehicle characteristics for Emme
 
+### Extra Attributes
+Extra attributes are available for each aggregate time of day assignment (AM, PM, etc.). Each time period folder contains two files: 
+    - extra_links_x.txt
+    - extra_nodes_x.txt
 
-|Name|Type| Description|
-|:----|:-----|:----|
-|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
-|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
-|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
-|vehicles.txt|File|List of transit vehicles and characteristics
-|modes.txt|File|List of modes and their characteristics
-|sc_headways.csv|File|Transit headways by route and time period
-|rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni
-|fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni
+Where the value of x corresponds to increasing assignment periods (1: AM, 2: MD, etc.). Each link attribute file contains a set of attributes available in Emme, including information about facility type, county location, corresponding observed count IDs, corridor flags, upslope (for bikes), biek facility types, and tolls.
 
-### roster
-|File|Description|
-|:----|:------|
-|psrc_roster.csv|DaySim impedance roster file|
-|psrc-roster.combinations.csv|Input for mode/path-type combinations in DaySim|
 
-### vdfs
-The following table lists the text files (by time period) describing volume-delay functions (vdfs) for both roadway and transit assignments:
 
-|File|Description|
-|:----|:------|
-|vdfsxtoy.txt|Volume-delay functions for period x to y hours
 
 ### fares
 The following table lists input files providing transit fares, by transit zones: 
@@ -109,14 +94,29 @@ The following table lists input files providing transit fares, by transit zones:
 |md_fares_monthly_pass.in| MD off-peak monthly pass cost (2010 dollars); the structure of the file: origin zone, destination zone, pass cost($)
 |transit_fare_zones.grt| Transit fare zones: gt1 (seattle ride free), gt2 (seattle), gt3 (king county), gt4 (everett transit), gt5 (snohomish county), gt6 (pierce county), gt7 (kitsap county), gt8 (kitsap - walk to ferry)
 
-### tolls
-The following table lists input files providing cost (tolls or fare) to use the roadway system and include ferries:
+### Roadway
+|Name|Type| Description|
+|:----|:-----|:----|
+|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
+|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
+|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
+|vehicles.txt|File|List of transit vehicles and characteristics
+|modes.txt|File|List of modes and their characteristics
+|sc_headways.csv|File|Transit headways by route and time period
+|rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni
+|fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni
 
-|File|Description|
-|:----|:------|
-|[tod]_roadway_tolls.in| Roadway tolls by time of day (tod): am, md, pm, ni; the file does not have a header and structured in the following format: fromnode, tonode, sov toll, hov2 toll, hov3 toll, light truck toll, medium truck toll, heavy truck toll
-|ferry_vehicle_fares.in|Fare for vehicles on ferry; the file does not have a header and structured in the following format: fromnode, tonode, sov fare, hov2 fare, hov3 fare, light truck fare, medium truck fare, heavy truck fare
-|bridge_ferry_flags.in| Bridge and ferry flags (not being used?)
+### Shape
+Emme-formatted files that incorporate link geometry for each aggregate assignment period
+
+### Shapefiles
+Edges (link) and junctions (nodes) are also available in a shapefile format for the 5 time periods.
+
+### Transit
+Emme-formatted transit line segment information for the 4 time periods in which transit is assigned.
+
+### Turns
+Emme-formatted turn transaction files for 5 time periods. 
 
 ## Land Use
 
