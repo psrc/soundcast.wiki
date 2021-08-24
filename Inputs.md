@@ -95,22 +95,13 @@ The following table lists input files providing transit fares, by transit zones:
 |transit_fare_zones.grt| Transit fare zones: gt1 (seattle ride free), gt2 (seattle), gt3 (king county), gt4 (everett transit), gt5 (snohomish county), gt6 (pierce county), gt7 (kitsap county), gt8 (kitsap - walk to ferry)
 
 ### Roadway
-|Name|Type| Description|
-|:----|:-----|:----|
-|[tod]_roadway.in|File|Roadway network file by time of day (tod): am, md, pm, ni
-|[tod]_transit.in|File|Transit network file by time of day (tod): am, md, pm, ni
-|[tod]_turns.in|File|Turns network file by time of day (tod): am, md, pm, ni
-|vehicles.txt|File|List of transit vehicles and characteristics
-|modes.txt|File|List of modes and their characteristics
-|sc_headways.csv|File|Transit headways by route and time period
-|rdly|Directory|Contains `[tod]_rdly.txt` files; road delays by time of day (tod): am, md, pm, ni
-|fixes|Directory|Contains a subdirectory `ferries` that contains `[tod]_roadway.in` files; roadway network changes for ferries by time of day (tod): am, md, pm, ni
+Emme-formatted transaction file for all network links and nodes, for 5 aggregate assignment periods
 
 ### Shape
-Emme-formatted files that incorporate link geometry for each aggregate assignment period
+Emme-formatted files that incorporate link geometry for 5 time periods
 
 ### Shapefiles
-Edges (link) and junctions (nodes) are also available in a shapefile format for the 5 time periods.
+Edges (link) and junctions (nodes) are also available in a shapefile format for 5 time periods.
 
 ### Transit
 Emme-formatted transit line segment information for the 4 time periods in which transit is assigned.
