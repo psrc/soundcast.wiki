@@ -61,9 +61,18 @@ Note that scenario inputs should be stored in a standard location for Soundcast 
 
 
 ## Network
+The following table lists the network-related inputs. When Soundcast is run, network data are copied to `inputs\scenario\networks` and include the following files and folders:
 
-### networks
-The following table lists the network-related inputs:
+### Files
+|Name|Type| Description|
+|:----|:-----|:----|
+|headways.csv| CSV | Headways for each transit line, columns for each time period (e.g., hdw_5to6)
+|modes.txt| Emme | Emme mode strings used for assignment (included some outdated modes no longer assigned)
+|p_r_nodes.csv| CSV | Identifies network nodes as park and ride locations. Includes parking capacity and cost
+|TAZIndex.txt| Tab-delimited |Lookup between ordinal value and TAZ ID. Identifies zones as external or destination eligible for Daysim.
+|transit_stops.csv|CSV|List of transit stop locations with flags for transit submode (bus, commuter_rail, ferry, etc.)
+|vehicles.txt|Emme|Transit vehicle characteristics for Emme
+
 
 |Name|Type| Description|
 |:----|:-----|:----|
@@ -137,13 +146,6 @@ This directory contains input files for parcel accessibility calculations; the a
 |File|Description|
 |:----|:----|
 
-|distribute_jblm_jobs.csv|Format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-
-|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|parcels_urbansim.txt|Input parcel file with landuse data
-|PugetSoundNetwork.h5|Not needed?
-|PugetSoundNetworkAddons.h5|Not needed?
-|transit_stops_2014.csv|A list of transit stops with submode flags; the file is structured as: light_rail, commuter_rail, brt, ferry, bus, express, x_coord (feet), y_coord (feet)
 
 In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
 
