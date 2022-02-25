@@ -1,18 +1,37 @@
 ## Input Files
-You can download the [2014 LODES based inputs here](https://file.ac/Xdjmi8lb2dA/).  This zip file (1.7 GB) in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 120 GB of free disk space. Check that the folder has full security control on your computer after unzipping, and update it to full control if not.
+You can download the [2018 LODES based inputs here](https://file.ac/VmeeDUx-WmU/).  This zip file in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 150 GB of free disk space. Check that the folder has full security control on your computer after unzipping, and update it to full control if not.
 
-Inputs for 2040 that represent the adopted Regional Transportation Plan are also [available here](https://file.ac/Xdjmi8lb2dA/). 
+Inputs are made available in hierarchy by year for land use and network inputs. This allows the user to specify various alternatives for each year, and allows a combination of different land use and network combinations. In the provided 2018 input data the directory structure is as follows:
+
+    * v3.0.0
+        * base_year
+            * 2018
+                * all base year inputs for 2018. 
+        * db
+            * this single database file contains data for multiple years. Data is filtered based on the specified model year  
+        * landuse
+            * 2018
+                * v3.0_RTP
+                    * all land use data corresponding to year 2018 and the base v3.0 policies
+        * networks
+            * 2018
+                * rtp_2018_final
+                    * all network data corresponding to year 2018 and the RTP assumptions
 
 ## Input Configuration
 The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
-If you extracted the input file above to your C: drive (for example), the name of the main inputs folder should be `'C:\2014'`.
+If you extracted the input file above to a folder in your C drive called "soundcast_inputs", the name of the main inputs folder should be `'C:\soundcast_inputs\'`.
 
-    scenario_name = '2014'
-    model_year = '2014'
-    main_inputs_folder =  'C:\2014'
+    model_year = '2018'
+    base_year = '2018'
+    landuse_inputs = 'vers2_july2020'
+    network_inputs = 'current_2018'
+    soundcast_inputs_dir = 'soundcast_inputs_dir'
+
+The `landuse_inputs` string should match the folder of
 
 ### Model Component Control
 The default setting for Soundcast is to run all model components, including 
