@@ -25,15 +25,15 @@ The primary control configuration for typical runs is the [input_configuration.p
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
-If you extracted the input file above to a folder in your C drive called "soundcast_inputs", the name of the main inputs folder should be `'C:\soundcast_inputs\'`.
+If you extracted the input file above to a folder in your C drive called "soundcast_inputs", the name of the main inputs folder should be `'C:/soundcast_inputs'`. Presuming that the inputs correspond to the supplied 2018 base year data, the following settings should be applied:
 
     model_year = '2018'
     base_year = '2018'
-    landuse_inputs = 'vers2_july2020'
-    network_inputs = 'current_2018'
-    soundcast_inputs_dir = 'soundcast_inputs_dir'
+    landuse_inputs = 'v3.0_RTP'
+    network_inputs = 'rtp_2018_final'
+    soundcast_inputs_dir = 'C:/soundcast_inputs'
 
-The `landuse_inputs` string should match the folder of
+
 
 ### Model Component Control
 The default setting for Soundcast is to run all model components, including 
@@ -47,55 +47,39 @@ These components may be run or skipped individually, as defined by parameters in
 
 |Variable|Default Setting|Description|
 |----|----|----|
-|base_year|'2014'|Should be always be 2014 regardless of scenario, unless using another base year|
-|scenario_name|'2014'|Input folder name|
-|model_year|'2014|Model year used to look up year-specific inputs|
-|daysim_code|'R:/SoundCast/daysim_2016'|No longer used|
-|master_project|'LoadTripTables'|Should never change|
-|main_inputs_folder|'R:/SoundCast/Inputs'|Directory for main inputs; scenario inputs should be a folder titled consistent with variable `scenario_name`|
-|base_inputs|os.path.join(main_inputs_folder, base_year)|Path to base inputs|
-|scenario_inputs|os.path.join(main_inputs_folder, scenario_name)|Path to scenario inputs|
-|run_convert_hhinc_2000_2010|False|Default is to use 2014 base year|
-|add_distance_pricing|False|Apply per-mile pricing|
-|distance_rate_dict|{'am' : 13.5, 'md' : 8.5, 'pm' : 13.5, 'ev' : 8.5, 'ni' : 8.5}|Prices per mile applied when `add_distance_pricing` = True|
-|add_hot_lane_tolls|False|Include high-occupancy toll lane pricing|
-|hot_rate_dict|{'am' : 35, 'md' : 10, 'pm' : 35, 'ev' : 10, 'ni' : 10}|Price per mile (cents) by time of day|
-|min_hov_node|199203|May change based on network input|
+|model_year|'2018|Model year used to look up year-specific inputs|
+|base_year|'2018'|Should be always be 2018 regardless of scenario, unless using another base year|
+|landuse_inputs |'v3.0_RTP'|Input folder name for land use scenario, nested within model_year directory of input folder|
+|network_inputs|'rtp_2018_final'|Input folder name for network scenario, nested within model_year directory of input folder|
+|soundcast_inputs_dir|<set to location of input data>|top-level location of input directory|
+||||
 |run_accessibility_calcs|True|Calculate land-use and network accessibility measures from all-streets network; only needs to be performed once during model run|
-|run_copy_daysim_code|True|No longer used|
 |run_setup_emme_project_folders|True|Create empty (or overwrite existing) Emme projects at initial run setup|
 |run_setup_emme_bank_folders|True|Create empty emmebanks at initial setup|
-|run_copy_large_inputs|True|Move input files to model server for more efficient data transfer|
+|run_copy_scenario_inputs|True|Copy input files to local soundcast directory|
 |run_import_networks|True|Load networks to each time-of-day Emme project|
-|run_daysim_zone_inputs|True||
-|run_copy_seed_skims|False|Seed skims are no longer tested in Soundcast; all assignments start from freeflow; always set False|
-|run_skims_and_paths_seed_trips|False|Seed trips are no long used and tested in Soundcast; always set False|
+||||
 |run_skims_and_paths_free_flow|True|Default for Soundcast is free-flow assignment|
-|should_build_shadow_price|False|Shadow prices are considered inputs to save run time|
 |run_skims_and_paths|True|Majority of trip assignment and skim building occurs when True|
-|run_truck_model|True|Separately generate trucks and add to network|
+|run_truck_model|True|Generate truck trips and add to network|
 |run_supplemental_trips|True|Separately consider external and special purpose trips not considered by Daysim|
 |run_daysim|True|Run the main activity-generation portion of the model|
-|run_supplemental_generation|True|Run if access to employment file is available; otherwise set to False and provide copy of supplemental trip productions|
-|should_run_reliability_skims|True|Produce extra set of skims used for link reliability analysis|
-|run_accessibility_summary|True||
-|run_network_summary|True||
-|run_grouped_summary|True||
-|run_soundcast_summary|True||
-|run_truck_summary|True||
-|run_landuse_summary|False||
-|run_daysim_report|True||
-|run_day_pattern_report|True||
-|run_mode_choice_report|True||
-|run_dest_choice_report|True||
-|run_long_term_report|True||
-|run_time_choice_report|True||
-|run_district_summary_report|True||
-|pop_sample|[1, 1, 1, 1, 1, 1, 1, 1, 1]|Smaller population samples can be scaled for shorter run-times on initial iterations. The default and recommended setting is to run full populations each global iteration.|
-|max_iterations_list|[10, 100, 100, 100, 100, 100, 100, 100, 100]|List must be same length as `pop_sample`|
-|min_pop_sample_convergence_test|10||
-|shadow_work|[2,1,1,1]||
-|shadow_con|30|% RMSE for shadow pricing convergence|
+|run_summaries|True|Run a set of network and activity summaries to produce CSV and HTML outputs|
+||||
+|include_av|False|Model inclusion of automated vehicles|
+|include_tnc|True|Model including of TNC/ridehailing vehicles|
+|tnc_av|False|Allow TNCs to operate as AVs|
+|include_tnc_to_transt|False|AV drop offs to transit|
+|include_knr_to_Transit|False|Allow Kiss and Ride drop-offs at transit stations|
+|include_delivery|False|Allow for additional delivery trips to neighborhoods|
+||||
+|add_distance_pricing|False (in base year; True in future years generally)|Apply per-mile pricing|
+|distance_rate_dict|{'am' : 13.5, 'md' : 8.5, 'pm' : 13.5, 'ev' : 8.5, 'ni' : 8.5}|Prices per mile applied when 
+||||
+|run_integrated|False|For integration with urbansim|
+|should_build_shadow_price|False|Drive-to-transit shadow pricing control|
+|delete_banks|False|Method to minimize run size by removing large Emmebank data files|
+
 
 -----
 ### ----> Next Step: [Run](https://github.com/psrc/soundcast/wiki/Running-Soundcast)
