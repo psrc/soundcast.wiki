@@ -13,30 +13,31 @@ Cloud servers are provided by AWS, which allow scalable machine power. An ideal 
 
 
 ## Clone Soundcast Repository
-Download the code base as a [ZIP file](https://github.com/psrc/soundcast/releases/tag/v2.1.1), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). For those unfamiliar with Git, we recommend downloading the code as a ZIP file for simplicity. 
+Download the code base as a [ZIP file](https://github.com/psrc/soundcast/releases/tag/v3.0_RTP), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). For those unfamiliar with Git, we recommend downloading the code as a ZIP file for simplicity. 
 
 **NOTE:** before unzipping any inputs or code, **be sure the folder is "unblocked"** by right-clicking the downloaded, zipped folder to access "Properties" -> "General"; check the boxed labeled "Unblock" in the Security section at the bottom of the window. 
 
 ## Virtual Environment Setup
-Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separate from other Python installations. To setup a new virtual environment for Soundcast on a new machine:
+Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separate from other Python installations. Due to library dependency issues, two virtual environments are used for different purposes.
 
-* Download and install the Anaconda python library set. Here is a download [link to install Python 2.7 Anaconda version 2-4.3.1](https://repo.continuum.io/archive/Anaconda2-4.3.1-Windows-x86_64.exe) for SoundCast. We have found that May-June 2018 versions of Anaconda are not working well, so we've linked you to an anaconda version from 2017. _Here is a link to the page that contains [all the Anaconda versions](https://repo.continuum.io/archive/) in case you need them. 
-
+* Download and install the Anaconda python library set. Here is a download [link to install the latest Python 3 Anaconda version](https://repo.anaconda.com/archive/Anaconda3-2021.11-Windows-x86_64.exe) for SoundCast. 
 
     * When prompted: 
-         * Install for "Just Me" to avoid admin issues 
+         * Install for single user only to avoid admin issues 
          * The default install path is long. You may prefer to change it to a simpler path like `C:/Anaconda`
-         * Add Anaconda to the PATH and register Anaconda as default Python 2.7
+         * Add Anaconda to the PATH and register Anaconda as default Python 3.8
     
 * After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast-2.1`)
-* **NOTE 9.27.19**: the virtual environment install file included in Soundcast 2.1.1 (inputs\model-spec.yml) is out of date and may not install properly. [Please update the file from this link](https://github.com/psrc/soundcast/blob/dev/inputs/model-spec.yml) before running the following step. The text can be copied or the entire YML file can be downloaded to replace the version from 2.1.1. 
-* Run the following command to build a virtual environment called "model" for running Soundcast:
-    `conda env create -f inputs\model-spec.yml`
-* This could take several minutes. If you need to uninstall the "model" environment at any point, you can use the command: `conda env remove -n model`
+* **NOTE 2.25.2022**:published released v3.0_RTP does not contain the latest install files. Obtain the files *environment.yml* and *summary.yml* [directly from GitHub](https://github.com/psrc/soundcast/tree/master/inputs) or in the [inputs download](https://file.ac/VmeeDUx-WmU/) in the folder "install." Move these to the "inputs" folder of the Soundcast code. 
+* Run the following command to build a virtual environment called "model_py3" for running Soundcast:
+    `conda env create -f inputs\environment.yml`
+* This could take several minutes. If you need to uninstall the "model_py3" environment at any point, you can use the command: `conda env remove -n model_py3`
 * This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
     **`activate model`**
-* After activating the "model" environment, type **conda install xlrd** to install one more library.
 * **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
+* Run the following command to build a virtual environment called "summary" for running Soundcast summaries:
+    `conda env create -f inputs\summary.yml`
+* Soundcast will automatically switch between these two environments as necessary. 
 
 ## Emme Setup
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
