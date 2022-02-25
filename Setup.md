@@ -3,20 +3,22 @@ You can download the [2018 LODES based inputs here](https://file.ac/VmeeDUx-WmU/
 
 Inputs are made available in hierarchy by year for land use and network inputs. This allows the user to specify various alternatives for each year, and allows a combination of different land use and network combinations. In the provided 2018 input data the directory structure is as follows:
 
-    * v3.0.0
-        * base_year
-            * 2018
-                * all base year inputs for 2018. 
-        * db
-            * this single database file contains data for multiple years. Data is filtered based on the specified model year  
-        * landuse
-            * 2018
-                * v3.0_RTP
-                    * all land use data corresponding to year 2018 and the base v3.0 policies
-        * networks
-            * 2018
-                * rtp_2018_final
-                    * all network data corresponding to year 2018 and the RTP assumptions
+* v3.0.0
+   * **base_year**
+        * 2018
+            * all base year inputs for 2018. 
+    * **db**
+         * this single database file contains data for multiple years. Data is filtered based on the specified model year  
+    * **landuse**
+         * 2018
+            * v3.0_RTP
+               * all land use data corresponding to year 2018 and the base v3.0 policies
+     * **networks**
+         * 2018
+            * rtp_2018_final
+                * all network data corresponding to year 2018 and the RTP assumptions
+
+Note that in the zipped input folder an additional folder called "install" is included, which contains the latest Anaconda environment install files. 
 
 ## Input Configuration
 The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
