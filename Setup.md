@@ -49,8 +49,8 @@ These components may be run or skipped individually, as defined by parameters in
 |----|----|----|
 |model_year|'2018|Model year used to look up year-specific inputs|
 |base_year|'2018'|Should be always be 2018 regardless of scenario, unless using another base year|
-|landuse_inputs |'v3.0_RTP'|Input folder name for land use scenario, nested within model_year directory of input folder|
-|network_inputs|'rtp_2018_final'|Input folder name for network scenario, nested within model_year directory of input folder|
+|landuse_inputs |'vers2_july2020'|Input folder name for land use scenario, nested within model_year directory of input folder|
+|network_inputs|'current_2018'|Input folder name for network scenario, nested within model_year directory of input folder|
 |soundcast_inputs_dir|<set to location of input data>|top-level location of input directory|
 ||||
 |run_accessibility_calcs|True|Calculate land-use and network accessibility measures from all-streets network; only needs to be performed once during model run|
