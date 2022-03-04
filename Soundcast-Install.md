@@ -40,6 +40,8 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
 * Soundcast will automatically switch between these two environments as necessary. 
 
 ## Emme Setup
+The current version of Soundcast (v3.0 and later) relies on Python 3, and thus requires a Python 3 based version of Emme. PSRC uses Emme version 4.5.1.1. All future releases of Emme will use Python 3 so more recent releases should work as well.
+
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
 Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virutal environment. The virtual environment is always stored in the `env\model` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model`. 
