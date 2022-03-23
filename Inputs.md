@@ -363,15 +363,16 @@ Relevant DaySim configuration parameters:
 |pproxy	|0 – 1	|Survey responses by proxy? (1=no, 2=yes, 3=by mail, 9=missing); this is only relevant for survey data in estimation and could be made optional in application mode
 |psexpfac	|Real >= 0	|The expansion factor for the person; a non-negative real number; in application mode, this could be made optional since it is set equal to hhexpfac
 
-Person Race Characteristics
+**Person Race Characteristics**
 |Value|Description|
+|:----|:-----|
 |1|White alone non-Hispanic|
 |2|Black or African American alone non-Hispanic|
 |3|Asian alone non-Hispanic|
 |4|Some Other Race alone non-Hispanic|
 |5|Two or More Races non-Hispanic|
 |6|White Hispanic|
-|7|Non-white Hispanic|
+|7|Non-white Hispanic
 
 Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
