@@ -363,7 +363,11 @@ Relevant DaySim configuration parameters:
 |pproxy	|0 – 1	|Survey responses by proxy? (1=no, 2=yes, 3=by mail, 9=missing); this is only relevant for survey data in estimation and could be made optional in application mode
 |psexpfac	|Real >= 0	|The expansion factor for the person; a non-negative real number; in application mode, this could be made optional since it is set equal to hhexpfac
 
-**Person Race Characteristics**
+Relevant DaySim configuration parameters:
+* RawPersonPath  (string file name and path)
+* RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+#### Person Race Characteristics
 |Value|Description|
 |:----|:-----|
 |1|White alone non-Hispanic|
@@ -374,9 +378,7 @@ Relevant DaySim configuration parameters:
 |6|White Hispanic|
 |7|Non-white Hispanic
 
-Relevant DaySim configuration parameters:
-* RawPersonPath  (string file name and path)
-* RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
 
 ### DaySim Roster File (psrc_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
