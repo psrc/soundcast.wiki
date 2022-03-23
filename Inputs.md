@@ -348,6 +348,7 @@ Relevant DaySim configuration parameters:
 |pwtaz	|-1 - 9999999	|Usual work location zone ID; this could be made optional as input as the Parcel file has the parcel-zone correspondence 
 |pwautime	|-1 - 9999999	|The one-way peak auto travel time between the residence and usual work parcels; a real number of minutes, -1 if no usual work location; could be made optional as input, used as output for calibration
 |pwautime	|-1 - 9999999	|The one-way peak auto travel distance between the residence and usual work parcels; a real number of miles, -1 if no usual work location; could be made optional as input, used as output for calibration
+|prace|1- 7 |Person race; see Person Race Characteristics definitions in table below|
 |pstyp	|0 - 2	|Worker type (0=non-student, 1=full time student, 2=part time student if known – part-time distinction not used in DaySim code)
 |pspcl	|-1 - 9999999	|Usual school location parcel ID; -1 for none/missing, otherwise must be a valid parcel ID present in the Parcel file 
 |pstaz	|-1 - 9999999	|Usual school location zone ID; this could be optional as input, as the Parcel file has the parcel-zone correspondence  
@@ -361,6 +362,16 @@ Relevant DaySim configuration parameters:
 |pdiary	|0 – 1	|Survey respondent used their diary? (0=no, 1=yes); this is only relevant for survey data in estimation and could be made optional in application mode
 |pproxy	|0 – 1	|Survey responses by proxy? (1=no, 2=yes, 3=by mail, 9=missing); this is only relevant for survey data in estimation and could be made optional in application mode
 |psexpfac	|Real >= 0	|The expansion factor for the person; a non-negative real number; in application mode, this could be made optional since it is set equal to hhexpfac
+
+Person Race Characteristics
+|Value|Description|
+|1|White alone non-Hispanic|
+|2|Black or African American alone non-Hispanic|
+|3|Asian alone non-Hispanic|
+|4|Some Other Race alone non-Hispanic|
+|5|Two or More Races non-Hispanic|
+|6|White Hispanic|
+|7|Non-white Hispanic|
 
 Relevant DaySim configuration parameters:
 * RawPersonPath  (string file name and path)
