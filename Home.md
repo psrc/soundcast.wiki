@@ -1,5 +1,5 @@
 # Soundcast User's Guide
-The wiki describes the basic theory and process to use Soundcast for travel modeling applications. [Click here to download the latest code and inputs](https://github.com/psrc/soundcast/releases/tag/v2.1.1)
+The wiki describes the basic theory and process to use Soundcast for travel modeling applications. [Click here to download the latest code and inputs](https://github.com/psrc/soundcast/releases/tag/v3.0_RTP)
 
 ### Model Design
 - [Overview](https://github.com/psrc/soundcast/wiki/Overview)
