@@ -21,7 +21,7 @@ Inputs are made available in hierarchy by year for land use and network inputs. 
 Note that in the zipped input folder an additional folder called "install" is included, which contains the latest Anaconda environment install files. 
 
 ## Input Configuration
-The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs prior to running. 
+The primary control configuration for typical runs is the [input_configuration.py](https://github.com/psrc/soundcast/blob/master/input_configuration.py) file in the root directory of the Soundcast repository. This file should be updated to identify the location of model inputs and other settings prior to running. The version checked in with releases should be otherwise configured for a base-year run, with all settings relevant to that context.
 
 ### Input Paths
 Near the top of input_configuration.py, ensure that following parameters are accurate and point to the proper input set. 
