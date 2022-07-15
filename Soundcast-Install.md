@@ -43,7 +43,7 @@ The current version of Soundcast (v3.0 and later) relies on Python 3, and thus r
 
 After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
-Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virtual environment. The virtual environment is always stored in the `env\model` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model`. 
+Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virtual environment. The virtual environment is always stored in the `env\model_py3` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model_py3`. 
 
 Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
 
@@ -66,7 +66,7 @@ Since we are using an Anaconda install with out own libraries for Soundcast, som
 
 Best practice is to do the following after the above steps are complete. 
 - add the sub-folder `Library\bin` of the model_py3 environment's folder to the system PATH environment variables (under System Properties -> Environment Variables)
-- for example, if the Anaconda environment is installed in this folder `C:\Anaconda\env\model`, add the following to the PATH variable: `C:\Anaconda\env\model\Library\bin`
+- for example, if the Anaconda environment is installed in this folder `C:\Anaconda\env\model_py3`, add the following to the PATH variable: `C:\Anaconda\env\model_py3\Library\bin`
 - Make sure this is at the top of the list of system environment variables.
 
 ## .NET Framework
