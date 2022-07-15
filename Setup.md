@@ -1,5 +1,5 @@
 ## Input Files
-You can download the [2018 LODES based inputs here](https://file.ac/VmeeDUx-WmU/).  This zip file in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 150 GB of free disk space. Check that the folder has full security control on your computer after unzipping, and update it to full control if not.
+You can download the [Soundcast inputs here](https://file.ac/1-nYZD6cpys/).  This zip file in combination with the code in this repository has all the files needed to run the model. Extract the zip file to a desired workplace with at least 150 GB of free disk space. Check that the folder has full security control on your computer after unzipping, and update it to full control if not.
 
 Inputs are made available in hierarchy by year for land use and network inputs. This allows the user to specify various alternatives for each year, and allows a combination of different land use and network combinations. In the provided 2018 input data the directory structure is as follows:
 
