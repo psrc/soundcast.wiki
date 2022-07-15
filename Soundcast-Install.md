@@ -13,7 +13,7 @@ Cloud servers are provided by AWS, which allow scalable machine power. An ideal 
 
 
 ## Clone Soundcast Repository
-Download the code base as a [ZIP file](https://github.com/psrc/soundcast/releases/tag/v3.0_RTP), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). For those unfamiliar with Git, we recommend downloading the code as a ZIP file for simplicity. 
+Download the code base as a [ZIP file](https://github.com/psrc/soundcast/releases/tag/v3.0.1_RTP), or use a [Git GUI or command line utility](https://git-for-windows.github.io/). For those unfamiliar with Git, we recommend downloading the code as a ZIP file for simplicity. 
 
 **NOTE:** before unzipping any inputs or code, **be sure the folder is "unblocked"** by right-clicking the downloaded, zipped folder to access "Properties" -> "General"; check the boxed labeled "Unblock" in the Security section at the bottom of the window. 
 
