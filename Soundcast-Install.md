@@ -32,7 +32,7 @@ Soundcast is designed to run in a virtual environment, which maintains a consist
     `conda env create -f inputs\environment.yml`
 * This could take several minutes. If you need to uninstall the "model_py3" environment at any point, you can use the command: `conda env remove -n model_py3`
 * This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
-    **`activate model`**
+    **`activate model_py3`**
 * **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
 * Run the following command to build a virtual environment called "summary" for running Soundcast summaries:
     `conda env create -f inputs\summary.yml`
@@ -54,7 +54,7 @@ Additionally, it's recommended to change the following paths for Toolboxes in th
 
 To check that Emme is working properly for the "model" environment, open an Anaconda prompt and try the following commands:
 
-     > activate model
+     > activate model_py3
      > python
      >>> import inro
      >>> import inro.emme.desktop.app
