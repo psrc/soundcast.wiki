@@ -2,11 +2,20 @@ The following is a list of files produced by the model in the `outputs` folder u
 
 |File Name|File Type|Description|
 |---------|---------|-----------|
-|topsheet.html|File|High-level metrics, generally a first place to find results.|
+|topsheet_summary.html|File|High-level metrics, generally a first place to find results.|
 |metrics.html|File|Additional high-level metrics for more detailed results analysis.|
-|**Bike**|Folder||
+|**access**|Folder|Outputs of [jobs_accessibility.py summary script](https://github.com/psrc/soundcast/blob/master/scripts/summarize/standard/job_accessibility.py)|
+|auto_jobs_access.csv|File||
+|auto_jobs_access_person.csv|File||
+|transit_jobs_access.csv|File||
+|transit_jobs_access_person.csv|File||
+|walk_bike_jobs_access.csv|File||
+|walk_bike_jobs_access_person.csv|File||
+|**agg**|aggregated Daysim outputs, used as inputs for other summaries||
+|**bike**|Folder||
 |bike_attr.csv|File|Link attributes for bike assignment|
-|**DaySim**|Folder||
+|**compare**|aggregated Daysim outputs at various levels of geography, used to compare run results||
+|**daysim**|Folder||
 |[_trip.tsv](https://github.com/psrc/soundcast/wiki/Outputs#trip-file-_triptsv)|File|Trips|
 |[_tour.tsv](https://github.com/psrc/soundcast/wiki/Outputs#tour-file-_tourtsv)|File|Tours|
 |[_person_day.tsv](https://github.com/psrc/soundcast/wiki/Outputs#person-day-file-_person_daytsv)|File|Person-day pattern|
@@ -23,17 +32,22 @@ The following is a list of files produced by the model in the `outputs` folder u
 |[archive_shadow_prices.txt](https://github.com/psrc/soundcast/wiki/Inputs#shadow-pricing)|File|Shadow prices|
 |[buffered_parcels.dat](https://github.com/psrc/soundcast/wiki/Outputs#buffered-parcel-file-buffered_parcelsdat)|File|Buffered parcel file; this is an output from accessibility calculations and an input to DaySim|
 |run_*.log|File|Daysim log file
-|**Landuse**|Folder||
+|**emissions**|Folder|regional and county-level emissions summaries, including intermediary calculations|
+|**landuse**|Folder||
 |buffered_parcels.txt|File|Parcel files with network-buffered attributes (i.e., summaries of nearby attributes within given network distances from the parcel centroid)|
 |psrc_worker_ixxifractions.dat|File|Computer share of zonal workers living outside or inside the region|
-|**Logs**|Folder|Detailed log files. The "skims_log.txt" file is useful in debugging assignment convergence and run time.|
-|**Network**|Folder|Various network-level outputs|
+|**logs**|Folder|Detailed log files. The "skims_log.txt" file is useful in debugging assignment convergence and run time.|
+|**network**|Folder|Various network-level outputs|
 |daily_network_results.csv|Link-level attributes summed for all time periods|
 |[network_results.csv](https://github.com/psrc/soundcast/wiki/Outputs#Network-Outputs)|File|Link-level attributes by time of day period|
 |network_shape.csv|File|Link i and j coordinates for mapping results|
 |network_summary.xlsx|File|Summary of high level network results and screenlines|
 |network_summary_detailed.xlsx|File|Summary spreadsheet containing various assignment-related results. This is the primary network results file to be used.|
-|**Supplemental**|Folder|Supplemental trip table results|
+|**RTP**|Folder|HTML outputs created for the 2018 Regional Transportation Plan, but generally useful summaries|
+|**supplemental**|Folder|Supplemental trip table results|
+|**transit**|Folder|Transit summaries|
+|**trucks**|Folder|Intermediary truck calculations|
+|**validation**|Folder|Validation CSV and HTML files|
 
 ## Network Outputs
 This CSV output includes data for each each IJ link and time period. The data columns are defined as follows:
