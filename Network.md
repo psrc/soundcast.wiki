@@ -37,23 +37,6 @@ The highway assignment procedure is applied iteratively; travel times are update
 
 The multi-class assignment is performed for 12 vehicle classes, which are developed based on mode and income group. Three income stratifications are used as follows
 
-**Highway Vehicle Classes**
-
-|Name|Description|Value of Time ($/hr)|
-|:------|:--------|:-----|
-| svtl1	 |SOV Income Level 1	|$13.07|
-| svtl2	 |SOV Income Level 2	|$26.14|
-| svtl3	 |SOV Income Level 3	|$43.56|
-| h2tl1	 |HOV 2 Income Level 1	|$21.78|
-| h2tl2	 |HOV 2 Income Level 2	|$32.67|
-| h2tl3	 |HOV 2 Income Level 3	|$54.45|
-| h3tl1	 |HOV 3 Income Level 1	|$26.14|
-| h3tl2	 |HOV 3 Income Level 2	|$38.11|
-| h3tl3	 |HOV 3 Income Level 3	|$59.89|
-| lttrk	 |Light Trucks	|$43.56|
-| metrk	 |Medium Trucks	|$49.00|
-| hvtrk	 |Heavy Trucks	|$54.45|
-
 ## Standard User Classes
 | User Class      | Definition|Value of Time ($/hr)
 | ----------- | ----------- | ------------ |
