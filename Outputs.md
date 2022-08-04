@@ -297,3 +297,34 @@ Relevant DaySim configuration parameters:
 * UseShortDistanceNodeToNodeMeasures (set True if node distance files are available)
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
+
+# Emme Attributes
+The following attributes are available in each Emme time-of-day bank:
+
+| Attribute | Definition|
+| ----------- | ----------- | 
+| @sov_inc1 | SOV Income Level 1 Link Volume |
+| @sov_inc2 | SOV Income Level 2 Link Volume |
+| @sov_inc3 | SOV Income Level 3 Link Volume |
+| @hov2_inc1 | HOV 2 Income Level 1 Link Volume |
+| @hov2_inc2 | HOV 2 Income Level 2 Link Volume |
+| @hov3_inc3 | HOV 2 Income Level 3 Link Volume |
+| @hov3_inc1 | HOV 3+ Income Level 1 Link Volume |
+| @hov3_inc2 | HOV 3+ Income Level 2 Link Volume |
+| @hov3_inc3 | HOV 3+ Income Level 3 Link Volume |
+| @tnc_inc1 | TNC Income Level 1 Link Volume |
+| @tnc_inc2 | TNC Income Level 2 Link Volume |
+| @tnc_inc3 | TNC Income Level 3 Link Volume |
+| @medium_truck | Medium Truck Link Volume (Auto-Equivalent) |
+| @heavy_truck | Heavy Truck Link Volume (Auto-Equivalent) |
+| @trnv3 | Transit Vehicles (Auto-Equivalent) |
+| @mveh | Medium Truck Vehicles (Actual) |
+| @hveh | Heavy Truck Vehicles (Actual) |
+| @dveh | Delivery Vehicle Volume (optional mode) |
+| @vmt| Total Vehicle Miles Traveled on Link |
+| @vht| Total Vehicle Hours Traveled on Link |
+| @trnv| Transit Vehicles (Auto-Equivalent) (duplicate, unused) |
+| @ovol| Observed Volume (may not be up-to-date) |
+| @bveh| Transit Vehicles (Actual) |
+| @bkwt| Bike Weights (Intermediary Calculation for Bike Model) |
+| @bvol| Bike Volumes on Link |
