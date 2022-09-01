@@ -23,7 +23,7 @@ The following details discuss the 4 input categories mentioned above in more det
 |all_streets_nodes.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
 |enlisted_personnel.csv|Zonal count of military personel|
 |[node_index_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2018txt)|Node index file|
-|node_to_node_distance_2018.h5|Pre-computed distances between all-streets network nodes|
+|[node_to_node_distance_2018.h5](https://github.com/psrc/soundcast/wiki/Inputs#node-to-node-distance-file-node_to_node_distance_2018h5)|Pre-computed distances between all-streets network nodes|
 |[parcel_nodes_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2018txt)|Nearest all-street nodes for parcels|
 |survey|2017/2019 combined survey records used for validation and summaries|
 
