@@ -166,8 +166,88 @@ Here is a list of coefficient files in the directory:
 |[WorkLocationModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkLocationModel.F12)|Work location model
 |[WorkTourDestinationModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
 |[WorkTourModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkTourModeModel.F12)|Work tour mode model
-|[WorkTourTimeModel.F12][(https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/)WorkTourTimeModel.F12)|Work tour time model
-|||
+|[WorkTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
+
+## Emissions
+
+## Intrazonals
+This directory contains files for intrazonal travel time calculations.
+
+|File Name|Description|
+|----|------|
+|destination_tt.in|Terminal times (in minutes) destination/attraction trip end
+|origin_tt.in|Terminal times (in minutes) origin/production trip end
+|taz_acres.in|Zone area in acres
+
+
+## Lookup
+
+## Roster
+The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
+
+The file is a CSV file with a header record.
+
+|Field	      |Description|
+|:------      | :---------|
+|#variable	|Skim variable label, as referred to in the DaySim code
+|mode	        |Skim mode label, as referred to in the DaySim code and present in the Roster Combinations file (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, or other)
+|path-type	|Path type label, as refereed to in the DaySim code, and the mode/path type combination must be TRUE in the Roster Combinations file (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter-rail, or ferry)
+|vot-group	|Value of time class, with boundaries set in the properties file; valid values are very-low, low, medium, high, very-high, or all 
+|start-minute	|First minute for which skim applies, in minutes past midnight
+|end-minute	|Last minute for which skim applies, in minutes past midnight; if lower than start-minute, then period spans midnight
+|length	|The “zone” system used for the matrix; “maxzone” uses Zone, “transitstop” uses TransitStopArea, “null” returns a value of 0 instead of reading in a matrix (in which case the “file-type” and “name” columns should also be “null”)|
+|File-type	|The format of the file (text-ij, TransCAD, Cube, Emme, VISUM-binary, HDF5, OMX, BIN, or null)
+|name	|The matrix file name (plus the table name for HDF5 or OMX files); the directory path is assumed to be the same as for the Roster file
+|field	|The matrix number on the file for the particular variable; for “text-ij,” it is the column number; for “Cube,” it is the Cube matrix number
+|transpose	|If TRUE, DaySim will use the transpose of the matrix that is read in; this indicates that the origin and destination zones for the matrix should be “switched” and the transpose should be used 
+|blend-variable	|This is the variable to use for “short-distance blending;” it is only relevant for the walk, bike, and auto modes, but not for transit; in practice, this should always be set as “distance," which is what the DaySim code assumes
+|blend-path-type	|This is the path type to use for “short-distance blending;" if it is set to “null,” then DaySim assumes that the “blend-path-type” is the same as the “path-type” entry on the same row
+|factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
+|scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
+
+## Skim Parameters
+
+## Summaries
+
+## Trucks 
+This directory contains data and settings for the truck model.
+
+|Name|Description|
+|----|-----------|
+|hhemp|Household and employment data by zone
+|trucks.in|Zones with industrial use allowed
+|district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
+|agshar.in|Agricultural/forestry/fishing employment share in TAZ
+|equipshar.in|Manufacturing (equipment) employment share in TAZ
+|minshar.in|Mining share in TAZ
+|prodshar.in|Manufacturing (products) employment share in TAZ
+|tcushar.in|Transportation/communication/utilities employment share in TAZ
+|whlsshar.in|Wholesale employment share in TAZ
+|const.in|Construction employment in TAZ
+|medium_trucks_ee.in|External-external medium truck trips (2014)
+|medium_trucks_ei.in|External-internal medium truck trips (2014)
+|medium_trucks_ie.in|Internal-external medium truck trips (2014)
+|heavy_trucks_ee.in|External-external heavy truck trips (2014)
+|heavy_trucks_ei.in|External-internal heavy truck trips (2014)
+|heavy_trucks_ie.in|Internal-external heavy truck trips (2014)
+|heavy_trucks_reeb_ee.in|needed?
+|heavy_trucks_reeb_ei.in|needed?
+|heavy_trucks_reeb_ie.in|needed?
+|special_gen_light_trucks.in|Light-truck trips to special generators
+|special_gen_medium_trucks.in|Medium-truck trips to special generators
+|special_gen_heavy_trucks.in|Heavy-truck trips to special generators
+|truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
+|matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
+|matrix_calc_spec.txt|Matrix calculation specifications for Emme module
+|origin_emp_dict.txt|
+|parcels_allowable_lu.txt|
+|truck_emp_dict.txt|
+|truck_gen_calc_dict.txt|
+|truck_matrices_dict.txt|
+|truck_tod_factor_dict.txt|
+|input_skims.txt|
+
+## VDFs
 
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
