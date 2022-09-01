@@ -82,6 +82,22 @@ This sqlite database contains data that generally should not be updated by users
 |daily_counts|Validation|Daily traffic volumes on select routes|
 |district_work_flows|Validation|CTPP flows between districts|
 |enlisted_personnel|Supplemental Trip Model||
+|external_nonwork|Supplemental Trip Model||
+|external_trip_distribution|Supplemental Trip Model||
+|externals_db|Supplemental Trip Model||
+|externals_unadjusted|Supplemental Trip Model||
+|gravity_model_coefficients|Supplemental Trip Model||
+|group_quarters|Supplemental Trip Model||
+|heavy_truck|Supplemental Trip Model||
+|hourly_counts|Validation|Hourly traffic counts for selections of links|
+|ixxi_mode_share|Supplemental Trip Model||
+|jblm_trips|Supplemental Trip Model||
+|job_attractions|Supplemental Trip Model||
+|job_productions|Supplemental Trip Model||
+|job_trip_rates|Supplemental Trip Model||
+|light_rail_Station_boardings|Validation|Observed light rail boarding|
+|light_rail_station_targets|Validation|Sound Transit ridership forecasts|
+||||
 ||||
 ||||
 ||||
