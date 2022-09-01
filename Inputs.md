@@ -4,10 +4,10 @@ The latest model inputs are available on PSRC's FTP site.
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
-* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues. These inputs are external data provided by PSRC.
-* **db**: sqlite database containing a variety of standard inputs and validation data. This will be included in any standard input data provided by PSRC. 
-* **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios and are part of the Soundcast codebase on GitHub.
-* **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data. These inputs are external data provided by PSRC.
+* [**base_year**](https://github.com/psrc/soundcast/wiki/Inputs#base-year-inputs): standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues. These inputs are external data provided by PSRC.
+* [**db**](https://github.com/psrc/soundcast/wiki/Inputs#database-db-inputs): sqlite database containing a variety of standard inputs and validation data. This will be included in any standard input data provided by PSRC. 
+* [**model**](https://github.com/psrc/soundcast/wiki/Inputs#model-inputs): model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios and are part of the Soundcast codebase on GitHub.
+* [**scenario**](https://github.com/psrc/soundcast/wiki/Inputs#scenario-inputs): when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data. These inputs are external data provided by PSRC.
 
 This folder also contains 2 Anaconda virtual environment templates (stored on GitHub) to be used on initial setup of Soundcast. 
 * environment.yml
