@@ -71,7 +71,22 @@ Relevant DaySim configuration parameters:
 * NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
 
 # Database (db) Inputs
-To be added.
+This sqlite database contains data that generally should not be updated by users. Data may be reviewed by making a local connection to the database with Python or a GUI such as [DB Browser for SQLite](https://sqlitebrowser.org/). The table provides a brief overview of the database contents. Note that not all of the tables may be used in the latest version of Soundcast.
+
+|Table Name|Data Type|Description|
+|:----|:----|:----|
+|acs_commute_mode_by_workplace_geog|Validation|ACS commute mode based on workplace location at the tract level|
+|acs_commute_mode_by_home_tract|Validation|ACS commute mode based on home tract|
+|auto_externals|Supplemental Trip Model||
+|base_year_scaling|Soundcast|Household and population totals for 2014 and 2018 provided for scaling|
+|daily_counts|Validation|Daily traffic volumes on select routes|
+|district_work_flows|Validation|CTPP flows between districts|
+|enlisted_personnel|Supplemental Trip Model||
+||||
+||||
+||||
+||||
+||||
 
 # Model Inputs
 
