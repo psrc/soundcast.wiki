@@ -137,6 +137,38 @@ This sqlite database contains data that generally should not be updated by users
 |[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
 |[**vdfs**](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Volume-delay functions|
 
+## Coefficients
+This directory contains 23 files providing coefficients for different DaySim models. The coefficient files are in *.F12 format and can be edited by the user for calibration purposes.
+
+Here is a list of coefficient files in the directory:
+
+|Coefficient File| Model|
+|----------------|------------|
+|[AutoOwnershipModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/AutoOwnershipModel.F12)| Auto ownership model
+|[EscortTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/EscortTourModeModel.F12)| Escort tour mode model
+|[IndividualPersonDayPatternModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/IndividualPersonDayPatternModel.F12)| Individual person day pattern model
+|[IntermediateStopGenerationModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/IntermediateStopGenerationModel.F12)|Intermediate stop generation model
+|[IntermediateStopLocationModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/IntermediateStopGenerationModel.F12)| Intermediate stop location model
+|[OtherHomeBasedTourModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/OtherHomeBasedTourModeModel.F12)|Other home based tour mode model
+|[OtherHomeBasedTourTimeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/OtherHomeBasedTourTimeModel.F12)|Other home based tour time model
+|[OtherTourDestinationModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/OtherTourDestinationModel.F12)|Other tour destination model
+|[PayToParkAtWorkplaceModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/PayToParkAtWorkplaceModel_psrcper1.F12)|Pay to park at workplace model
+|[PersonExactNumberOfToursModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/PersonExactNumberOfToursModel_psrcper1.F12)|Person exact number of tours model
+|[SchoolLocationModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/SchoolLocationModel.F12)|School location model
+|[SchoolTourModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/SchoolTourModeModel.F12)|School tour mode model
+|[SchoolTourTimeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/SchoolTourTimeModel.F12)|School tour time model
+|[TransitPassOwnershipModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/TransitPassOwnershipModel.F12)|Transit pass ownership model
+|[TripModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/TripModeModel.F12)|Trip mode model
+|[TripTimeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/TripTimeModel.F12)|Trip time model
+|[WorkbasedSubtourGenerationModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkBasedSubtourGenerationModel.F12)|Work-based subtour generation model
+|[WorkBasedSubtourModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkBasedSubtourModeModel.F12)|Work-based subtour mode model
+|[WorkBasedSubtourTimeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkBasedSubtourTimeModel.F12)|Work-based subtour time model
+|[WorkLocationModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkLocationModel.F12)|Work location model
+|[WorkTourDestinationModel_psrcper1.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
+|[WorkTourModeModel.F12](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/WorkTourModeModel.F12)|Work tour mode model
+|[WorkTourTimeModel.F12][(https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/](https://github.com/psrc/soundcast/blob/master/inputs/model/coefficients/)WorkTourTimeModel.F12)|Work tour time model
+|||
+
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
 
