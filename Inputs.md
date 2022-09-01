@@ -5,12 +5,17 @@ The latest model inputs are available on PSRC's ftp site.
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
 * **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
+* **db**: sqlite database containing a variety of standard inputs and validation data
 * **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios.
 * **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data.
 
-The following details are discuss these 3 categories separately.
+This folder also contains 2 Anaconda virtual environment templates (stored on GitHub) to be used on initial setup of Soundcast. 
+* environment.yml
+* summary.yml
 
-## Base Year Inputs
+The following details discuss the 3 categories mentioned above in more detail.
+
+# Base Year Inputs
 
 |Name|Description|
 |:----|:-----------|
@@ -18,10 +23,14 @@ The following details are discuss these 3 categories separately.
 |all_streets_nodes.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
 |enlisted_personnel.csv|Zonal count of military personel|
 |[node_index_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2018txt)|Node index file|
+|node_to_node_distance_2018.h5|Pre-computed distances between all-streets network nodes|
 |[parcel_nodes_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2018txt)|Nearest all-street nodes for parcels|
 |survey|2017/2019 combined survey records used for validation and summaries|
 
-## Model Inputs
+# Database (db) Inputs
+To be added.
+
+# Model Inputs
 
 |Name|Description|
 |:----|:-----------|
@@ -30,7 +39,7 @@ The following details are discuss these 3 categories separately.
 |lookup|land use lookup tables for land use types|
 |[**roster**](https://github.com/psrc/soundcast/wiki)|Daysim roster files|
 |[**skim_parameters**](https://github.com/psrc/soundcast/wiki/Inputs#skim_params)|Parameter settings for skimming and assignment|
-|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs|
+|[**summaries**]|Definitions for aggregation summaries|
 |[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
 |[**vdfs**](https://github.com/psrc/soundcast/wiki/Inputs#vdfs)|Volume-delay functions|
 
@@ -39,14 +48,10 @@ Note that scenario inputs should be stored in a standard location for Soundcast 
 
 |Name|Description|
 |:----|:-----------|
-|[**bike**](https://github.com/psrc/soundcast/wiki/Inputs#bikes)|Bike model inputs|
 |[**landuse**](https://github.com/psrc/soundcast/wiki/Inputs#landuse)|Landuse inputs|
 |[**networks**](https://github.com/psrc/soundcast/wiki/Inputs#networks)|Network inputs|
-|[**supplemental**](https://github.com/psrc/soundcast/wiki/Inputs#supplemental)|Supplemental model inputs (external and special generators)|
-|[**trucks**](https://github.com/psrc/soundcast/wiki/Inputs#trucks)|Truck model inputs|
 
-
-## Network
+## Networks
 The following table lists the network-related inputs. When Soundcast is run, network data are copied to `inputs\scenario\networks` and include the following files and folders:
 
 ### Files
@@ -69,7 +74,7 @@ Where the value of x corresponds to increasing assignment periods (1: AM, 2: MD,
 
 
 
-### fares
+### Fares
 The following table lists input files providing transit fares, by transit zones: 
 
 |File|Description|
@@ -100,47 +105,11 @@ Emme-formatted turn transaction files for 5 time periods.
 ### 2018
 The following table lists land-use inputs for a scenario; in the beginning of a model run, these inputs are copied to corresponding directories. 
 
-The `landuse` subdirectory contains files for accessibility calculations:
-
 |File|Description|
 |:----|:----|
 |hh_and_persons.h5|Synthetic person and household data
 |parcels_urbansim.txt|Primary parcel file with all land-use data
 
-### accessibility
-This directory contains input files for parcel accessibility calculations; the accessibility calculations involve generating a buffered parcel file:
-
-|File|Description|
-|:----|:----|
-
-
-In DaySim, it is important to have measures not only of within a particular parcel but also what lies in the area immediately surrounding each parcel. These measures are created by defining a “buffer” area around each parcel and counting what lies inside the buffer. These variables can then be used in DaySim in a way similar to how zonal land use and density variables are used in TAZ-based models, with the advantage that the buffer is defined in exactly the same way for each parcel. The process of calculating buffered variables is called accessibility calculations. 
-
-The buffer variables that DaySim uses include:
-
-* The number of households in the buffer;
-* Employment (number of jobs) in the buffer in various employment sectors;
-* Enrollment in schools in the buffer, segmented by grade schools and colleges;
-* The number of spaces and average price of paid off-street parking in the buffer;
-* The number of transit stops within the buffer (segmented by sub-mode, if relevant);
-* The number of street intersections in the buffer, segmented by 1-node (dead-end or cul-de-sac), 3-node (T-junction), and 4+node intersections
-
-In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
-
-The accessibility process requires all street network (all_streets_links.csv and all_streets_nodes.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
-
-### lu_type.csv
-The file contains land-use type definitions:
-
-|Field|Description|
-|:----|:----|
-|description|Land-use description
-|generic_land_use_type_id|Generic land-use ID
-|land_use_name|Land-use type
-|land_use_type_id|Land-use ID
-|unit_name|Unit: building_sqft or parcel_sqft
-
-## DaySim
 
 ### Primary Parcel File (parcels_urbansim.txt)
 
@@ -196,7 +165,7 @@ Relevant DaySim configuration parameters:
 * NodeIndexPath  (string file name and path)
 * NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-### Node-to-Node Distance File (node_to_node_distance.h5)
+### Node-to-Node Distance File (node_to_node_distance_2018.h5)
 DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
 
 The node to node distance file needs to be updated only when there are significant changes in the all-street network (more or fewer links). As currently the node-to-node distances are created using based on shortest distance path (link length), the link attributes other than length do not matter. PSRC has a process to generate the distance file, so if an updated all-street network is available, the process can be run and an updated distance file can be generated.
