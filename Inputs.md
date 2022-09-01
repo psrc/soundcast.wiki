@@ -104,18 +104,8 @@ The `landuse` subdirectory contains files for accessibility calculations:
 
 |File|Description|
 |:----|:----|
-|distribute_jblm_jobs.csv|File used to distribute jobs across TAZs in the Joint Base Lewis McChord area.
-|parking_costs.csv|Daily and hourly parking costs for parking zones
-|parking_gz.csv|Parking price zone definitions 
 |hh_and_persons.h5|Synthetic person and household data
 |parcels_urbansim.txt|Primary parcel file with all land-use data
-|parcels_military.csv|Military parcel employment in format: parcel_id, taz, employment, x_coord (feet), y_coord (feet)
-|tazdata.in|Zone land-use variables; households by income, employment, group quarter population, college (full-time) enrollment
-|TAZIndex.txt|Lookup for TAZ ID and ordinal value
-
-|File|Description|
-|:----|:----|
-|xtoy.h5|Skims for period x to y hours
 
 ### accessibility
 This directory contains input files for parcel accessibility calculations; the accessibility calculations involve generating a buffered parcel file:
