@@ -169,6 +169,7 @@ Here is a list of coefficient files in the directory:
 |[WorkTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
 
 ## Emissions
+This folder contains vehicle emissions rates which have moved to the soundcast sqlite database in most recent versions. See definitions in the database table above.
 
 ## Intrazonals
 This directory contains files for intrazonal travel time calculations.
@@ -181,11 +182,15 @@ This directory contains files for intrazonal travel time calculations.
 
 
 ## Lookup
+This directory contains a variety of a lookup data tables, often used for legacy summaries. Many are no longer used. User should refer instead to data tables in the soundcast sqlite database for validation and observed data.
 
 ## Roster
-The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
+This directory contains mode and path type roster files that relates Daysim to assignment skims. Additionally, due to hard-coded limitations in Daysim, **skim outputs for each time-of-day assignment period are located within this folder in h5 format.**
 
-The file is a CSV file with a header record.
+Both the roster and roster combination files described below are generated from the CSV files in the ~inputs\model\roster\templates~ directory. These files are built dynamically based on model settings defined in `input_configuration.py` and `emme_configuration.py`. This allows users to add or remove certain modes like TNCs and AVs through a single configuration setting, without making multiple changes throughout the model setup. Please note that if any changes are made to these files, they must be made to those in the templates directory, which will overwrite and CSVs in the higher level directory (`inputs\model\roster`).
+
+### Roster File (psrc_roster.csv)
+The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. The file is a CSV file with a header record.
 
 |Field	      |Description|
 |:------      | :---------|
@@ -205,49 +210,95 @@ The file is a CSV file with a header record.
 |factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
 |scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
 
+
+### DaySim Roster Combinations File (psrc-roster.combinations.csv)
+The roster combinations file is used with the Roster file to determine which mode-path type combinations are valid in the Roster file. A “path type” is essentially a “submode” in DaySim, such as tolled versus nontolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the nine modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and seven rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
+
+Here is an example of the file:
+
+|#	        |Walk	|Bike	|SOV	|HOV2	|HOV3	|Transit |Park-and-Ride	|School Bus|Other|
+|---------------|-------|-------|-------|-------|-------|--------|-------|-------|------|
+|Full-Network	|TRUE	|TRUE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|TRUE	|FALSE
+|No-Tolls	|FALSE	|FALSE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|FALSE	|FALSE
+|Local-Bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|Light-Rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|Premium-Bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|Commuter-Rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+|Ferry	        |FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
+
+
 ## Skim Parameters
+This directory contains settings for skimming and assignment with multiple directories. The directory location and function of each file is noted below:
+
+|Folder|File|Description|
+|----|------|-------|
+|auto|attribute_based_skim.json||
+|auto|path_based_assignment.json||
+|auto|path_based_generalized_cost.json||
+|auto|path_based_volume.json||
+|lookup|demand_crosswalk_ab_4k_dictionary.json||
+|lookup|intrazonal_dictionary.json||
+|lookup|link_calculation.json||
+|lookup|time_of_day.txt||
+|lookup|time_of_day_crosswalk_ab_4k_dictionary.json||
+|lookup|time_of_day_crosswalk_ab_4k_dictionary.json||
+|nonmotor|bike_assignment.json||
+|nonmotor|bike_network_setup.json||
+|nonmotor|bike_skim_setup.json||
+|nonmotor|bike_walk_assignment.json||
+|nonmotor|bike_walk_matrix_dict.json||
+|templates|demand_matrix_dictionary_template.txt||
+|templates|matrix_balancing_spec.json||
+|templates|matrix_calc_spec.json||
+|templates|matrix_calculation.json||
+|templates|node_calculation.json||
+|templates|transit_line_calculation.json||
+|templates|user_class_template.json||
+|transit|extended_transit_assignment_bus.json||
+|transit|extended_transit_assignment_commuter_rail.json||
+|transit|extended_transit_assignment_ferry.json||
+|transit|extended_transit_assignment_light_rail.json||
+|transit|extended_transit_assignment_passenger_ferry.json||
+|transit|transit_fare_dictionary.json||
+|transit|transit_fare_dictionary_old.json||
+|transit|transit_line_definition.json||
+|transit|transit_path_analysis.json||
+|transit|transit_skim_aggregate_matrix_names.json||
+|transit|transit_skim_setup_bus.json||
+|transit|transit_skim_setup_commuter_rail.json||
+|transit|transit_skim_setup_ferry.json||
+|transit|transit_skim_setup_light_rail.json||
+|transit|transit_skim_setup_passenger_ferry.json||
+
+These files are available in the skim_parameters root:
+File|Description|
+|----|------|
+|demand_matrix_dictionary.txt||
+|emme_bank_dimensions.json||
+|skim_template.py||
+|user_classes.json||
 
 ## Summaries
+This folder contains files necessary to produce summaries, particularly the various aggregations produced on Daysim outputs.
+
+File|Description|
+|----|------|
+|agg_expressions.csv|Aggregation definitions|
+|geography_lookup.csv|Intermediate calculations to join data by geography|
+|variables.csv|Intermediate variable definitions|
+
 
 ## Trucks 
 This directory contains data and settings for the truck model.
 
 |Name|Description|
 |----|-----------|
-|hhemp|Household and employment data by zone
-|trucks.in|Zones with industrial use allowed
-|district19_ga.ens|Zone partions: ga01(Bellevue), ga02(Kirkland), ga03(Redmond), ga04(Bellevue Fringe), ga05(Kirkland Fringe), ga06(Redmond Fringe), ga07(External), ga08(External Stations), ga09(Park and Ride)
-|agshar.in|Agricultural/forestry/fishing employment share in TAZ
-|equipshar.in|Manufacturing (equipment) employment share in TAZ
-|minshar.in|Mining share in TAZ
-|prodshar.in|Manufacturing (products) employment share in TAZ
-|tcushar.in|Transportation/communication/utilities employment share in TAZ
-|whlsshar.in|Wholesale employment share in TAZ
-|const.in|Construction employment in TAZ
-|medium_trucks_ee.in|External-external medium truck trips (2014)
-|medium_trucks_ei.in|External-internal medium truck trips (2014)
-|medium_trucks_ie.in|Internal-external medium truck trips (2014)
-|heavy_trucks_ee.in|External-external heavy truck trips (2014)
-|heavy_trucks_ei.in|External-internal heavy truck trips (2014)
-|heavy_trucks_ie.in|Internal-external heavy truck trips (2014)
-|heavy_trucks_reeb_ee.in|needed?
-|heavy_trucks_reeb_ei.in|needed?
-|heavy_trucks_reeb_ie.in|needed?
-|special_gen_light_trucks.in|Light-truck trips to special generators
-|special_gen_medium_trucks.in|Medium-truck trips to special generators
-|special_gen_heavy_trucks.in|Heavy-truck trips to special generators
-|truck_operating_costs.in|Truck operating cost (cents per mile) by truck type
-|matrix_balancing_spec.txt|Matrix balancing specifications for Emme module
-|matrix_calc_spec.txt|Matrix calculation specifications for Emme module
-|origin_emp_dict.txt|
-|parcels_allowable_lu.txt|
-|truck_emp_dict.txt|
-|truck_gen_calc_dict.txt|
-|truck_matrices_dict.txt|
-|truck_tod_factor_dict.txt|
 |input_skims.txt|
+|truck_distances.ens|
+|truck_matrices.csv|
 
 ## VDFs
+Volume-delay functions by time of day.
 
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
