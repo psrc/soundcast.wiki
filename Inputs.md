@@ -4,7 +4,7 @@ The latest model inputs are available on PSRC's ftp site.
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
-* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2014. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
+* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
 * **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios.
 * **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data.
 
@@ -14,25 +14,12 @@ The following details are discuss these 3 categories separately.
 
 |Name|Description|
 |:----|:-----------|
-|ObservedTravelTimes.xlsx||
-|all_streets_links_2014.csv|All street network links in format: from_node, to_node, length
-|all_streets_nodes_2014.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
-|bike_count_link.csv|Observed bike data|
+|all_streets_links.csv|All street network links in format: from_node, to_node, length
+|all_streets_nodes.csv|All street nodes in format: node_id, x_coord (feet), y_coord (feet)
 |enlisted_personnel.csv|Zonal count of military personel|
-|loop_counts_2014.csv||
-|[node_index_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2014txt)|Node index file|
-|observed_daily_counts.csv|2014 daily count totals|
-|observed_screenline_volumes.json|2014 screenline volumes|
-|observed_travel_times.json|2014 observed travel time times on highways and arterials|
-|[parcel_nodes_2014.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2014txt)|Nearest all-street nodes for parcels|
-|parking_gz.csv|Regions ("ensembles") that define different parking cost areas|
-|psrc_node_node_index.dat|Input for accessibility calculations|
-|psrc_parcel_nodes.dat|2014 network node information, used for accessibility calculations|
-|[psrc_worker_ixxifractions.dat](https://github.com/psrc/soundcast/wiki/Inputs#ixxi-worker-fractions-psrc_worker_ixxifractionsdat)|Zone-based shares of workers who are in-commuting and out-commuting| 
-|screenline_count_ids.txt|2014 Observed counts on screenlines|
-|screenline_dict.json|Lookup between screenline IDs and locations|
-|taz2010.geojson|TAZ mapping file in geojson format|
-|transit_agency_dict.json||
+|[node_index_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2018txt)|Node index file|
+|[parcel_nodes_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2018txt)|Nearest all-street nodes for parcels|
+
 
 ## Model Inputs
 
@@ -110,7 +97,7 @@ Emme-formatted turn transaction files for 5 time periods.
 
 ## Land Use
 
-### 2014
+### 2018
 The following table lists land-use inputs for a scenario; in the beginning of a model run, these inputs are copied to corresponding directories. 
 
 The `landuse` subdirectory contains files for accessibility calculations:
@@ -150,7 +137,7 @@ The buffer variables that DaySim uses include:
 
 In addition, DaySim also uses the distance from the parcel centroid to the nearest transit stop (by transit sub-mode, if relevant), as well as the distance to the nearest open space area while simulating models.
 
-The accessibility process requires all street network (all_streets_links_2014.csv and all_streets_nodes_2014.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
+The accessibility process requires all street network (all_streets_links.csv and all_streets_nodes.csv) inputs to determine parcel to parcel, parcel to intersection and parcel to transit stop distance. The process calculates buffer variables for a parcel by summing landuse variables of all parcels within a certain buffer distance of the particular parcel. The all-street network is generally denser than the EMME highway network. The all-street network can be updated when there are significant changes in the network (more or fewer links). As the accessibility calculations use only link length (distance), the other link or node attributes do not matter. 
 
 ### lu_type.csv
 The file contains land-use type definitions:
@@ -206,7 +193,7 @@ The accessibility calculations use this parcel file and produce a buffered parce
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
 
-### Node Index File (node_index_2014.txt)
+### Node Index File (node_index_2018.txt)
 This file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
@@ -219,7 +206,7 @@ Relevant DaySim configuration parameters:
 * NodeIndexPath  (string file name and path)
 * NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
-### Node-to-Node Distance File (node_to_node_distance_2014.h5)
+### Node-to-Node Distance File (node_to_node_distance.h5)
 DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
 
 The node to node distance file needs to be updated only when there are significant changes in the all-street network (more or fewer links). As currently the node-to-node distances are created using based on shortest distance path (link length), the link attributes other than length do not matter. PSRC has a process to generate the distance file, so if an updated all-street network is available, the process can be run and an updated distance file can be generated.
@@ -236,7 +223,7 @@ Relevant DaySim configuration parameters:
 * NodeDistancesPath  (string file name and path)
 * NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
 
-### Parcel-to-Nodes File (parcel_nodes_2014.txt)
+### Parcel-to-Nodes File (parcel_nodes_2018.txt)
 This file is ASCII delimited with a header record.
 
 |Field	        |Valid Values	|Description|
