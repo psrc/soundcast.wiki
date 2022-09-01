@@ -19,7 +19,7 @@ The following details are discuss these 3 categories separately.
 |enlisted_personnel.csv|Zonal count of military personel|
 |[node_index_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#node-index-file-node_index_2018txt)|Node index file|
 |[parcel_nodes_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2018txt)|Nearest all-street nodes for parcels|
-
+|survey|2017/2019 combined survey records used for validation and summaries|
 
 ## Model Inputs
 
