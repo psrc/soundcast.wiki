@@ -27,6 +27,49 @@ The following details discuss the 3 categories mentioned above in more detail.
 |[parcel_nodes_2018.txt](https://github.com/psrc/soundcast/wiki/Inputs#parcel-to-nodes-file-parcel_nodes_2018txt)|Nearest all-street nodes for parcels|
 |survey|2017/2019 combined survey records used for validation and summaries|
 
+
+### Parcel-to-Nodes File (parcel_nodes_2018.txt)
+This file is ASCII delimited with a header record.
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|parcelid	|1-9999999	|The parcel ID number; this file must have the same number of records as the raw parcel file, with the parcel IDs in the same order
+|node_id	|1-999999999	|The ID of the nearest all-streets network node; this is an integer that does not need to be unique in this file (two or more parcels may share the same nearest node.)  
+
+Relevant DaySim configuration parameters:
+* RawParcelNodePath  (string file name and path)
+* RawParcelNodeDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+### Node Index File (node_index_2018.txt)
+This file is ASCII delimited with a header record.
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
+|FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
+|LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
+
+Relevant DaySim configuration parameters:
+* NodeIndexPath  (string file name and path)
+* NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
+### Node-to-Node Distance File (node_to_node_distance_2018.h5)
+DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
+
+The node to node distance file needs to be updated only when there are significant changes in the all-street network (more or fewer links). As currently the node-to-node distances are created using based on shortest distance path (link length), the link attributes other than length do not matter. PSRC has a process to generate the distance file, so if an updated all-street network is available, the process can be run and an updated distance file can be generated.
+
+This file is in HDF5 format.
+
+|Field	        |Valid values	|Description|
+|:------        | :--------------:| :---------|
+|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file
+|BNodeID	|1-9999999	|The BNode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file; the file should be sorted first by ANodeID and then by BNodeID within ANodeID
+|Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
+
+Relevant DaySim configuration parameters:
+* NodeDistancesPath  (string file name and path)
+* NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
+
 # Database (db) Inputs
 To be added.
 
@@ -71,9 +114,6 @@ Extra attributes are available for each aggregate time of day assignment (AM, PM
 
 Where the value of x corresponds to increasing assignment periods (1: AM, 2: MD, etc.). Each link attribute file contains a set of attributes available in Emme, including information about facility type, county location, corresponding observed count IDs, corridor flags, upslope (for bikes), biek facility types, and tolls.
 
-
-
-
 ### Fares
 The following table lists input files providing transit fares, by transit zones: 
 
@@ -100,6 +140,44 @@ Emme-formatted transit line segment information for the 4 time periods in which 
 ### Turns
 Emme-formatted turn transaction files for 5 time periods. 
 
+### Park-and-Ride Nodes (p_r_Nodes.csv)
+
+This file is for park and ride lot/path choice in DaySim. This file is an ASCII delimited file with a header record. 
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|Node_ID	|1-9999999	|The park-and-ride node ID number; values must be unique positive integers, in ascending order
+|Zone_ID	|1-9999999	|The zone that the lot is associated in; must be a zone ID present in the raw zone file; may be either an internal (destination-eligible zone) or a special park-and-ride zone that allows more accurate zone-to-zone skims for park and ride  
+|xcoord	        |1–9999999	|The x coordinate of the lot, in integer-length units (typically SPF)   
+|ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length units (typically SPF)   
+|capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
+|cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
+
+Relevant DaySim configuration parameters:
+* RawParkAndRideNodePath  (string file name and path)
+* RawParkAndRidePathDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+* ShouldReadParkAndRideNodeSkim (if true, DaySim will get park and ride mode LOS from zone-to-zone skims listed in the Roster, rather than using lot/path choice)
+* MaximumMilesToDriveToParkAndRide (to save run time, a limit on the drive search radius for park-and-ride lot/path choice)
+* MaximumRatioDriveToParkAndRdieVersusDriveToDestination (to save run time and avoid illogical lot choices, a limit on the ratio of the drive access distance to park-and-ride and the drive access distance to the final destination)
+
+### Zone File (TAZIndex.txt)
+This file indicates to DaySim which zone numbers are valid. If there are gaps in the zone numbering (unused zone numbers), then this file is used to set up a mapping from the nominal zone numbers to an internal zone numbering that is used to reduce the amount of memory required to save zone-to-zone skim matrices.
+
+The file is ASCII delimited with a header record.
+
+|Field	        |Valid Values	|Description|
+|:------        | :--------------:| :---------|
+|Zone_ID	|1 – 9999999	|The zone ID number used in the network software that produces skims; values must be unique positive integers, in ascending order.
+|Zone_ordinal	|1 – 9999999	 |A zone index number internal to DaySim, which is mapped to Zone_id; values must be unique positive integers in ascending order; values will generally begin at 1 with no gaps in numbering, although gaps are allowed 
+|Dest_eligible	|0 or 1	|A binary variable indicating whether or not a zone is eligible as a destination in Daysim; zones that are not eligible as destinations include external zones or special park-and-ride lot zones 
+|External	|0 – 99	|This variable was originally used as a binary variable to indicate external zones, but was not used in the DaySim code; it is now used to indicate a district mapping of the zones; including district mapping is optional and only necessary if ODShadowPricing is used or if there are other region-specific variables that are district-based
+|xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
+|ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
+
+Relevant DaySim configuration parameters include the following:
+* RawZonePath  (string file name and path)
+* RawZoneDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
+
 ## Land Use
 
 ### 2018
@@ -109,7 +187,6 @@ The following table lists land-use inputs for a scenario; in the beginning of a 
 |:----|:----|
 |hh_and_persons.h5|Synthetic person and household data
 |parcels_urbansim.txt|Primary parcel file with all land-use data
-
 
 ### Primary Parcel File (parcels_urbansim.txt)
 
@@ -152,102 +229,6 @@ The accessibility calculations use this parcel file and produce a buffered parce
 * UseShortDistanceCircuityMeasures (set True if circuity measures are available on the parcel file; the NodeToNodeMeasures setting takes precedence over this one)
 * MaximumBlendingDistance (the maximum distance, in miles, to which the short-distance measures are used to adjust zone-to-zone skim-based travel times) 
 
-### Node Index File (node_index_2018.txt)
-This file is ASCII delimited with a header record.
-
-|Field	        |Valid values	|Description|
-|:------        | :--------------:| :---------|
-|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
-|FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
-|LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
-
-Relevant DaySim configuration parameters:
-* NodeIndexPath  (string file name and path)
-* NodeIndexDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
-
-### Node-to-Node Distance File (node_to_node_distance_2018.h5)
-DaySim is designed to take advantage of more accurate distances for short distance on-street trips than are available from the TAZ-to-TAZ road network skims. These more accurate shortest-path node-to-node distances are calculated from an “All Streets Network” which is a network (as the name indicates) that consists of all the streets in the model region. A typical model network would only consist of freeways, expressways, and major and minor arterials.  This coarser network cannot accurately represent the accessibility between small geographies such as parcels. These short distance microzone-level impedances are most important for non-motorized trips such as bike and walk trips. Thus, facilities such a freeways and expressways, freeway ramps, and other facilities that are not available to non-motorized modes are excluded from the all-streets based network path building.  In addition, short driveways (if present) are also typically dropped from the all-streets network in order to reduce the computation burden.  The modified all streets network is then used to generate node-to-node shortest path distance. These short distance impedances are directly used by the Daysim choice models, in conjunction with more typical TAZ-based impedances. 
-
-The node to node distance file needs to be updated only when there are significant changes in the all-street network (more or fewer links). As currently the node-to-node distances are created using based on shortest distance path (link length), the link attributes other than length do not matter. PSRC has a process to generate the distance file, so if an updated all-street network is available, the process can be run and an updated distance file can be generated.
-
-This file is in HDF5 format.
-
-|Field	        |Valid values	|Description|
-|:------        | :--------------:| :---------|
-|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file
-|BNodeID	|1-9999999	|The BNode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file; the file should be sorted first by ANodeID and then by BNodeID within ANodeID
-|Distance	|1-999999999	|The node-node shortest-path distance, in length units (typically feet)  
-
-Relevant DaySim configuration parameters:
-* NodeDistancesPath  (string file name and path)
-* NodeDistancesDelimiter  (ASCII code, 9=tab, 32=space, 44=comma, 0=binary)
-
-### Parcel-to-Nodes File (parcel_nodes_2018.txt)
-This file is ASCII delimited with a header record.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|parcelid	|1-9999999	|The parcel ID number; this file must have the same number of records as the raw parcel file, with the parcel IDs in the same order
-|node_id	|1-999999999	|The ID of the nearest all-streets network node; this is an integer that does not need to be unique in this file (two or more parcels may share the same nearest node.)  
-
-Relevant DaySim configuration parameters:
-* RawParcelNodePath  (string file name and path)
-* RawParcelNodeDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
-
-
-### Park-and-Ride Nodes (p_r_Nodes.csv)
-
-This file is for park and ride lot/path choice in DaySim. This file is an ASCII delimited file with a header record. 
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Node_ID	|1-9999999	|The park-and-ride node ID number; values must be unique positive integers, in ascending order
-|Zone_ID	|1-9999999	|The zone that the lot is associated in; must be a zone ID present in the raw zone file; may be either an internal (destination-eligible zone) or a special park-and-ride zone that allows more accurate zone-to-zone skims for park and ride  
-|xcoord	        |1–9999999	|The x coordinate of the lot, in integer-length units (typically SPF)   
-|ycoord	        |1–9999999	|The y coordinate of the lot, in integer-length units (typically SPF)   
-|capacity	|0–9999999	|The number of parking spaces in the lot. A value of 0 makes the lot unavailable as a choice option, but can be useful for including a lot as a placeholder for future/alternative scenarios   
-|cost	        |0–9999999	|The daily parking cost for the lot, in hundredths of monetary units (typically this is cents)  
-
-Relevant DaySim configuration parameters:
-* RawParkAndRideNodePath  (string file name and path)
-* RawParkAndRidePathDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
-* ShouldReadParkAndRideNodeSkim (if true, DaySim will get park and ride mode LOS from zone-to-zone skims listed in the Roster, rather than using lot/path choice)
-* MaximumMilesToDriveToParkAndRide (to save run time, a limit on the drive search radius for park-and-ride lot/path choice)
-* MaximumRatioDriveToParkAndRdieVersusDriveToDestination (to save run time and avoid illogical lot choices, a limit on the ratio of the drive access distance to park-and-ride and the drive access distance to the final destination)
-
-### IXXI Worker Fractions (psrc_worker_ixxifractions.dat)
-This is a file that DaySim uses for the work location model. This is the file that is used to set the percentage of workers living in each zone that work outside the region and the percentage of jobs in each zone that are filled by workers living outside the region.  DaySim does not select a usual workplace or simulate internal home-work tours for the I-X fraction of workers, and makes the X-I fraction of jobs unavailable as usual work locations for regional residents. Both fractions tend to be larger toward the edges of modeled regions.
-
-The file is an ASCII delimited file with optional header.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Zone_ID	|1-9999999	|The zone ID number; values must be unique positive integers, in ascending order; there must be the same number of records in the same order as in the raw zone file
-|ix_frac	|0.00 – 1.00	|The fraction of workers living in the zone that have a usual work location outside the modeled region (not in a destination-eligible zone)  
-|xi_frac	|0.00 – 1.00	|The fraction of jobs in the zone that are filled by workers living outside of the region (not in a destination-eligible zone)  
-
-The relevant DaySim configuration parameters are:
-* IxxiPath  (string file name and path)
-* IxxiDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
-* IxxiFirstLineIsHeader (if true, DaySim requires a header record)
-
-### Zone File (TAZIndex.txt)
-This file indicates to DaySim which zone numbers are valid. If there are gaps in the zone numbering (unused zone numbers), then this file is used to set up a mapping from the nominal zone numbers to an internal zone numbering that is used to reduce the amount of memory required to save zone-to-zone skim matrices.
-
-The file is ASCII delimited with a header record.
-
-|Field	        |Valid Values	|Description|
-|:------        | :--------------:| :---------|
-|Zone_ID	|1 – 9999999	|The zone ID number used in the network software that produces skims; values must be unique positive integers, in ascending order.
-|Zone_ordinal	|1 – 9999999	 |A zone index number internal to DaySim, which is mapped to Zone_id; values must be unique positive integers in ascending order; values will generally begin at 1 with no gaps in numbering, although gaps are allowed 
-|Dest_eligible	|0 or 1	|A binary variable indicating whether or not a zone is eligible as a destination in Daysim; zones that are not eligible as destinations include external zones or special park-and-ride lot zones 
-|External	|0 – 99	|This variable was originally used as a binary variable to indicate external zones, but was not used in the DaySim code; it is now used to indicate a district mapping of the zones; including district mapping is optional and only necessary if ODShadowPricing is used or if there are other region-specific variables that are district-based
-|xcoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
-|ycoord	|1 – 9999999	|This variable is optional and only needed if transit stop areas are used for transit skims; the x coordinate of the zone centroid, in integer length units (typically SPF)   
-
-Relevant DaySim configuration parameters include the following:
-* RawZonePath  (string file name and path)
-* RawZoneDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
 ### Synthetic Population (hh_and_persons.h5)
 
@@ -325,6 +306,7 @@ Relevant DaySim configuration parameters:
 
 
 
+
 ### DaySim Roster File (psrc_roster.csv)
 The roster file is a convenient and flexible way to define which skim matrices are used for all modes/path types and level-of-service (LOS) variables for all times of day. 
 
@@ -348,52 +330,6 @@ The file is a CSV file with a header record.
 |factor	|A factor to be applied to the matrix (e.g., 20 to turn walk distance to time); if null, then factor is 1
 |scaling	|If TRUE, matrix is scaled by 100 before being stored as a 2-byte integer; BIN matrices are assumed to already be scaled
 
-### DaySim Roster Combinations File (psrc-roster.combinations.csv)
-The roster combinations file is used with the Roster file to determine which mode-path type combinations are valid in the Roster file. A “path type” is essentially a “submode” in DaySim, such as tolled versus nontolled networks for auto modes or local bus versus light rail (plus optional bus) networks for transit. The file has columns that enumerate the nine modes used in the current model system (walk, bike, SOV, HOV2, HOV3, transit, park-and-ride, school-bus, and other) and seven rows that enumerate the path types currently used (full-network, no-tolls, local-bus, light-rail, premium-bus, commuter rail, ferry). The cells are TRUE for valid combinations within DaySim and FALSE otherwise.
-
-Here is an example of the file:
-
-|#	        |Walk	|Bike	|SOV	|HOV2	|HOV3	|Transit |Park-and-Ride	|School Bus|Other|
-|---------------|-------|-------|-------|-------|-------|--------|-------|-------|------|
-|Full-Network	|TRUE	|TRUE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|TRUE	|FALSE
-|No-Tolls	|FALSE	|FALSE	|TRUE	|TRUE	|TRUE	|FALSE	 |FALSE	|FALSE	|FALSE
-|Local-Bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
-|Light-Rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
-|Premium-Bus	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
-|Commuter-Rail	|FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
-|Ferry	        |FALSE	|FALSE	|FALSE	|FALSE	|FALSE	|TRUE	 |TRUE	|FALSE	|FALSE
-
-### Coefficients
-This directory contains 23 files providing coefficients for different DaySim models. The coefficient files are in *.F12 format and can be edited by the user for calibration purposes.
-
-Here is a list of coefficient files in the directory:
-
-|Coefficient File| Model|
-|----------------|------------|
-|[AutoOwnershipModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/AutoOwnershipModel_psrcper1.F12)| Auto ownership model
-|[EscortTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/EscortTourModeModel.F12)| Escort tour mode model
-|[IndividualPersonDayPatternModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/IndividualPersonDayPatternModel.F12)| Individual person day pattern model
-|[IntermediateStopGenerationModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/IntermediateStopGenerationModel_psrcper1.F12)|Intermediate stop generation model
-|[IntermediateStopLocationModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/IntermediateStopGenerationModel_psrcper1.F12)| Intermediate stop location model
-|[OtherHomeBasedTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/OtherHomeBasedTourModeModel.F12)|Other home based tour mode model
-|[OtherHomeBasedTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/OtherHomeBasedTourTimeModel.F12)|Other home based tour time model
-|[OtherTourDestinationModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/OtherTourDestinationModel.F12)|Other tour destination model
-|[PayToParkAtWorkplaceModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/PayToParkAtWorkplaceModel_psrcper1.F12)|Pay to park at workplace model
-|[PersonExactNumberOfToursModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/PersonExactNumberOfToursModel_psrcper1.F12)|Person exact number of tours model
-|[SchoolLocationModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/SchoolLocationModel.F12)|School location model
-|[SchoolTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/SchoolTourModeModel.F12)|School tour mode model
-|[SchoolTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/SchoolTourTimeModel.F12)|School tour time model
-|[TransitPassOwnershipModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/TransitPassOwnershipModel.F12)|Transit pass ownership model
-|[TripModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/TripModeModel.F12)|Trip mode model
-|[TripTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/TripTimeModel.F12)|Trip time model
-|[WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkbasedSubtourGenerationCoefficients_SACOG-v1.5.F12)|Work-based subtour generation model
-|[WorkBasedSubtourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkBasedSubtourModeModel.F12)|Work-based subtour mode model
-|[WorkBasedSubtourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkBasedSubtourTimeModel.F12)|Work-based subtour time model
-|[WorkLocationModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkLocationModel.F12)|Work location model
-|[WorkTourDestinationModel_psrcper1.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourDestinationModel_psrcper1.F12)|Work tour destination model
-|[WorkTourModeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourModeModel.F12)|Work tour mode model
-|[WorkTourTimeModel.F12](https://github.com/psrc/soundcastInputs/blob/master/inputs/coefficients/WorkTourTimeModel.F12)|Work tour time model
-|||
 
 ### Shadow Pricing
 This directory contains "shadow_pricing.txt" file. This file, if `should_build_shadow_price` is set to `False`, is used as a starting point for shadow prices in order to obtain stable results. Fixed starting shadow prices is also helpful in replicating an activity-based run with the same inputs. The shadow prices are intermediate outputs of a DaySim run. In absence of initial shadow prices, set `should_build_shadow_price` is to `False` and the model will create shadow prices from scratch. The shadow prices should be built from scratch when the model is run with new sets of inputs. Once a model run produces satisfactory results, the shadow prices from that run can be used as starting shadow prices to future runs get stable results.
