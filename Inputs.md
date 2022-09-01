@@ -97,12 +97,32 @@ This sqlite database contains data that generally should not be updated by users
 |job_trip_rates|Supplemental Trip Model||
 |light_rail_Station_boardings|Validation|Observed light rail boarding|
 |light_rail_station_targets|Validation|Sound Transit ridership forecasts|
-||||
-||||
-||||
-||||
-||||
-||||
+|mode_choice_parameters|Supplemental Trip Model||
+|observed_auto_ownership_acs_block_group|Validation||
+|observed_bike_volumes|Validation||
+|observed_corridor_speeds|Validation||
+|observed_external_volumes|Validation||
+|observed_screenline_volumes|Validation||
+|observed_transit_boardings|Validation||
+|parcel_2014_geography|||
+|pracel_2018_geography|||
+|parking_costs|||
+|parking_zones|||
+|psrc_zones|||
+|rate_adjustments|||
+|running_emission_rates|||
+|running_emission_rates_by_veh_type|||
+|seatac|||
+|special_generators|||
+|start_emission_rates|||
+|start_emission_rates_by_veh_type|||
+|taz_geography|||
+|time_of_day_factors|||
+|trip_rates|||
+|truck_inputs|||
+|truck_operating_costs|||
+|truck_time_of_day_factors|||
+|vehicle_population|Emissions Model|Vehicles registered by type (light, medium, heavy) and county|
 
 # Model Inputs
 
