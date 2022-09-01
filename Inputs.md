@@ -1,19 +1,19 @@
-The latest model inputs are available on PSRC's ftp site.
+The latest model inputs are available on PSRC's FTP site.
 * [Download SoundCast Inputs](https://file.ac/1-nYZD6cpys/)
 
 
 The following table lists the directories and files in the `inputs` folder under the model directory root. Inputs are separated into the following directories:
 
-* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues.  
-* **db**: sqlite database containing a variety of standard inputs and validation data
-* **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios.
-* **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data.
+* **base_year**: standard inputs that are updated only when the base year is adjusted. The current base year is 2018. Some future inputs pivot off base year data, using annualized growth (e.g., external trips). These change only when new model release versions are issues. These inputs are external data provided by PSRC.
+* **db**: sqlite database containing a variety of standard inputs and validation data. This will be included in any standard input data provided by PSRC. 
+* **model**: model assumptions like coefficient values, parameters, and lookup tables. These generally do not change across model years and scenarios and are part of the Soundcast codebase on GitHub.
+* **scenario**: when a model run is started, a scenario folder is generated and populated with inputs copied from a location as specified in the input_configuration file. (This folder does not show up before initiating a model run.) Inputs in this folder are scenario specific and include network and various land use data. These inputs are external data provided by PSRC.
 
 This folder also contains 2 Anaconda virtual environment templates (stored on GitHub) to be used on initial setup of Soundcast. 
 * environment.yml
 * summary.yml
 
-The following details discuss the 3 categories mentioned above in more detail.
+The following details discuss the 4 input categories mentioned above in more detail.
 
 # Base Year Inputs
 
@@ -45,7 +45,7 @@ This file is ASCII delimited with a header record.
 
 |Field	        |Valid values	|Description|
 |:------        | :--------------:| :---------|
-|ANodeID	|1-9999999	|The ANode ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
+|ANodeID	|1-9999999	|The A-Node ID, from the all-streets network; for efficiency, there should be a node present in the ParcelNode file 
 |FirstRecord	|1-999999999	|The position in the NodeNodeDistances file for the first record with ANodeID as the A node
 |LastRecord	|1-999999999	|The position in the NodeNodeDistances file for the last record with ANodeID as the A node (LastRecord >= FirstRecord)
 
