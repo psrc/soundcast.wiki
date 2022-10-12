@@ -1,3 +1,5 @@
 ## Daysim crashes
 1. If you **download the zipped file** from PSRC's ftp site, make sure that the unzipped file has full-control permissions.  Otherwise, your computer may consider the file a security threat.
-2. In the input configuration file, the setting **run_daysim_zone_inputs should be set to False,** unless you are running the base year.
+
+## Emme issues
+EMME installation path has to be placed on the top of the system PATH variable. See [Bellevue's install details] (https://github.com/bellevuewa/BKRCast/wiki/BKRCast-Setup-Anaconda3) for reference.
