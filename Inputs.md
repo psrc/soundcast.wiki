@@ -340,7 +340,17 @@ The following table lists input files providing transit fares, by transit zones:
 |transit_fare_zones.grt| Transit fare zones: gt1 (seattle ride free), gt2 (seattle), gt3 (king county), gt4 (everett transit), gt5 (snohomish county), gt6 (pierce county), gt7 (kitsap county), gt8 (kitsap - walk to ferry)
 
 ### Roadway
-Emme-formatted transaction file for all network links and nodes, for 5 aggregate assignment periods
+Emme-formatted transaction file for all network links and nodes, for 5 aggregate assignment periods. These files include nodes at the top of the file followed by link information.
+
+|Variable|Description|
+|:----|:------|
+|Type|Flag used to identify links with observed counts or screenlines|
+|Lan|Number of lanes|
+|VDF|Volume delay function type|
+|Data1|Roadway Capacity in Vehicle per Hour|
+|Data2|Speed Limit|
+|Data3|Volume delay function type|
+
 
 ### Shape
 Emme-formatted files that incorporate link geometry for 5 time periods
