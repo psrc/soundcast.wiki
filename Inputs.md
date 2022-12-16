@@ -347,7 +347,7 @@ Emme-formatted transaction file for all network links and nodes, for 5 aggregate
 |Type|Flag used to identify links with observed counts or screenlines|
 |Lan|Number of lanes|
 |VDF|Volume delay function type|
-|Data1/ul1|Roadway Capacity in Vehicle per Hour|
+|Data1/ul1|Roadway Capacity in Vehicles per Hour|
 |Data2/ul2|Speed Limit|
 |Data3/ul3|Facility Type|
 
