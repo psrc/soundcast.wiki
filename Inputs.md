@@ -349,7 +349,7 @@ Emme-formatted transaction file for all network links and nodes, for 5 aggregate
 |VDF|Volume delay function type|
 |Data1|Roadway Capacity in Vehicle per Hour|
 |Data2|Speed Limit|
-|Data3|Volume delay function type|
+|Data3|Facility Type|
 
 
 ### Shape
