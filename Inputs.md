@@ -347,10 +347,20 @@ Emme-formatted transaction file for all network links and nodes, for 5 aggregate
 |Type|Flag used to identify links with observed counts or screenlines|
 |Lan|Number of lanes|
 |VDF|Volume delay function type|
-|Data1|Roadway Capacity in Vehicle per Hour|
-|Data2|Speed Limit|
-|Data3|Facility Type|
+|Data1/ul1|Roadway Capacity in Vehicle per Hour|
+|Data2/ul2|Speed Limit|
+|Data3/ul3|Facility Type|
 
+Facility types are defined as follows:
+|Value|Description|
+|:----|:------|
+|0|Ferry, bike, walk|
+|1|Freeway|
+|2|Expressway|
+|3|Urban 2-way arterials|
+|4|Urban 1-way arterials|
+|5|Centroid connectors|
+|6|Rural 2-way arterials|
 
 ### Shape
 Emme-formatted files that incorporate link geometry for 5 time periods
