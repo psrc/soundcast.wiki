@@ -333,10 +333,10 @@ The following table lists input files providing transit fares, by transit zones:
 
 |File|Description|
 |:----|:------|
-|am_fares_farebox.in| AM off-peak farebox fares (2010 dollars); the structure of the file: origin zone, destination zone, fare($)
-|md_fares_farebox.in| MD off-peak farebox fares (2010 dollars); the structure of the file: origin zone, destination zone, fare($)
-|am_fares_monthly_pass.in| AM peak monthly pass cost (2010 dollars); the structure of the file: origin zone, destination zone, pass cost($)
-|md_fares_monthly_pass.in| MD off-peak monthly pass cost (2010 dollars); the structure of the file: origin zone, destination zone, pass cost($)
+|am_fares_farebox.in| AM off-peak farebox fares (2018 dollars); the structure of the file: origin zone, destination zone, fare($)
+|md_fares_farebox.in| MD off-peak farebox fares (2018 dollars); the structure of the file: origin zone, destination zone, fare($)
+|am_fares_monthly_pass.in| AM peak monthly pass cost (2018 dollars); the structure of the file: origin zone, destination zone, pass cost($)
+|md_fares_monthly_pass.in| MD off-peak monthly pass cost (2018 dollars); the structure of the file: origin zone, destination zone, pass cost($)
 |transit_fare_zones.grt| Transit fare zones: gt1 (seattle ride free), gt2 (seattle), gt3 (king county), gt4 (everett transit), gt5 (snohomish county), gt6 (pierce county), gt7 (kitsap county), gt8 (kitsap - walk to ferry)
 
 ### Roadway
