@@ -3,7 +3,6 @@ In Soundcast, Daysim models estimate travel behavior for people living within th
 - [Trucks](https://github.com/psrc/soundcast/wiki/Trucks)
 - [Externals](https://github.com/psrc/soundcast/wiki/Externals)
 - [Airport](https://github.com/psrc/soundcast/wiki/Airport)
-- [Military Bases](https://github.com/psrc/soundcast/wiki/Military-Bases)
 
 Though bicycle trips in the region are modeled by Daysim, the route choice is part of a separate submodel. 
 - [Bike Assignment and Mode Choice](https://github.com/psrc/soundcast/wiki/Bike-Model)
