@@ -133,19 +133,22 @@ Note:
 * Distance (d) and generalized cost (g) skims are produced only for the AM and PM time periods
 
 ## Transit
-Transit skims are produced for all four time periods (except transit fare which is generated only for AM period). The following table presents a list of transit skims produced by the model:
+Transit skims are produced for all four time periods (except transit fare which is generated only for AM period), and for each transit submode. The naming convention is to substitue a string for the submode:
+
+*Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f), all transit (a)
 
 |Skim|Description|
 |------|--------|
-|ivtwa[sub-mode]*	|In-vehicle time by mode	
-|xfrwa	|Transfer wait time
-|ndbwa	|Avg. boardings all mode
-|iwtwa	|First wait time all modes
-|twtwa	|Total wait time all modes
-|ivtwa	|Actual IVTs all modes
-|mfafarbx |Transit fare (generated only for AM period)
+|ivtw[*]	|In-vehicle time by mode	
+|xfrw[*]	|Transfer wait time
+|ndbw[*]	|Avg. boardings all mode
+|iwtw[*]	|First wait time all modes
+|twtw[*]	|Total wait time all modes
+|ivtw[*]	|Actual IVTs all modes
+|mfafarbx |Transit fare (generated only for AM period and only for transit in general, not for submodes)
 
-*Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f)
+[*] = sub-mode string
+
 
 ## Other
 The model also produces travel time skims for bike and walk modes. The skims are produced only for the AM period and are shown in the following table.
