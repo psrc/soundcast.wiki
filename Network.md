@@ -116,18 +116,17 @@ Four travel attributes are skimmed for every highway vehicle class: travel time 
 
 |Mode|Description|Time(t)|Distance(d)|Cost(c)|Generalized Cost(g)|
 |------|--------|----|----|-----|------|
-|svtl1	 |SOV Toll Income Level 1     |	x|	x|	x|	
-|svtl2	 |SOV Toll Income Level 2     |	x|	x|	x|	x|
-|svtl3	 |SOV Toll Income Level 3     |	x|	x|	x|	
-|h2tl1	 |HOV 2 Toll Income Level 1   |	x|	x|	x|	
-|h2tl2	 |HOV 2 Toll Income Level 2   |	x|	x|	x|	
-|h2tl3	 |HOV 2 Toll Income Level 3   |	x|	x|	x|		
-|h3tl1	 |HOV 3 Toll Income Level 1   |	x|	x|	x|	
-|h3tl2	 |HOV 3 Toll Income Level 2   |	x|	x|	x|	
-|h3tl3	 |HOV 3 Toll Income Level 3   |	x|	x|	x|	
-|lttrk	 |Light Trucks                |	x|	x|	x|	x|
-|metrk	 |Medium Trucks               | x|	x|	x|	x|
-|hvtrk	 |Heavy Trucks                |	x|	x|	x|	x|
+|sov_inc1	 |SOV Toll Income Level 1     |	x|	x|	x|	
+|sov_inc2	 |SOV Toll Income Level 2     |	x|	x|	x|	x|
+|sov_inc3	 |SOV Toll Income Level 3     |	x|	x|	x|	
+|hov2_inc1	 |HOV 2 Toll Income Level 1   |	x|	x|	x|	
+|hov2_inc2	 |HOV 2 Toll Income Level 2   |	x|	x|	x|	
+|hov2_inc3	 |HOV 2 Toll Income Level 3   |	x|	x|	x|		
+|hov3_inc1	 |HOV 3 Toll Income Level 1   |	x|	x|	x|	
+|hov3_inc2	 |HOV 3 Toll Income Level 2   |	x|	x|	x|	
+|hov3_inc3	 |HOV 3 Toll Income Level 3   |	x|	x|	x|	
+|medium_truck    |Medium Trucks               | x|	x|	x|	x|
+|heavy_truck     |Heavy Trucks                |	x|	x|	x|	x|
 
 Note:
 * Travel time (t) and cost (c) skims are produced for all four time periods
