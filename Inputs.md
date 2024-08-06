@@ -77,17 +77,15 @@ This sqlite database contains data that generally should not be updated by users
 |:----|:----|:----|
 |acs_commute_mode_by_workplace_geog|Validation|ACS commute mode based on workplace location at the tract level|
 |acs_commute_mode_by_home_tract|Validation|ACS commute mode based on home tract|
-|auto_externals|Supplemental Trip Model||
+|auto_externals|Supplemental Trip Model|Productions and attractions for external zones used for supplemental trip generation|
 |base_year_scaling|Soundcast|Household and population totals for 2014 and 2018 provided for scaling|
+|bus_vehicles|Air Quality|used for estimating starting emissions of transit buses|
 |daily_counts|Validation|Daily traffic volumes on select routes|
-|district_work_flows|Validation|CTPP flows between districts|
-|enlisted_personnel|Supplemental Trip Model||
-|external_nonwork|Supplemental Trip Model||
-|external_trip_distribution|Supplemental Trip Model||
-|externals_db|Supplemental Trip Model||
-|externals_unadjusted|Supplemental Trip Model||
-|gravity_model_coefficients|Supplemental Trip Model||
-|group_quarters|Supplemental Trip Model||
+|enlisted_personnel|Supplemental Trip Model|Military jobs by parcel and year to account for populations outside standard synthetic population|
+|external_trip_distribution|Supplemental Trip Model|trip distribution between zones and external stations derived from LEHD LODES data (2014)|
+|externals_unadjusted|Supplemental Trip Model|Productions and attractions of non-work external travel|
+|gravity_model_coefficients|Supplemental Trip Model|Gravity model coefficients for non-work external travel|
+|group_quarters|Supplemental Trip Model|Group quarters population by TAZ|
 |heavy_truck|Supplemental Trip Model||
 |hourly_counts|Validation|Hourly traffic counts for selections of links|
 |ixxi_mode_share|Supplemental Trip Model||
@@ -96,16 +94,19 @@ This sqlite database contains data that generally should not be updated by users
 |job_productions|Supplemental Trip Model||
 |job_trip_rates|Supplemental Trip Model||
 |light_rail_Station_boardings|Validation|Observed light rail boarding|
-|light_rail_station_targets|Validation|Sound Transit ridership forecasts|
 |mode_choice_parameters|Supplemental Trip Model||
+|observed_acs_vehicles_drivers|Validation||
 |observed_auto_ownership_acs_block_group|Validation||
 |observed_bike_volumes|Validation||
 |observed_corridor_speeds|Validation||
 |observed_external_volumes|Validation||
+|observed_lehd_district_flows|Validation||
+|observed_od_travel_times|Validation||
 |observed_screenline_volumes|Validation||
 |observed_transit_boardings|Validation||
 |parcel_2014_geography|||
-|pracel_2018_geography|||
+|parcel_2018_geography|||
+|parcel_2023_geography|||
 |parking_costs|||
 |parking_zones|||
 |psrc_zones|||
@@ -120,7 +121,6 @@ This sqlite database contains data that generally should not be updated by users
 |time_of_day_factors|||
 |trip_rates|||
 |truck_inputs|||
-|truck_operating_costs|||
 |truck_time_of_day_factors|||
 |vehicle_population|Emissions Model|Vehicles registered by type (light, medium, heavy) and county|
 
