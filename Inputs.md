@@ -326,7 +326,7 @@ Extra attributes are available for each aggregate time of day assignment (AM, PM
     - extra_links_x.txt
     - extra_nodes_x.txt
 
-Where the value of x corresponds to increasing assignment periods (1: AM, 2: MD, etc.). Each link attribute file contains a set of attributes available in Emme, including information about facility type, county location, corresponding observed count IDs, corridor flags, upslope (for bikes), biek facility types, and tolls.
+Where the value of x corresponds to increasing assignment periods (1: AM, 2: MD, etc.). Each link attribute file contains a set of attributes available in Emme, including information about facility type, county location, corresponding observed count IDs, corridor flags, upslope (for bikes), bike facility types, and tolls.
 
 ### Fares
 The following table lists input files providing transit fares, by transit zones: 
@@ -344,7 +344,7 @@ Emme-formatted transaction file for all network links and nodes, for 5 aggregate
 
 |Variable|Description|
 |:----|:------|
-|Type|Flag used to identify links with observed counts or screenlines|
+|Typ|Flag used to assign links to active network (90); other values are used to designate links as part of screenlines|
 |Lan|Number of lanes|
 |VDF|Volume delay function type|
 |Data1/ul1|Roadway Capacity in Vehicles per Hour|
@@ -366,7 +366,30 @@ Facility types are defined as follows:
 Emme-formatted files that incorporate link geometry for 5 time periods
 
 ### Shapefiles
-Edges (link) and junctions (nodes) are also available in a shapefile format for 5 time periods.
+Edges (link) and junctions (nodes) are also available in a shapefile format for 5 time periods. These files also contain additional data not included in the *.in files. A more detailed facility type definition is available in the **FacilityTy** field.
+
+| FacilityTy | Description                |
+|------|----------------------------|
+| 1    | Interstate                  |
+| 2    | Other Freeway               |
+| 3    | Expressway                  |
+| 4    | Ramp                       |
+| 5    | Principal Arterial          |
+| 6    | Minor Arterial              |
+| 7    | Major Collector             |
+| 8    | Minor Collector             |
+| 9    | Local                      |
+| 10   | Busway                     |
+| 11   | Non-Motor                   |
+| 12   | Light Rail                  |
+| 13   | Commuter Rail               |
+| 15   | Ferry                       |
+| 16   | Passenger Only Ferry        |
+| 17   | Centroid Connector          |
+| 18   | Facility Connector          |
+| 19   | HOV Only Freeway            |
+| 20   | HOV Only Ramp               |
+
 
 ### Transit
 Emme-formatted transit line segment information for the 4 time periods in which transit is assigned.
