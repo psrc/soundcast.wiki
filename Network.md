@@ -19,7 +19,7 @@ Network assignment is performed separately for each mode (auto and transit) and 
 |Mid-Day|9:00 a.m.| 10:00 a.m.| 9to10|
 |Mid-Day|10:00 a.m.| 2:00 p.m.| 10to14|
 |Mid-Day|2:00 p.m.| 3:00 p.m.| 14to15|
-|Mid-Day|3:00 p.m.| 4:00 p.m.| 15to16|
+|PM|3:00 p.m.| 4:00 p.m.| 15to16|
 |PM|4:00 p.m.| 5:00 p.m.| 16to17|
 |PM|5:00 p.m.| 6:00 p.m.| 17to18|
 |Evening|6:00 p.m.| 8:00 p.m.| 18to20|
