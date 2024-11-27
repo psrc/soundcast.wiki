@@ -10,24 +10,24 @@ External trips are an input to SoundCast and are balanced to observed vehicle vo
 ### Total Daily External Truck Trips
 |TAZ|Location|Daily Count|
 |-----|------|------|
-|3733|I-5 @ Thurston County|**124,000**|
-|3734|SR-507|**20,000**|
-|3735|SR-7|**2,350**|
-|3736|Paradise Rd.|**2,100**|
-|3737|SR-123|**570**|
-|3738|SR-410|**500**|
-|3739|I-90|**29,000**|
-|3740|US 2|**3,250**|
+|3733|I-5 @ Thurston County|**132,000**|
+|3734|SR-507|**21,800**|
+|3735|SR-7|**2,850**|
+|3736|Paradise Rd.|**1,800**|
+|3737|SR-123|**1100**|
+|3738|SR-410|**1000**|
+|3739|I-90|**33,800**|
+|3740|US 2|**4,600**|
 |3741|Mountain Loop Hwy|**90**|
-|3742|SR-530|**1,500**|
-|3743|SR-9|**2,000**|
-|3744|I-5 @ Skagit County|**55,000**|
+|3742|SR-530|**2,100**|
+|3743|SR-9|**1,500**|
+|3744|I-5 @ Skagit County|**64,400**|
 |3745|Old Pacific Hwy|**9,100**|
-|3746|SR-532|**20,500**|
-|3747|Mukilteo-Clinton Ferry|**6,000**|
-|3748|SR-104 (Hood Canal Br.)|**16,300**|
-|3749|SR-3|**16,800**|
-|3750|SR-302|**4,100**|
+|3746|SR-532|**20,700**|
+|3747|Mukilteo-Clinton Ferry|**6,050**|
+|3748|SR-104 (Hood Canal Br.)|**17,600**|
+|3749|SR-3|**18,400**|
+|3750|SR-302|**4,200**|
 
 ## External Truck Trips
 Truck trips are based on a combination of observed truck counts where available and HPMS based truck percentages for lower volume screenlines where truck trips do not exist. External truck destinations continue to be based on the REEBIE truck flow data from the early 2000's. These destinations will be updated using currently available ATRI data in the near future. External truck trips account for approximately 28,000 of the daily external vehicle trips (9% of the total external trips).
@@ -55,7 +55,7 @@ Truck trips are based on a combination of observed truck counts where available 
 |3750|SR-302|**200**|
 
 ## External Work Related Vehicle Trips
-External work trips have been revised to use the US Census Longitudinal Employer-Household Dynamics (LEHD) datsets to assign external work trips to the region. These external work trips make up approximately 70% of the 313,000 daily vehicle trips that enter the region each and every day. These trips are a direct input to SoundCast and absorb a share of the jobs available in any given parcel. These distributions do not change into the future however the level of external activity is grown based on forecasted employment growth in the region. This adjusts total external trips over 45% between 2014 and 2040.
+External work trips have been revised to use the US Census Longitudinal Employer-Household Dynamics (LEHD) datsets to assign external work trips to the region. These external work trips make up approximately 80% of the 330,000 daily vehicle trips that enter the region each and every day. These trips are a direct input to SoundCast and absorb a share of the jobs available in any given parcel. These distributions do not change into the future, but the level of external activity is grown based on forecasted employment growth in the region. 
 
 ### Total Daily External Work Vehicle Trips
 |TAZ|Location|Daily Count|
@@ -78,6 +78,8 @@ External work trips have been revised to use the US Census Longitudinal Employer
 |3748|SR-104 (Hood Canal Br.)|**11,200**|
 |3749|SR-3|**13,400**|
 |3750|SR-302|**2,700**|
+
+In the code, these work-related trips are processed in the [create_ixxi_work_trips](https://github.com/psrc/soundcast/blob/master/scripts/supplemental/create_ixxi_work_trips.py) script. This generates a trip table by mode (SOV, HOV2, HOV3, and time and day, which are assigned to the network in subsequent trips. The inputs for these trips are stored in the soundcast inputs database in the **external_trip_distribution** table. 
 
 ## External Non-Work Related Vehicle Trips
 External non-work trips are calculated by subtracting the total truck and work trips from the observed external vehicle count. Non-work trips are then distributed using a gravity model formulation for non-work based trips.
