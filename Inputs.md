@@ -82,7 +82,7 @@ This sqlite database contains data that generally should not be updated by users
 |bus_vehicles|Air Quality|used for estimating starting emissions of transit buses|
 |daily_counts|Validation|Daily traffic volumes on select routes|
 |enlisted_personnel|Supplemental Trip Model|Military jobs by parcel and year to account for populations outside standard synthetic population|
-|external_trip_distribution|Supplemental Trip Model|trip distribution between zones and external stations derived from LEHD LODES data (2014)|
+|external_trip_distribution|Supplemental Trip Model|Trips between PSRC zones and external stations that represent work travel for residents of the region (internal-external) and residents outside the region (external-internal). These work trips are [developed from LEHD LODES flow data.](https://github.com/psrc/travel-modeling/blob/master/base_year/external_trip_distribution.ipynb)|
 |externals_unadjusted|Supplemental Trip Model|Productions of home-based shopping trips used to meet observed volumes at external stations. These trips are asserted for each external station after adding external-internal and internal-external work trips and should be updated each base year to ensure total volume matches observed.|
 |gravity_model_coefficients|Supplemental Trip Model|Gravity model coefficients for non-work external travel|
 |group_quarters|Supplemental Trip Model|Group quarters population by TAZ|
