@@ -77,7 +77,7 @@ This sqlite database contains data that generally should not be updated by users
 |:----|:----|:----|
 |acs_commute_mode_by_workplace_geog|Validation|ACS commute mode based on workplace location at the tract level|
 |acs_commute_mode_by_home_tract|Validation|ACS commute mode based on home tract|
-|auto_externals|Supplemental Trip Model|Productions and attractions for external zones used for supplemental trip generation|
+|auto_externals|Supplemental Trip Model|Productions and attractions for external zones used for primarily for truck modeling|
 |base_year_scaling|Soundcast|Household and population totals for 2014 and 2018 provided for scaling|
 |bus_vehicles|Air Quality|used for estimating starting emissions of transit buses|
 |daily_counts|Validation|Daily traffic volumes on select routes|
