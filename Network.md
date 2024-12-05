@@ -135,7 +135,7 @@ Note:
 ## Transit
 Transit skims are produced for all four time periods (except transit fare which is generated only for AM period), and for each transit submode. The naming convention is to substitue a string for the submode:
 
-*Transit sub-modes: local bus (b), express bus (p), commuter rail (c), light rail (r), and passenger ferry (f), all transit (a)
+*Transit sub-modes: local bus (b), passenger only ferry (p), commuter rail (c), light rail (r), and walk-on auto ferry (f), all transit (a)
 
 |Skim|Description|
 |------|--------|
