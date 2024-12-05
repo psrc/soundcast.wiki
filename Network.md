@@ -145,7 +145,6 @@ Transit skims are produced for all four time periods (except transit fare which 
 |ndbw[*]	|Avg. boardings 
 |iwtw[*]	|First wait time
 |twtw[*]	|Total wait time
-|ivtw[*]	|Actual IVTs
 |mfafarbx |Transit fare (generated only for AM period and only for transit in general, not for submodes)
 
 [*] = sub-mode string
