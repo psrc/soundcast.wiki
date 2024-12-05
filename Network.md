@@ -139,12 +139,13 @@ Transit skims are produced for all four time periods (except transit fare which 
 
 |Skim|Description|
 |------|--------|
-|ivtw[*]	|In-vehicle time by mode	
+|auxw[*]	|Walk access time
+|ivtw[*]	|In-vehicle time
 |xfrw[*]	|Transfer wait time
-|ndbw[*]	|Avg. boardings all mode
-|iwtw[*]	|First wait time all modes
-|twtw[*]	|Total wait time all modes
-|ivtw[*]	|Actual IVTs all modes
+|ndbw[*]	|Avg. boardings 
+|iwtw[*]	|First wait time
+|twtw[*]	|Total wait time
+|ivtw[*]	|Actual IVTs
 |mfafarbx |Transit fare (generated only for AM period and only for transit in general, not for submodes)
 
 [*] = sub-mode string
