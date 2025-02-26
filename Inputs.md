@@ -551,6 +551,7 @@ Relevant DaySim configuration parameters:
 * RawPersonDelimiter  (ASCII code, 9=tab, 32=space, 44=comma)
 
 #### Person Race Characteristics
+These are valid for 2018 base year data. Definitions are changed for 2023 base year updates. See [RAC1P definition from PUMS](https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2021.pdf) for latest updates
 |Value|Description|
 |:----|:-----|
 |1|White alone non-Hispanic|
