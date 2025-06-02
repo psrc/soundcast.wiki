@@ -71,7 +71,7 @@ Best practice is to do the following after the above steps are complete.
 
 ## .NET Framework
 
-[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly.  Currently, Visual Studio 2015 contains the correct framework. If an error occurs regarding a dll file (such as HDFDotNet), check that your Visual Studio version is correct.
+[The Daysim demand model](https://github.com/RSGInc/DaySim/wiki) is built within the .NET framework. The correct version of .NET is required for all Daysim libraries to function properly. The recommend way to optain .NET is by downloading and installing Visual Studio Community (the free version of Microsoft's IDE). When installing, make sure to select .NET libraries as part of the install. 
 
 -----
 ### ----> Next Install Step: [Setup](https://github.com/psrc/soundcast/wiki/Setup)
