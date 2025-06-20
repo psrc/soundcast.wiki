@@ -81,14 +81,14 @@ This sqlite database contains data that generally should not be updated by users
 |base_year_scaling|Soundcast|Household and population totals for 2014 and 2018 provided for scaling|
 |bus_vehicles|Air Quality|used for estimating starting emissions of transit buses|
 |daily_counts|Validation|Daily traffic volumes on select routes|
-|enlisted_personnel|Supplemental Trip Model|Military jobs by parcel and year to account for populations outside standard synthetic population|
+|enlisted_personnel|Supplemental Trip Model|Military jobs by parcel and year to account for populations outside standard synthetic population.|
 |external_trip_distribution|Supplemental Trip Model|Trips between PSRC zones and external stations that represent work travel for residents of the region (internal-external) and residents outside the region (external-internal). These work trips are [developed from LEHD LODES flow data.](https://github.com/psrc/travel-modeling/blob/master/base_year/external_trip_distribution.ipynb)|
 |externals_unadjusted|Supplemental Trip Model|Productions of home-based shopping trips used to meet observed volumes at external stations. These trips are asserted for each external station after adding external-internal and internal-external work trips and should be updated each base year to ensure total volume matches observed.|
 |gravity_model_coefficients|Supplemental Trip Model|Gravity model coefficients for non-work external travel|
 |group_quarters|Supplemental Trip Model|Group quarters population by TAZ|
-|heavy_truck|Supplemental Trip Model||
+|heavy_trucks|Supplemental Trip Model|ATRI observed data. Internal/External zones heavy truck attraction and production for 2014. Used to generated heavy trucks flows at external stations.|
 |hourly_counts|Validation|Hourly traffic counts for selections of links|
-|ixxi_mode_share|Supplemental Trip Model||
+|ixxi_mode_share|Supplemental Trip Model|IXXI mode share by sov, hov2, and hov3+ for HSP trips. Used to distribute trips by mode share.|
 |jblm_trips|Supplemental Trip Model||
 |job_attractions|Supplemental Trip Model||
 |job_productions|Supplemental Trip Model||
@@ -118,7 +118,7 @@ This sqlite database contains data that generally should not be updated by users
 |start_emission_rates|||
 |start_emission_rates_by_veh_type|||
 |taz_geography|||
-|time_of_day_factors|||
+|time_of_day_factors||Time of day factors to distributed daily trips into periods|
 |trip_rates|||
 |truck_inputs|||
 |truck_time_of_day_factors|||
