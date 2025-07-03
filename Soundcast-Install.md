@@ -78,5 +78,10 @@ Best practice is to do the following after the above steps are complete.
  - .NET Framework 4.8 targeting pack
  - .NET SDK
 
+## Install Quarto (Required for Validation and Summary Notebooks)
+
+To generate validation and summary reports, you will need to install [Quarto](https://quarto.org/), which enables rendering of the notebooks. Visit [https://quarto.org/docs/get-started/](https://quarto.org/docs/get-started/) and follow the installation instructions
+
+
 -----
 ### ----> Next Install Step: [Setup](https://github.com/psrc/soundcast/wiki/Setup)
