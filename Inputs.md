@@ -300,6 +300,12 @@ This directory contains data and settings for the truck model.
 ## VDFs
 Volume-delay functions by time of day.
 
+- Fd1 (vdf=1) – this is for ul3=1 (Freeway)
+- Fd3 (vdf=3) – this is for ul3=2 (Expressway)
+- Fd5 (vdf=5) – this is for ul3=3,4 (Urban Arterial)
+- Fd7 (vdf=7) – this is for ul3=6 (Rural Arterial)
+- Fd9 (vdf=9) – this is for ul3=5 (Centroid Connector)
+
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
 
