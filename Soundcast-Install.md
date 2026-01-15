@@ -58,7 +58,7 @@ To verify that uv is installed correctly, open a new Command Prompt and run:
     
 In this step, you will build your uv environment. 
 
-- Option 1: To build your uv environment at your preferred directory, run the following command in Command Prompt.  
+- Option 1: To build your uv environment at your preferred directory, run the following commands in Command Prompt.  
   
 	    # Create a new uv project directory
 	    mkdir <C:\uv_envs\soundcast_env>
@@ -67,13 +67,13 @@ In this step, you will build your uv environment.
 	    # Copy .python-version, pyproject.toml, uv.lock files to uv project directory
 	    copy <your_soundcast_project_directory>\.python-version 
 	    copy <your_soundcast_project_directory>\pyproject.toml
-	    copy <your_soundcast_project_directory>\shared\uv.lock
+	    copy <your_soundcast_project_directory>\uv.lock
 			
 	    # Recreate environment
 	    uv sync --locked
 
     
-- Option 2: If building environment directly in your soundcast project directory, run the following command in Command Prompt.
+- Option 2: If building environment directly in your soundcast project directory, run the following commands in Command Prompt.
     
 	    # Navigate to the downloaded/cloned soundcast project directory
 	    cd <your_soundcast_project_directory>
