@@ -97,14 +97,14 @@ After installing uv, change Emme's settings to use the uv installation by defaul
 
 Under the Modeller tab, replace the "Python path" field with the path to your uv virtual environment (e.g., C:\uv_envs\soundcast_env). 
 
-Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
+Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your uv package library to search for libraries in the Emme install when not found in your uv environment. 
 
 Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
 
     %<$ProjectPath>%\standard.mtbx
     %<$EmmePath>%\toolboxes\manual.mtbx
 
-To check that Emme is working properly for the "model" environment, open an Anaconda prompt and try the following commands:
+To check that Emme is working properly for the "model" environment, open an Command Prompt and try the following commands:
 
      C:\uv_envs\soundcast_env\.venv\Scripts\activate
      python
