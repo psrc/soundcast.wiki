@@ -1,5 +1,6 @@
 To run Activitysim with Soundcast in VS Code, pull the asim_develop branch and set up .vscode > launch.json
 
+#+BEGIN_EXAMPLE
 "configurations": [
 
         {
@@ -14,6 +15,7 @@ To run Activitysim with Soundcast in VS Code, pull the asim_develop branch and s
                 "-d", "C:/Workspace/sc_20251118/data"]
         }
     ]
+#+END_EXAMPLE
 
 From the command prompt, specify arguments -c, -o, and -d as above for location of config, outputs, and data input settings. 
 
