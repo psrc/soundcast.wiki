@@ -1,0 +1,34 @@
+To run Activitysim with Soundcast in VS Code, pull the asim_develop branch and set up .vscode > launch.json
+
+"configurations": [
+
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "run_soundcast.py",
+            "console": "integratedTerminal",
+            "args": [
+                "-c", "C:/Workspace/sc_asim_01_15_26/configuration/asim_configuration", 
+                "-o", "C:/Workspace/sc_20251118/outputs",
+                "-d", "C:/Workspace/sc_20251118/data"]
+        }
+    ]
+
+From the command prompt, specify arguments -c, -o, and -d as above for location of config, outputs, and data input settings. 
+
+Clone activitysim (ideally to a standard location of all uv_envs such as C:\Workspace\uv_envs\activitysim)
+
+In location of configuration settings (-c argument), set uv_directory to the location of the cloned activitysim directory (e.g., C:\Workspace\uv_envs\activitysim). The config file may look as follows:
+
+#+BEGIN_EXAMPLE
+debug_skims_and_paths = false
+model_year = '2023'
+base_year = '2023'
+landuse_inputs = '23_on_23_v3'
+network_inputs = 'network_2023_asim'
+db_name = 'soundcast_inputs_2023.db'
+soundcast_inputs_dir = 'R:/e2projects_two/SoundCast/Inputs/activitysim'
+abm_model = 'activitysim'
+uv_directory = 'C:/Workspace/uv_envs/activitysim'
+#+END_EXAMPLE
