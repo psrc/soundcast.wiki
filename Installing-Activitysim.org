@@ -21,6 +21,12 @@ From the command prompt, specify arguments -c, -o, and -d as above for location 
 
 Clone activitysim (ideally to a standard location of all uv_envs such as C:\Workspace\uv_envs\activitysim)
 
+At the location of activitysim, run the following to set up the uv environment and download all required packages. 
+
+#+BEGIN_EXAMPLE
+uv_sync
+#+END_EXAMPLE
+
 In location of configuration settings (-c argument), set uv_directory to the location of the cloned activitysim directory (e.g., C:\Workspace\uv_envs\activitysim). The config file may look as follows:
 
 #+BEGIN_EXAMPLE
