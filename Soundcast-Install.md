@@ -95,7 +95,7 @@ The current version of Soundcast (v3.0 and later) relies on Python 3, and thus r
 
 After installing uv, change Emme's settings to use the uv installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
-Under the Modeller tab, replace the "Python path" field with the path to your uv virtual environment (e.g., C:\uv_envs\soundcast_env). 
+Under the Modeller tab, replace the "Python path" field with the path to your uv virtual environment (e.g., C:\uv_envs\soundcast_env\.venv). 
 
 Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your uv package library to search for libraries in the Emme install when not found in your uv environment. 
 
