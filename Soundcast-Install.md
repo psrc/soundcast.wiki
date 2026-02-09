@@ -106,18 +106,20 @@ Additionally, it's recommended to change the following paths for Toolboxes in th
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
 To check that Emme is working properly for the "model" environment, 
-- uv: open a command prompt and try the following commands:
-     > C:\uv_envs\soundcast_env\.venv\Scripts\activate
-     > python
-     >>> import inro
-     >>> import inro.emme.desktop.app
 
-- Anaconda: open an Anaconda prompt and try the following commands:
+uv: open a command prompt and try the following commands:
 
-     > activate model_py3
-     > python
-     >>> import inro
-     >>> import inro.emme.desktop.app
+    > C:\uv_envs\soundcast_env\.venv\Scripts\activate
+    > python
+    >>> import inro
+    >>> import inro.emme.desktop.app
+
+Anaconda: open an Anaconda prompt and try the following commands:
+
+    > activate model_py3
+    > python
+    >>> import inro
+    >>> import inro.emme.desktop.app
 
 These commands import Inro's Python libraries into the "model" environment; if all is well, there should be no error messages. 
 
