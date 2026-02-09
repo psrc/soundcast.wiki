@@ -18,31 +18,9 @@ Download the code base as a [ZIP file](https://github.com/psrc/soundcast/release
 **NOTE:** before unzipping any inputs or code, **be sure the folder is "unblocked"** by right-clicking the downloaded, zipped folder to access "Properties" -> "General"; check the boxed labeled "Unblock" in the Security section at the bottom of the window. 
 
 ## Virtual Environment Setup
-Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separate from other Python installations. Due to library dependency issues, two virtual environments are used for different purposes.
+Soundcast is designed to run in a virtual environment, which maintains a consistent set of Python library versions separate from other Python installations.
 
-* Download and install the Anaconda python library set. Here is a download [link to install the latest Python 3 Anaconda version](https://repo.anaconda.com/archive/Anaconda3-2021.11-Windows-x86_64.exe) for SoundCast. 
-
-    * When prompted: 
-         * Install for single user only to avoid admin issues 
-         * The default install path is long. You may prefer to change it to a simpler path like `C:/Anaconda`
-         * Add Anaconda to the PATH and register Anaconda as default Python 3.8
-    
-* After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast`)
-* Run the following command to build a virtual environment called "model_py3" for running Soundcast:
-    `conda env create -f inputs\environment.yml`
-* This could take several minutes. If you need to uninstall the "model_py3" environment at any point, you can use the command: `conda env remove -n model_py3`
-* This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
-    **`activate model_py3`**
-* **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
-* Run the following command to build a virtual environment called "summary" for running Soundcast summaries:
-    `conda env create -f inputs\summary.yml`
-* Soundcast will automatically switch between these two environments as necessary. 
-
-<details>
-
-<summary><h2>Virtual Environment Setup: uv version (1/14/2026- in the process of transitioning from Anaconda to uv)</h2></summary>
-
-
+### Option 1: uv (Preferred)
 Install uv with standalone installers or other package manager of choice from [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/)
 Run the following command in PowerShell to install uv:
 
@@ -90,46 +68,51 @@ Activate the virtual environment:
 
     <project or uv environment directory>\.venv\Scripts\activate
 
-## Emme Setup
-The current version of Soundcast (v3.0 and later) relies on Python 3, and thus requires a Python 3 based version of Emme. PSRC uses Emme version 4.5.1.1. All future releases of Emme will use Python 3 so more recent releases should work as well.
+### Option 2: Anaconda (This option is deprecated and may be removed in future updates)
+Due to library dependency issues, two virtual environments are used for different purposes.
 
-After installing uv, change Emme's settings to use the uv installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
+* Download and install the Anaconda python library set. Here is a download [link to install the latest Python 3 Anaconda version](https://repo.anaconda.com/archive/Anaconda3-2021.11-Windows-x86_64.exe) for SoundCast. 
 
-Under the Modeller tab, replace the "Python path" field with the path to your uv virtual environment (e.g., C:\uv_envs\soundcast_env\.venv). 
-
-Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your uv package library to search for libraries in the Emme install when not found in your uv environment. 
-
-Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
-
-    %<$ProjectPath>%\standard.mtbx
-    %<$EmmePath>%\toolboxes\manual.mtbx
-
-To check that Emme is working properly for the "model" environment, open an Command Prompt and try the following commands:
-
-     C:\uv_envs\soundcast_env\.venv\Scripts\activate
-     python
-     >>> import inro
-     >>> import inro.emme.desktop.app
-
-These commands import Inro's Python libraries into the "model" environment; if all is well, there should be no error messages. 
-
-</details>
+    * When prompted: 
+         * Install for single user only to avoid admin issues 
+         * The default install path is long. You may prefer to change it to a simpler path like `C:/Anaconda`
+         * Add Anaconda to the PATH and register Anaconda as default Python 3.8
+    
+* After installed, open an Anaconda prompt and navigate to the downloaded/cloned [Soundcast repository](https://github.com/psrc/soundcast). (e.g., `cd C:\users\jane\soundcast_test\soundcast`)
+* Run the following command to build a virtual environment called "model_py3" for running Soundcast:
+    `conda env create -f inputs\environment.yml`
+* This could take several minutes. If you need to uninstall the "model_py3" environment at any point, you can use the command: `conda env remove -n model_py3`
+* This newly-created virtual environment *must be activated* to run Soundcast. To activate it run:
+    **`activate model_py3`**
+* **Every time a new prompt is opened, the virtual environment must be activated as above.** This ensures that Python is using the correct set of libraries to run Soundcast. 
+* Run the following command to build a virtual environment called "summary" for running Soundcast summaries:
+    `conda env create -f inputs\summary.yml`
+* Soundcast will automatically switch between these two environments as necessary. 
 
 ## Emme Setup
 The current version of Soundcast (v3.0 and later) relies on Python 3, and thus requires a Python 3 based version of Emme. PSRC uses Emme version 4.5.1.1. All future releases of Emme will use Python 3 so more recent releases should work as well.
 
-After installing Anaconda, change Emme's settings to use the Anaconda installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
+After installing your preferred Python package manager (Anaconda or uv), change Emme's settings to use your Python installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
-Under the Modeller tab, replace the "Python path" field with the path to your Anaconda virtual environment. The virtual environment is always stored in the `env\model_py3` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model_py3`. 
+Under the Modeller tab, replace the "Python path" field with the path to your virtual environment. 
+- uv: The virtual environment is stored either in the Soundcast project folder or your preferred directory(e.g., C:\uv_envs\soundcast_env\.venv)
+- Anaconda: The virtual environment is always stored in the `env\model_py3` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model_py3`. 
 
-Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda library to search for libraries in the Emme install when not found in Anaconda. 
+Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda/uv library to search for libraries in the Emme install when not found in the virtual environment. 
 
 Additionally, it's recommended to change the following paths for Toolboxes in the Application Options windows from above:
 
     - %<$ProjectPath>%\standard.mtbx
     - %<$EmmePath>%\toolboxes\manual.mtbx
 
-To check that Emme is working properly for the "model" environment, open an Anaconda prompt and try the following commands:
+To check that Emme is working properly for the "model" environment, 
+- uv: open a command prompt and try the following commands:
+     > C:\uv_envs\soundcast_env\.venv\Scripts\activate
+     > python
+     >>> import inro
+     >>> import inro.emme.desktop.app
+
+- Anaconda: open an Anaconda prompt and try the following commands:
 
      > activate model_py3
      > python
