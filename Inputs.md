@@ -300,11 +300,11 @@ This directory contains data and settings for the truck model.
 ## VDFs
 Volume-delay functions by time of day. These VDFs were originally developed for the 4-step model (4k). For more information on the basic form and values by facility type, see the [4k model documentation](https://www.psrc.org/sites/default/files/2022-03/4kmodeldocumentation4.0.3.pdf) on p. 86.
 
-- Fd1 (vdf=1) – this is for ul3=1 (Freeway)
-- Fd3 (vdf=3) – this is for ul3=2 (Expressway)
-- Fd5 (vdf=5) – this is for ul3=3,4 (Urban Arterial)
-- Fd7 (vdf=7) – this is for ul3=6 (Rural Arterial)
-- Fd9 (vdf=9) – this is for ul3=5 (Centroid Connector)
+- Fd1 (vdf=1) – ul3=1 (Freeway)
+- Fd3 (vdf=3) – ul3=2 (Expressway)
+- Fd5 (vdf=5) – ul3=3,4 (Urban Arterial)
+- Fd7 (vdf=7) – ul3=6 (Rural Arterial)
+- Fd9 (vdf=9) – ul3=5 (Centroid Connector)
 
 Note that these VDFs also include a reliability component originally developed by ECONorthwest in 2008 as part of a component of a Benefit-Cost Analysis (BCA) tool. The reliability measure intends to capture the impacts of uncertainty in travel time and has the effect of lowering speeds at ligher V/C ratios on freeways (by making them more attractive due to more consistent travel times) 
 
