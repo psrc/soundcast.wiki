@@ -306,7 +306,7 @@ Volume-delay functions by time of day. These VDFs were originally developed for 
 - Fd7 (vdf=7) – ul3=6 (Rural Arterial)
 - Fd9 (vdf=9) – ul3=5 (Centroid Connector)
 
-Note that these VDFs also include a reliability component originally developed by ECONorthwest in 2008 as part of a component of a Benefit-Cost Analysis (BCA) tool. The reliability measure intends to capture the impacts of uncertainty in travel time and has the effect of lowering speeds at ligher V/C ratios on freeways (by making them more attractive due to more consistent travel times) 
+Note that these VDFs also include a reliability component originally developed by ECONorthwest in 2008 as part of a component of a Benefit-Cost Analysis (BCA) tool. The reliability measure intends to capture the impacts of uncertainty in travel time and has the effect of lowering speeds at higher V/C ratios on freeways (by making them more attractive due to more consistent travel times) 
 
 <img width="677" height="508" alt="image" src="https://github.com/user-attachments/assets/a3d7b84c-fb39-4990-bc5a-8d8c7ec94033" />
 
