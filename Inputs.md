@@ -310,7 +310,7 @@ Note that these VDFs also include a reliability component originally developed b
 
 <img width="677" height="508" alt="image" src="https://github.com/user-attachments/assets/a3d7b84c-fb39-4990-bc5a-8d8c7ec94033" />
 
-In the VDF input file for Emme, the formula can be split into (1) the standard VDF form (based on the BPR formula) and (2) the reliability component. For the following freeway VDF , these are as follows
+In the VDF input file for Emme, the formula can be split into (1) the standard VDF form (based on the BPR formula) and (2) the reliability component. 
 
 * Full VDF definition
 
