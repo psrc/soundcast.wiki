@@ -298,13 +298,39 @@ This directory contains data and settings for the truck model.
 |truck_matrices.csv|
 
 ## VDFs
-Volume-delay functions by time of day.
+Volume-delay functions by time of day. These VDFs were originally developed for the 4-step model (4k). For more information on the basic form and values by facility type, see the [4k model documnetation](https://www.psrc.org/sites/default/files/2022-03/4kmodeldocumentation4.0.3.pdf) on p. 86.
 
 - Fd1 (vdf=1) – this is for ul3=1 (Freeway)
 - Fd3 (vdf=3) – this is for ul3=2 (Expressway)
 - Fd5 (vdf=5) – this is for ul3=3,4 (Urban Arterial)
 - Fd7 (vdf=7) – this is for ul3=6 (Rural Arterial)
 - Fd9 (vdf=9) – this is for ul3=5 (Centroid Connector)
+
+Note that these VDFs also include a reliability component originally developed by ECONorthwest in 2008 as part of a component of a Benefit-Cost Analysis (BCA) tool. The reliability measure intends to capture the impacts of uncertainty in travel time and has the effect of lowering speeds at ligher V/C ratios on freeways (by making them more attractive due to more consistent travel times) 
+
+<img width="677" height="508" alt="image" src="https://github.com/user-attachments/assets/a3d7b84c-fb39-4990-bc5a-8d8c7ec94033" />
+
+In the VDF input file for Emme, the formula can be split into (1) the standard VDF form (based on the BPR formula) and (2) the reliability component. For the following freeway VDF , these are as follows
+
+* Full VDF definition
+
+` a fd1  =put((length * 60 / ul2) * (1 + .72 * (.26 * (volau + el2) / (ul1`
+          `* lanes)) ^ 7.2)) + length * (0 .max. (-.5639 + put(get(1) /`
+          `length) * (.6398 + get(2) * (-.0712 + get(2) * (.0004 - .00009`
+         `* get(2))))))`
+
+* (1) Standard VDF (congested travel time on a link):
+
+` put((length * 60 / ul2) * (1 + .72 * (.26 * (volau + el2) / (ul1`
+          `* lanes)) ^ 7.2))`
+
+* (2) Reliability component
+
+`length * (0 .max. (-.5639 + put(get(1) /`
+         `length) * (.6398 + get(2) * (-.0712 + get(2) * (.0004 - .00009`
+        `* get(2))))))`
+
+where get(1) is the result of the standard VDF calculation (congested travel time on a link) and get(2) is the congested travel time on a link per distance (e.g., minutes/mile)
 
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
