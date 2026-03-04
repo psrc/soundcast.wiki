@@ -298,7 +298,7 @@ This directory contains data and settings for the truck model.
 |truck_matrices.csv|
 
 ## VDFs
-Volume-delay functions by time of day. These VDFs were originally developed for the 4-step model (4k). For more information on the basic form and values by facility type, see the [4k model documnetation](https://www.psrc.org/sites/default/files/2022-03/4kmodeldocumentation4.0.3.pdf) on p. 86.
+Volume-delay functions by time of day. These VDFs were originally developed for the 4-step model (4k). For more information on the basic form and values by facility type, see the [4k model documentation](https://www.psrc.org/sites/default/files/2022-03/4kmodeldocumentation4.0.3.pdf) on p. 86.
 
 - Fd1 (vdf=1) – this is for ul3=1 (Freeway)
 - Fd3 (vdf=3) – this is for ul3=2 (Expressway)
