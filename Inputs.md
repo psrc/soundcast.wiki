@@ -305,6 +305,7 @@ Volume-delay functions by time of day. These VDFs were originally developed for 
 - Fd5 (vdf=5) – ul3=3,4 (Urban Arterial)
 - Fd7 (vdf=7) – ul3=6 (Rural Arterial)
 - Fd9 (vdf=9) – ul3=5 (Centroid Connector)
+- Fd (vdf=31) - Ferry links
 
 Note that these VDFs also include a reliability component originally developed by ECONorthwest in 2008 as part of a component of a Benefit-Cost Analysis (BCA) tool. The reliability measure intends to capture the impacts of uncertainty in travel time and has the effect of lowering speeds at higher V/C ratios on freeways (by making them more attractive due to more consistent travel times) 
 
@@ -331,6 +332,8 @@ In the VDF input file for Emme, the formula can be split into (1) the standard V
         `* get(2))))))`
 
 where get(1) is the result of the standard VDF calculation (congested travel time on a link) and get(2) is the congested travel time on a link per distance (e.g., minutes/mile). Put/get is an Emme functionality that stores the results of an expression for reference within the same expression. The results of the congested travel time (1) are calculated within a put expression and are referenceed later in the reliability component as get(1). The second put is defined as get(1)/length or congested travel time over distance (minutes/mile) and is referenced as get(2). 
+
+When the VDF is set to ul2, such as for ferries, the ul2 value reflects travel times instead of speeds. Therefore the travel time for ferries is not dependent on volumes since capacity is capped by vehicle space on boat sailings.
 
 # Scenario Inputs
 Note that scenario inputs should be stored in a standard location for Soundcast to access when run. Inputs are automatically copied to the Soundcast working directory when a model is run. The input location is specified based on the variables **"main_inputs" folder** and **"scenario_name"** in `input_configuration.py`. 
