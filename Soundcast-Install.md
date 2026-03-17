@@ -95,7 +95,7 @@ The current version of Soundcast (v3.0 and later) relies on Python 3, and thus r
 After installing your preferred Python package manager (Anaconda or uv), change Emme's settings to use your Python installation by default. Otherwise, scripts that interact with Emme will use another Python install without the necessary libraries. To change the Python version used by Emme, select Tools (from the main taskbar) and click 'Application Options'. 
 
 Under the Modeller tab, replace the "Python path" field with the path to your virtual environment. 
-- uv: The virtual environment is stored either in the Soundcast project folder or your preferred directory(e.g., C:\uv_envs\soundcast_env\.venv)
+- uv: The virtual environment is stored either in the Soundcast project folder or your preferred directory(e.g., C:\uv_envs\soundcast_env\\.venv)
 - Anaconda: The virtual environment is always stored in the `env\model_py3` directory of the Anaconda install. For instance, if Anaconda is installed at `C:\Anaconda`, the virtual environment path is `C:\Anaconda\env\model_py3`. 
 
 Click "Apply" and "Install Modeller Package". If installed properly, the button should change to "Update Modeller Package." This process is copying a path file to redirect your Anaconda/uv library to search for libraries in the Emme install when not found in the virtual environment. 
