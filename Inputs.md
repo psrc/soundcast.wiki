@@ -590,10 +590,12 @@ Relevant DaySim configuration parameters:
 These are valid for 2018 base year data. Definitions are changed for 2023 base year updates. See [RAC1P definition from PUMS](https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2021.pdf) for latest updates
 |Value|Description|
 |:----|:-----|
-|1|White alone non-Hispanic|
-|2|Black or African American alone non-Hispanic|
-|3|Asian alone non-Hispanic|
-|4|Some Other Race alone non-Hispanic|
-|5|Two or More Races non-Hispanic|
-|6|White Hispanic|
-|7|Non-white Hispanic
+|1|White alone|
+2|Black or African American alone|
+3|American Indian alone |
+4|Alaska Native alone |
+5|American Indian and Alaska Native tribes specified; or American Indian or Alaska Native, not specified and no other races |
+6|Asian alone |
+7|Native Hawaiian and Other Pacific Islander alone |
+8|Some Other Race alone |
+9|Two or More Races |
